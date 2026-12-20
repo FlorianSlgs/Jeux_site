@@ -18,12 +18,13 @@ export function getSocket() {
 
 export function getPlayerToken() {
   if (typeof window === 'undefined') return '';
-  let token = window.localStorage.getItem('quiz_player_token');
+  // sessionStorage is per tab: two players testing in two tabs must not share a token.
+  let token = window.sessionStorage.getItem('quiz_player_token');
   if (!token) {
     token = window.crypto?.randomUUID
       ? window.crypto.randomUUID()
       : `${Date.now()}-${Math.random().toString(36).slice(2)}-${Math.random().toString(36).slice(2)}`;
-    window.localStorage.setItem('quiz_player_token', token);
+    window.sessionStorage.setItem('quiz_player_token', token);
   }
   return token;
 }

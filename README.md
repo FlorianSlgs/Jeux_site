@@ -29,7 +29,7 @@ server/   → Backend Express + Socket.IO
 
 ## 🛠️ Prérequis
 
-* Node.js ≥ 18
+* Node.js ≥ 20.19
 * MongoDB (local ou Atlas)
 
 ---
