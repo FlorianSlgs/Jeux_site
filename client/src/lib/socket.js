@@ -9,6 +9,8 @@ export function getSocket() {
       reconnectionAttempts: 5,
       reconnectionDelay: 1000,
       transports: ['websocket', 'polling'],
+      // Fall back to HTTP polling when WebSocket is blocked (e.g. Brave shields).
+      tryAllTransports: true,
       withCredentials: true,
       timeout: 10000,
     });
