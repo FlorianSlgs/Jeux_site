@@ -1,35 +1,34 @@
-const express = require("express");
-const http = require("http");
-const { Server } = require("socket.io");
-const cors = require("cors");
-const mongoose = require("mongoose");
+const express = require('express');
+const http = require('http');
+const { Server } = require('socket.io');
+const cors = require('cors');
+const mongoose = require('mongoose');
+const engine = require('./gameEngine');
 require('dotenv').config();
 
 // Configuration constants
 const CONFIG = {
   PORT: process.env.PORT || 5000,
   MONGO_URI: process.env.MONGO_URI,
-  WINNING_THRESHOLD: 5,
-  QUESTION_TIMEOUT: 10000,
-  NEXT_QUESTION_DELAY: 5000,
+  ROOM_CLEANUP_DELAY: 10 * 60 * 1000,
   CORS_OPTIONS: {
-    origin: ["https://quiz-multijoueur.fr"],
+    origin: ['https://quiz-multijoueur.fr', 'http://localhost:3000'],
     credentials: true,
-    methods: ["GET", "POST"],
-    allowedHeaders: ["Content-Type", "Authorization"]
-  }
+    methods: ['GET', 'POST'],
+    allowedHeaders: ['Content-Type', 'Authorization'],
+  },
 };
 
 // Initialize Express and Socket.IO
 const app = express();
 const server = http.createServer(app);
-app.use(cors());
+app.use(cors(CONFIG.CORS_OPTIONS));
 const io = new Server(server, { cors: CONFIG.CORS_OPTIONS });
 
 // MongoDB connection
 mongoose.connect(CONFIG.MONGO_URI)
-  .then(() => console.log("Connected to MongoDB"))
-  .catch((err) => console.error("Failed to connect to MongoDB:", err));
+  .then(() => console.log('Connected to MongoDB'))
+  .catch((err) => console.error('Failed to connect to MongoDB:', err));
 
 // Quiz schema and models
 const quizSchema = new mongoose.Schema({
@@ -42,235 +41,295 @@ const quizSchema = new mongoose.Schema({
 
 // Create category models using a map for better maintainability
 const CATEGORIES = {
-  "Culture Générale": "quiz",
-  "Sciences": "Sciences",
-  "Histoire": "Histoire",
-  "Géographie": "Geographie",
-  "Sport": "sport",
-  "Divertissement": "Divertissement"
+  'Culture Générale': 'quiz',
+  'Sciences': 'Sciences',
+  'Histoire': 'Histoire',
+  'Géographie': 'Geographie',
+  'Sport': 'sport',
+  'Divertissement': 'Divertissement',
 };
 
 const categoryModels = Object.fromEntries(
   Object.entries(CATEGORIES).map(([key, value]) => [
     key,
-    mongoose.model(value, quizSchema)
+    mongoose.model(value, quizSchema),
   ])
 );
 
-// Game state management
-class GameRoom {
-  constructor(category, hostId) {
-    this.players = [];
-    this.currentQuestion = null;
-    this.correctAnswer = null;
-    this.questionTimeout = null;
-    this.hasStarted = false;
-    this.host = hostId;
-    this.category = category;
-    this.playerAnswers = new Map();
-    this.questionInProgress = false;
-    this.nextQuestionTimeout = null;
-  }
+const rooms = new Map();
 
-  clearTimeouts() {
-    if (this.questionTimeout) {
-      clearTimeout(this.questionTimeout);
-      this.questionTimeout = null;
+function isValidCategory(category) {
+  return typeof category === 'string' && Object.prototype.hasOwnProperty.call(CATEGORIES, category);
+}
+
+function shuffle(items) {
+  const copy = [...items];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+async function loadQuestions(category, limit) {
+  const docs = await categoryModels[category].find().lean();
+  const questions = shuffle(docs).map(engine.normalizeQuestion);
+  return limit ? questions.slice(0, limit) : questions;
+}
+
+async function loadRounds(configRounds) {
+  const rounds = await Promise.all(
+    configRounds.map(async (round) => ({
+      category: round.category,
+      questions: await loadQuestions(round.category, round.questionCount),
+    }))
+  );
+  const emptyRound = rounds.find((round) => round.questions.length === 0);
+  if (emptyRound) {
+    throw new Error(`Aucune question disponible pour la catégorie ${emptyRound.category}`);
+  }
+  return rounds;
+}
+
+function broadcastRoom(room) {
+  for (const player of room.players) {
+    if (player.connected && player.socketId) {
+      io.to(player.socketId).emit('roomState', engine.getState(room, player.token));
     }
-    if (this.nextQuestionTimeout) {
-      clearTimeout(this.nextQuestionTimeout);
-      this.nextQuestionTimeout = null;
-    }
-  }
-
-  addPlayer(id, name) {
-    this.players.push({ id, name, score: 0 });
-  }
-
-  removePlayer(id) {
-    this.players = this.players.filter(player => player.id !== id);
-    return this.players.length === 0;
-  }
-
-  getPlayerNames() {
-    return this.players.map(player => player.name);
-  }
-
-  resetForNewQuestion() {
-    this.playerAnswers.clear();
-    this.questionInProgress = true;
   }
 }
 
-const rooms = new Map();
+function emitToRoom(room, event, payload) {
+  for (const player of room.players) {
+    if (player.connected && player.socketId) {
+      io.to(player.socketId).emit(event, payload);
+    }
+  }
+}
 
-// Socket.IO event handlers
-io.on("connection", (socket) => {
-  console.log("A user connected");
+function destroyRoom(room) {
+  if (room.timer) clearTimeout(room.timer);
+  if (room.endTimer) clearTimeout(room.endTimer);
+  room.timer = null;
+  room.endTimer = null;
+  rooms.delete(room.id);
+}
 
-  socket.on("joinRoom", (room, name, category) => {
-    const currentRoom = rooms.get(room);
-    
-    // Validate join conditions
-    if (currentRoom?.players.some(player => player.name === name || player.id === socket.id)) {
-      socket.emit("error", "Vous êtes déjà connecté à cette partie");
+function schedulePhase(room) {
+  if (room.timer) clearTimeout(room.timer);
+  const delay = room.phaseEndsAt ? Math.max(0, room.phaseEndsAt - Date.now()) : 0;
+  room.timer = setTimeout(() => {
+    room.timer = null;
+    try {
+      advancePhase(room);
+    } catch (err) {
+      console.error('advancePhase error:', err);
+    }
+  }, delay);
+}
+
+function advancePhase(room) {
+  if (!rooms.has(room.id)) return;
+
+  let result;
+  switch (room.phase) {
+    case 'round_intro':
+      result = engine.beginQuestion(room);
+      break;
+    case 'question':
+      result = engine.closeQuestion(room);
+      break;
+    case 'reveal':
+      result = engine.advanceFromReveal(room);
+      break;
+    case 'round_end':
+      result = engine.advanceFromRoundEnd(room);
+      break;
+    default:
       return;
-    }
+  }
 
-    if (currentRoom?.hasStarted) {
-      socket.emit("error", "Cette partie a déjà commencé. Veuillez choisir un autre numéro de session.");
-      return;
-    }
-
-    socket.join(room);
-
-    if (!currentRoom) {
-      rooms.set(room, new GameRoom(category, socket.id));
-    }
-
-    const gameRoom = rooms.get(room);
-    gameRoom.addPlayer(socket.id, name);
-
-    socket.emit("roomJoined");
-    io.to(room).emit("playerList", gameRoom.getPlayerNames());
-    io.to(room).emit("message", `${name} a rejoint la partie!`);
-  });
-
-  const handleDisconnect = () => {
-    for (const [roomName, gameRoom] of rooms.entries()) {
-      const player = gameRoom.players.find(p => p.id === socket.id);
-      if (player) {
-        const isEmpty = gameRoom.removePlayer(socket.id);
-        
-        if (isEmpty) {
-          gameRoom.clearTimeouts();
-          rooms.delete(roomName);
-        } else {
-          if (gameRoom.host === socket.id) {
-            gameRoom.host = gameRoom.players[0].id;
-          }
-          io.to(roomName).emit("playerList", gameRoom.getPlayerNames());
-          io.to(roomName).emit("message", `${player.name} a quitté la partie.`);
-        }
-      }
-    }
-  };
-
-  socket.on("disconnect", handleDisconnect);
-
-  socket.on("startGame", (room) => {
-    const gameRoom = rooms.get(room);
-    if (gameRoom?.host === socket.id) {
-      gameRoom.hasStarted = true;
-      askNewQuestion(room);
-      io.to(room).emit("gameStarted");
-    }
-  });
-
-  socket.on("submitAnswer", (room, answerIndex) => {
-    const gameRoom = rooms.get(room);
-    if (!gameRoom?.questionInProgress) return;
-
-    const currentPlayer = gameRoom.players.find(player => player.id === socket.id);
-    if (!currentPlayer || gameRoom.playerAnswers.has(socket.id)) return;
-
-    gameRoom.playerAnswers.set(socket.id, answerIndex);
-    const isCorrect = gameRoom.correctAnswer === answerIndex;
-    currentPlayer.score += isCorrect ? 1 : -1;
-
-    io.to(room).emit("playerAnswered", {
-      playerName: currentPlayer.name,
-      isCorrect
-    });
-
-    if (gameRoom.players.every(player => gameRoom.playerAnswers.has(player.id))) {
-      clearTimeout(gameRoom.questionTimeout);
-      endQuestion(room);
-    }
-  });
-
-  socket.on("nextQuestion", (room) => {
-    const gameRoom = rooms.get(room);
-    if (gameRoom && !gameRoom.questionInProgress) {
-      askNewQuestion(room);
-    }
-  });
-});
-
-async function askNewQuestion(room) {
-  const gameRoom = rooms.get(room);
-  if (!gameRoom || gameRoom.players.length === 0 || gameRoom.questionInProgress) {
-    if (!gameRoom?.players.length) rooms.delete(room);
+  if (result?.error) {
+    console.error('advancePhase engine error:', result.error);
     return;
   }
 
-  try {
-    gameRoom.clearTimeouts();
-    gameRoom.resetForNewQuestion();
+  broadcastRoom(room);
+  if (room.phase === 'ended') {
+    room.endTimer = setTimeout(() => destroyRoom(room), CONFIG.ROOM_CLEANUP_DELAY);
+    return;
+  }
+  schedulePhase(room);
+}
 
-    const QuestionModel = categoryModels[gameRoom.category];
-    const questions = await QuestionModel.find();
-    const question = questions[Math.floor(Math.random() * questions.length)];
+function leaveRoom(socket) {
+  const data = socket.data || {};
+  if (!data.roomId || !data.token) return;
+  const room = rooms.get(data.roomId);
+  const { token, roomId } = data;
+  const socketId = socket.id;
+  socket.data = {};
+  if (!room) return;
 
-    if (!rooms.has(room)) return;
+  const player = room.players.find((entry) => entry.token === token);
+  // Connexion remplacée par un nouvel onglet/appareil : l'ancien socket ne touche pas au joueur.
+  if (!player || (player.socketId && player.socketId !== socketId)) return;
 
-    gameRoom.currentQuestion = question;
-    gameRoom.correctAnswer = question.answers.findIndex(answer => answer.correct);
+  const result = engine.disconnectPlayer(room, token);
+  if (result.isEmpty) {
+    destroyRoom(room);
+    return;
+  }
+  broadcastRoom(room);
+}
 
-    io.to(room).emit("newQuestion", {
-      question: question.question,
-      answers: question.answers.map(answer => answer.text),
-      timer: CONFIG.QUESTION_TIMEOUT / 1000,
-    });
+// Socket.IO event handlers
+io.on('connection', (socket) => {
+  socket.on('joinRoom', async (payload) => {
+    const roomId = typeof payload?.room === 'string' ? payload.room.trim() : '';
+    const token = typeof payload?.token === 'string' ? payload.token : '';
+    const mode = payload?.mode === 'team' ? 'team' : 'solo';
+    const name = payload?.name;
 
-    gameRoom.questionTimeout = setTimeout(() => {
-      if (rooms.has(room) && gameRoom.questionInProgress) {
-        endQuestion(room);
+    if (!/^[A-Za-z0-9_-]{1,20}$/.test(roomId)) {
+      socket.emit('error', 'Numéro de session invalide.');
+      return;
+    }
+    if (token.length < 8 || token.length > 64) {
+      socket.emit('error', 'Jeton joueur invalide.');
+      return;
+    }
+
+    if (socket.data?.roomId && socket.data.roomId !== roomId) {
+      leaveRoom(socket);
+    }
+
+    let room = rooms.get(roomId);
+    if (room) {
+      if (room.mode !== mode) {
+        socket.emit('error', mode === 'team' ? 'Cette session est une partie solo.' : 'Cette session est un match par équipes.');
+        return;
       }
-    }, CONFIG.QUESTION_TIMEOUT);
+    } else {
+      if (mode === 'team' && !payload?.create) {
+        socket.emit('error', "Cette partie n'existe pas. Vérifiez le numéro de session.");
+        return;
+      }
+      if (mode === 'solo' && !isValidCategory(payload?.category)) {
+        socket.emit('error', 'Catégorie invalide.');
+        return;
+      }
 
-  } catch (err) {
-    console.error("Error fetching questions:", err);
-    if (rooms.has(room)) {
-      gameRoom.questionInProgress = false;
-      io.to(room).emit("error", "Failed to fetch questions from the database");
+      const created = engine.createRoom({
+        id: roomId,
+        mode,
+        hostToken: token,
+        category: mode === 'solo' ? payload?.category : undefined,
+        teamConfig: mode === 'team' ? payload?.teamConfig : undefined,
+      });
+      if (created.error) {
+        socket.emit('error', created.error);
+        return;
+      }
+      if (mode === 'team' && !created.room.config.rounds.every((round) => isValidCategory(round.category))) {
+        socket.emit('error', 'Catégorie de manche invalide.');
+        return;
+      }
+      room = created.room;
+      rooms.set(roomId, room);
     }
-  }
-}
 
-function endQuestion(room) {
-  const gameRoom = rooms.get(room);
-  if (!gameRoom?.questionInProgress) return;
+    const joined = engine.addPlayer(room, { token, name, team: payload?.team });
+    if (joined.error) {
+      if (room.phase === 'lobby' && room.players.length === 0) destroyRoom(room);
+      socket.emit('error', joined.error);
+      return;
+    }
 
-  gameRoom.clearTimeouts();
-  gameRoom.players.forEach(player => {
-    if (!gameRoom.playerAnswers.has(player.id)) {
-      player.score = player.score || 0;
+    joined.player.socketId = socket.id;
+    socket.data = { roomId, token };
+    socket.emit('roomJoined');
+    broadcastRoom(room);
+
+    if (!joined.reconnected) {
+      emitToRoom(room, 'message', `${joined.player.name} a rejoint la partie!`);
     }
   });
 
-  const scores = gameRoom.players.map(player => ({
-    name: player.name,
-    score: player.score || 0,
-  }));
-
-  io.to(room).emit("questionEnded", {
-    correctAnswer: gameRoom.correctAnswer,
-    scores
+  socket.on('leaveRoom', () => {
+    leaveRoom(socket);
   });
 
-  const winner = gameRoom.players.find(player => (player.score || 0) >= CONFIG.WINNING_THRESHOLD);
+  socket.on('startGame', async () => {
+    const { roomId, token } = socket.data || {};
+    const room = rooms.get(roomId);
+    if (!room) return;
+    if (room.hostToken !== token) {
+      socket.emit('error', "Seul l'hôte peut lancer la partie.");
+      return;
+    }
+    if (room.phase !== 'lobby' || room.starting) return;
 
-  if (winner) {
-    io.to(room).emit("gameOver", { winner: winner.name });
-    rooms.delete(room);
-  } else {
-    gameRoom.questionInProgress = false;
-    gameRoom.nextQuestionTimeout = setTimeout(() => {
-      askNewQuestion(room);
-    }, CONFIG.NEXT_QUESTION_DELAY);
-  }
-}
+    room.starting = true;
+    try {
+      let roundsData;
+      if (room.mode === 'team') {
+        roundsData = await loadRounds(room.config.rounds);
+      } else {
+        const questions = await loadQuestions(room.category);
+        if (!questions.length) {
+          room.starting = false;
+          socket.emit('error', 'Aucune question disponible pour cette catégorie.');
+          return;
+        }
+        roundsData = [{ category: room.category, questions }];
+      }
+
+      if (!rooms.has(roomId)) return;
+      const result = engine.startMatch(room, roundsData);
+      room.starting = false;
+      if (result.error) {
+        socket.emit('error', result.error);
+        return;
+      }
+      broadcastRoom(room);
+      schedulePhase(room);
+    } catch (err) {
+      room.starting = false;
+      console.error('Error fetching questions:', err);
+      socket.emit('error', 'Impossible de charger les questions.');
+    }
+  });
+
+  socket.on('submitAnswer', (payload) => {
+    const { roomId, token } = socket.data || {};
+    const room = rooms.get(roomId);
+    if (!room) return;
+
+    const answerIndex = payload && typeof payload === 'object' ? payload.answerIndex : payload;
+    const result = engine.submitAnswer(room, token, answerIndex);
+    if (result.error) {
+      socket.emit('error', result.error);
+      return;
+    }
+    if (result.duplicate) return;
+
+    if (result.allAnswered) {
+      if (room.timer) clearTimeout(room.timer);
+      room.timer = null;
+      const closed = engine.closeQuestion(room);
+      if (closed.error) return;
+      broadcastRoom(room);
+      schedulePhase(room);
+      return;
+    }
+    broadcastRoom(room);
+  });
+
+  socket.on('disconnect', () => {
+    leaveRoom(socket);
+  });
+});
 
 // Express routes
 app.get('/', (req, res) => {

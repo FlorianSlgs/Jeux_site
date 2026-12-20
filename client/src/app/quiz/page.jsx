@@ -1,62 +1,19 @@
 'use client';
 
-import { useState, useEffect, Suspense } from 'react';
+import { useState, useEffect, useRef, Suspense } from 'react';
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 import { useRouter, useSearchParams } from 'next/navigation';
-import io from 'socket.io-client';
+import { getSocket, getPlayerToken } from '@/lib/socket';
 
-let socket;
-
-const initSocket = () => {
-  if (!socket) {
-    const socketUrl = process.env.NEXT_PUBLIC_API_URL;
-    console.log('Attempting to connect to:', socketUrl);
-
-    socket = io(socketUrl, {
-      reconnection: true,
-      reconnectionAttempts: 5,
-      reconnectionDelay: 1000,
-      transports: ['websocket', 'polling'],
-      secure: true,
-      rejectUnauthorized: false,
-      withCredentials: true,
-      timeout: 10000
-    });
-
-    socket.on('connect', () => {
-      console.log('Socket connected successfully!');
-    });
-
-    socket.on('connect_error', (error) => {
-      console.error('Socket connection error:', error);
-      toast.error(`Socket connection error: ${error.message}`, {
-        position: "top-right",
-        autoClose: 5000,
-        hideProgressBar: false,
-        closeOnClick: true,
-        pauseOnHover: true,
-        draggable: true,
-        progress: undefined,
-        theme: "dark",
-      });
-    });
-
-    socket.on('error', (error) => {
-      console.error('Socket error:', error);
-      toast.error(`Socket error: ${error.message}`, {
-        position: "top-right",
-        autoClose: 5000,
-        hideProgressBar: false,
-        closeOnClick: true,
-        pauseOnHover: true,
-        draggable: true,
-        progress: undefined,
-        theme: "dark",
-      });
-    });
-  }
-  return socket;
+const toastOptions = {
+  position: 'top-right',
+  autoClose: 5000,
+  hideProgressBar: false,
+  closeOnClick: true,
+  pauseOnHover: true,
+  draggable: true,
+  theme: 'dark',
 };
 
 function QuizContent() {
@@ -64,188 +21,126 @@ function QuizContent() {
   const searchParams = useSearchParams();
   const category = searchParams.get('category');
 
+  const [name, setName] = useState('');
+  const [room, setRoom] = useState('');
+  const [info, setInfo] = useState(false);
+  const [state, setState] = useState(null);
+  const [seconds, setSeconds] = useState(0);
+  const [isConnecting, setIsConnecting] = useState(false);
+  const lastJoinRef = useRef(null);
+
   useEffect(() => {
     if (!category) {
       router.replace('/quiz?category=Culture%20G%C3%A9n%C3%A9rale');
     }
   }, [category, router]);
 
-  const [name, setName] = useState('');
-  const [room, setRoom] = useState('');
-  const [info, setInfo] = useState(false);
-  const [question, setQuestion] = useState('');
-  const [options, setOptions] = useState([]);
-  const [seconds, setSeconds] = useState(0);
-  const [scores, setScores] = useState([]);
-  const [winner, setWinner] = useState('');
-  const [selectedAnswerIndex, setSelectedAnswerIndex] = useState(null);
-  const [correctAnswerIndex, setCorrectAnswerIndex] = useState(null);
-  const [players, setPlayers] = useState([]);
-  const [isHost, setIsHost] = useState(false);
-  const [hasGameStarted, setHasGameStarted] = useState(false);
-  const [isConnecting, setIsConnecting] = useState(false);
-  const [previousRoom, setPreviousRoom] = useState('');
-  const [hasAnswered, setHasAnswered] = useState(false);
-  const [questionEnded, setQuestionEnded] = useState(false);
-  const [playerAnswers, setPlayerAnswers] = useState(new Map());
-
   useEffect(() => {
-    socket = initSocket();
+    const socket = getSocket();
 
-    socket.on('playerList', (players) => {
-      console.log('Received player list:', players);
-      setPlayers(players);
-    });
-
-    socket.on('roomJoined', () => {
-      console.log('Room joined successfully');
+    const onConnect = () => {
+      if (lastJoinRef.current) {
+        socket.emit('joinRoom', lastJoinRef.current);
+      }
+    };
+    const onRoomState = (snapshot) => setState(snapshot);
+    const onRoomJoined = () => {
       setIsConnecting(false);
       setInfo(true);
-    });
-
-    socket.on('message', (message) => {
-      toast(message, {
-        position: "top-right",
-        autoClose: 1000,
-        hideProgressBar: true,
-        closeOnClick: true,
-        pauseOnHover: false,
-        draggable: true,
-        progress: undefined,
-        theme: "dark",
-      });
-    });
-
-    socket.on('gameStarted', () => {
-      console.log('Game started');
-      setHasGameStarted(true);
-    });
-
-    socket.on('newQuestion', (data) => {
-      console.log('New question received:', data);
-      setQuestion(data.question);
-      setOptions(data.answers);
-      setSeconds(data.timer);
-      setSelectedAnswerIndex(null);
-      setCorrectAnswerIndex(null);
-      setHasAnswered(false);
-      setQuestionEnded(false);
-      setPlayerAnswers(new Map());
-    });
-
-    socket.on('playerAnswered', (data) => {
-      setPlayerAnswers(prev => {
-        const newMap = new Map(prev);
-        newMap.set(data.playerName, data.isCorrect);
-        return newMap;
-      });
-    });
-
-    socket.on('questionEnded', (data) => {
-      console.log('Question ended:', data);
-      setCorrectAnswerIndex(data.correctAnswer);
-      setQuestionEnded(true);
-      setScores(data.scores);
-      
-      setTimeout(() => {
-        setQuestionEnded(false);
-        setHasAnswered(false);
-        setSelectedAnswerIndex(null);
-      }, 5000);
-    });
-
-    socket.on('gameOver', (data) => {
-      console.log('Game over, winner:', data.winner);
-      setWinner(data.winner);
-    });
-
-    socket.on('error', (message) => {
-      console.error('Socket error:', message);
+    };
+    const onMessage = (message) => {
+      toast(message, { position: 'top-right', autoClose: 1000, hideProgressBar: true, closeOnClick: true, theme: 'dark' });
+    };
+    const onError = (message) => {
       setIsConnecting(false);
-      toast.error(`Error: ${message}`, {
-        position: "top-right",
-        autoClose: 5000,
-        hideProgressBar: false,
-        closeOnClick: true,
-        pauseOnHover: true,
-        draggable: true,
-        progress: undefined,
-        theme: "dark",
-      });
-      setRoom('');
-    });
+      toast.error(`Error: ${message}`, toastOptions);
+    };
 
-    socket.on('leaveRoom', () => {
-      setInfo(false);
-    });
+    socket.on('connect', onConnect);
+    socket.on('roomState', onRoomState);
+    socket.on('roomJoined', onRoomJoined);
+    socket.on('message', onMessage);
+    socket.on('error', onError);
 
-    socket.on('disconnect', () => {
-      console.log('Socket disconnected');
-      setPreviousRoom('');
-    });
+    if (socket.connected && lastJoinRef.current) socket.emit('joinRoom', lastJoinRef.current);
 
     return () => {
-      if (socket) {
-        socket.off('playerList');
-        socket.off('roomJoined');
-        socket.off('message');
-        socket.off('gameStarted');
-        socket.off('newQuestion');
-        socket.off('playerAnswered');
-        socket.off('questionEnded');
-        socket.off('gameOver');
-        socket.off('error');
-        socket.off('leaveRoom');
-        socket.off('disconnect');
-      }
+      socket.off('connect', onConnect);
+      socket.off('roomState', onRoomState);
+      socket.off('roomJoined', onRoomJoined);
+      socket.off('message', onMessage);
+      socket.off('error', onError);
     };
   }, []);
 
   useEffect(() => {
-    if (seconds > 0 && !questionEnded) {
-      const timerId = setInterval(() => {
-        setSeconds((prevSeconds) => prevSeconds - 1);
-      }, 1000);
-      return () => clearInterval(timerId);
+    if (!state || state.phase !== 'question' || state.remainingSeconds === null) {
+      setSeconds(0);
+      return;
     }
-  }, [seconds, questionEnded]);
-
-  useEffect(() => {
-    if (players.length > 0 && players[0] === name) {
-      setIsHost(true);
-    }
-  }, [players, name]);
+    setSeconds(state.remainingSeconds);
+    const timerId = setInterval(() => {
+      setSeconds((prevSeconds) => Math.max(0, prevSeconds - 1));
+    }, 1000);
+    return () => clearInterval(timerId);
+  }, [state]);
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (name && room && !isConnecting) {
-      console.log('Attempting to join room:', room);
-      setIsConnecting(true);
-      if (previousRoom) {
-        socket.emit('leaveRoom', previousRoom);
-      }
-      socket.emit('joinRoom', room, name, category);
-      setPreviousRoom(room);
-    }
+    if (!name || !room || isConnecting) return;
+    setIsConnecting(true);
+    const payload = {
+      room: room.trim(),
+      name,
+      category,
+      token: getPlayerToken(),
+      mode: 'solo',
+    };
+    lastJoinRef.current = payload;
+    getSocket().emit('joinRoom', payload);
   };
 
   const handleAnswer = (answerIndex) => {
-    if (!hasAnswered && !questionEnded) {
-      setSelectedAnswerIndex(answerIndex);
-      setHasAnswered(true);
-      socket.emit('submitAnswer', room, answerIndex);
-    }
+    if (hasAnswered || questionEnded) return;
+    getSocket().emit('submitAnswer', { answerIndex });
   };
 
   const handleStartGame = () => {
-    socket.emit('startGame', room, category);
+    getSocket().emit('startGame', room.trim());
   };
+
+  const handleLeave = () => {
+    lastJoinRef.current = null;
+    getSocket().emit('leaveRoom');
+    setInfo(false);
+    setState(null);
+  };
+
+  const phase = state?.phase;
+  const players = state?.players ?? [];
+  const hasGameStarted = state && phase !== 'lobby';
+  const question = state?.question?.text ?? '';
+  const options = state?.question?.answers ?? [];
+  const questionEnded = phase === 'reveal' || phase === 'ended';
+  const correctAnswerIndex = phase === 'reveal' ? state.correctAnswer : null;
+  const selectedAnswerIndex = state?.you?.selectedAnswer ?? null;
+  const hasAnswered = Boolean(state?.you?.answered);
+  const resultByName = new Map((state?.results ?? []).map((result) => [result.name, result.correct]));
+  const winningScore = state?.config?.winningScore ?? 5;
+  const questionTime = state?.config?.questionTime ?? 10;
+  const winner = phase === 'ended' ? state?.winner?.name : null;
 
   if (winner) {
     return (
       <div className="min-h-screen bg-gray-200 flex items-center justify-center">
         <div className="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
           <h1 className="text-3xl font-bold text-center text-indigo-600">Le gagnant est {winner}</h1>
+          <button
+            onClick={handleLeave}
+            className="w-full bg-indigo-600 text-white py-2 px-4 rounded-lg hover:bg-indigo-700 mt-6"
+          >
+            Retour
+          </button>
         </div>
       </div>
     );
@@ -287,23 +182,35 @@ function QuizContent() {
     );
   }
 
+  if (!state) {
+    return (
+      <div className="min-h-screen bg-gray-200 flex items-center justify-center">
+        <div className="bg-white p-8 rounded-lg shadow-md">
+          <p className="text-xl text-gray-600">Chargement...</p>
+        </div>
+      </div>
+    );
+  }
+
   if (!hasGameStarted) {
     return (
-      <div className="min-h-screen bg-gray-200 flex items-center justify-center"> 
+      <div className="min-h-screen bg-gray-200 flex items-center justify-center">
         <div className="bg-white p-8 rounded-lg shadow-md w-full max-w-md">
           <h1 className="text-3xl font-bold text-center text-indigo-600">Salle d&apos;attente</h1>
-          <p className="text-center text-gray-700">Numéro de session: {room}</p>
+          <p className="text-center text-gray-700">Numéro de session: {state.room}</p>
           <p className="text-justify text-gray-700"><strong>Règles du jeu :</strong><br/>
-          Chaque joueur dispose de 10 secondes pour répondre à la question.
+          Chaque joueur dispose de {questionTime} secondes pour répondre à la question.
           Une bonne réponse rapporte 1 point, une mauvaise réponse fait perdre 1 point, et l&apos;absence de réponse ne rapporte aucun point.<br/>
-          <strong>Le premier joueur à atteindre 5 points remporte la partie.</strong></p>
+          <strong>Le premier joueur à atteindre {winningScore} points remporte la partie.</strong></p>
           <ToastContainer />
           <ul className="mt-4">
             {players.map((player, index) => (
-              <li key={index} className="py-2 px-4 bg-gray-200 rounded-lg mt-2">{player}</li>
+              <li key={index} className="py-2 px-4 bg-gray-200 rounded-lg mt-2">
+                {player.name}{player.connected ? '' : ' (déconnecté)'}
+              </li>
             ))}
           </ul>
-          {isHost && (
+          {state.isHost && (
             <button
               onClick={handleStartGame}
               className="w-full bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700 mt-4"
@@ -311,22 +218,33 @@ function QuizContent() {
               Commencer
             </button>
           )}
+          <button
+            onClick={handleLeave}
+            className="w-full bg-gray-300 text-gray-700 py-2 px-4 rounded-lg hover:bg-gray-400 mt-2"
+          >
+            Quitter
+          </button>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen bg-gray-200 flex items-center justify-center">  
+    <div className="min-h-screen bg-gray-200 flex items-center justify-center">
       <div className="p-6">
         <h1 className="text-3xl font-bold text-center text-indigo-600">Quiz en ligne</h1>
-        <p className="text-sm text-gray-500 text-center mt-2">Numéro de session: {room}</p>
+        <p className="text-sm text-gray-500 text-center mt-2">Numéro de session: {state.room}</p>
         <ToastContainer />
         {question ? (
           <div className="mt-6 p-4 bg-white shadow rounded-lg">
-            <p className="text-lg font-medium text-gray-700 text-center mb-4">
-              Temps restant: <span className="font-bold text-red-500">{seconds}s</span>
-            </p>
+            {phase === 'question' && (
+              <p className="text-lg font-medium text-gray-700 text-center mb-4">
+                Temps restant: <span className="font-bold text-red-500">{seconds}s</span>
+              </p>
+            )}
+            {phase === 'reveal' && (
+              <p className="text-sm font-medium text-gray-500 text-center mb-4">Question suivante...</p>
+            )}
             <div className="mb-4">
               <p className="text-lg text-gray-800 font-semibold text-center">{question}</p>
             </div>
@@ -336,14 +254,14 @@ function QuizContent() {
                   <button
                     className={`w-full px-4 py-2 text-left rounded-lg focus:ring-2 focus:ring-indigo-500 transition-colors duration-300 ${
                       questionEnded ? (
-                        correctAnswerIndex === index 
-                          ? "bg-green-200" 
-                          : selectedAnswerIndex === index 
-                            ? (correctAnswerIndex === selectedAnswerIndex ? "bg-green-200" : "bg-red-200")
-                            : "bg-gray-200"
+                        correctAnswerIndex === index
+                          ? 'bg-green-200'
+                          : selectedAnswerIndex === index
+                            ? 'bg-red-200'
+                            : 'bg-gray-200'
                       ) : hasAnswered && selectedAnswerIndex === index
-                        ? "bg-yellow-200"
-                        : "bg-gray-200 hover:bg-gray-300"
+                        ? 'bg-yellow-200'
+                        : 'bg-gray-200 hover:bg-gray-300'
                     }`}
                     onClick={() => handleAnswer(index)}
                     disabled={hasAnswered || questionEnded}
@@ -354,13 +272,13 @@ function QuizContent() {
               ))}
             </ul>
             <div className="mt-6 space-y-2">
-              {scores.map((player, index) => (
+              {players.map((player, index) => (
                 <p
                   key={index}
                   className={`
                     text-sm font-medium flex justify-between p-2 rounded
-                    ${questionEnded && playerAnswers.has(player.name)
-                      ? playerAnswers.get(player.name)
+                    ${questionEnded && resultByName.has(player.name)
+                      ? resultByName.get(player.name)
                         ? 'text-green-600 bg-green-100'
                         : 'text-red-600 bg-red-100'
                       : 'text-gray-700'
@@ -368,7 +286,7 @@ function QuizContent() {
                   `}
                 >
                   <span>{player.name}</span>
-                  <span>{player.score} / 5</span>
+                  <span>{player.score} / {winningScore}</span>
                 </p>
               ))}
             </div>
