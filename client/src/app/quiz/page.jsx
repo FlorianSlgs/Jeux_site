@@ -55,12 +55,19 @@ function QuizContent() {
       setIsConnecting(false);
       toast.error(`Error: ${message}`, toastOptions);
     };
+    const onRoomSuggestion = ({ room: suggested, message }) => {
+      setIsConnecting(false);
+      setRoom(suggested);
+      if (lastJoinRef.current) lastJoinRef.current = { ...lastJoinRef.current, room: suggested };
+      toast.info(message, toastOptions);
+    };
 
     socket.on('connect', onConnect);
     socket.on('roomState', onRoomState);
     socket.on('roomJoined', onRoomJoined);
     socket.on('message', onMessage);
     socket.on('error', onError);
+    socket.on('roomSuggestion', onRoomSuggestion);
 
     if (socket.connected && lastJoinRef.current) socket.emit('joinRoom', lastJoinRef.current);
 
@@ -70,6 +77,7 @@ function QuizContent() {
       socket.off('roomJoined', onRoomJoined);
       socket.off('message', onMessage);
       socket.off('error', onError);
+      socket.off('roomSuggestion', onRoomSuggestion);
     };
   }, []);
 

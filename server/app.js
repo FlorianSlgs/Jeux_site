@@ -58,6 +58,14 @@ const categoryModels = Object.fromEntries(
 
 const rooms = new Map();
 
+function generateAvailableRoomId() {
+  for (let attempt = 0; attempt < 1000; attempt += 1) {
+    const id = String(Math.floor(1000 + Math.random() * 9000));
+    if (!rooms.has(id)) return id;
+  }
+  return `q${Date.now().toString(36)}`;
+}
+
 function isValidCategory(category) {
   return typeof category === 'string' && Object.prototype.hasOwnProperty.call(CATEGORIES, category);
 }
@@ -229,6 +237,18 @@ io.on('connection', (socket) => {
 
     let room = rooms.get(roomId);
     if (room) {
+      const isClassicTaken = mode === 'solo' && (
+        room.mode !== 'solo'
+        || (room.phase !== 'lobby' && !room.players.some((player) => player.token === token))
+      );
+      if (isClassicTaken) {
+        const suggested = generateAvailableRoomId();
+        socket.emit('roomSuggestion', {
+          room: suggested,
+          message: `Numéro déjà pris — numéro disponible proposé : ${suggested}`,
+        });
+        return;
+      }
       if (room.mode !== mode) {
         socket.emit('error', mode === 'team' ? 'Cette session est une partie solo.' : 'Cette session est un match par équipes.');
         return;
