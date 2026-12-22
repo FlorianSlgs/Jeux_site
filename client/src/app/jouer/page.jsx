@@ -17,12 +17,20 @@ function RulesRecap({ onBack }) {
         <li>Première équipe à obtenir les 6 points gagne.</li>
       </ul>
 
-      <Link
-        href="/match"
-        className="block w-full text-center bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 font-bold mt-6"
-      >
-        Lancer le mode par équipes
-      </Link>
+      <div className="grid grid-cols-2 gap-3 mt-6">
+        <Link
+          href="/match"
+          className="text-center bg-green-600 text-white py-3 rounded-xl hover:bg-green-700 font-bold"
+        >
+          📱 Téléphone de contrôle
+        </Link>
+        <Link
+          href="/match/ecran"
+          className="text-center bg-indigo-600 text-white py-3 rounded-xl hover:bg-indigo-700 font-bold"
+        >
+          🖥️ Écran de quiz
+        </Link>
+      </div>
       <button
         type="button"
         onClick={onBack}
