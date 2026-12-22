@@ -15,7 +15,10 @@ const teamQuestionSchema = new mongoose.Schema({
   options: [String],
   answerIndex: Number,
   visual: String,
+  imageUrl: String,
   melody: String,
+  audioUrl: String,
+  youtubeUrl: String,
   letters: [String],
   items: [String],
 });

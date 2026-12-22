@@ -109,7 +109,16 @@ export function QuestionBody({ question, large = false }) {
         {question.prompt}
       </p>
 
-      {question.visual && (
+      {question.imageUrl ? (
+        <div className="flex justify-center my-6">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={question.imageUrl}
+            alt={question.prompt}
+            className={`rounded-2xl object-contain ${large ? 'max-h-[55vh] max-w-full' : 'max-h-64 max-w-full'}`}
+          />
+        </div>
+      ) : question.visual && (
         <div className={`text-center leading-none my-6 ${large ? 'text-[9rem] md:text-[13rem]' : 'text-8xl'}`}>
           {question.visual}
         </div>
@@ -158,7 +167,7 @@ export function QuestionBody({ question, large = false }) {
         </div>
       )}
 
-      {question.melody && !large && (
+      {(question.audioUrl || question.youtubeUrl || question.melody) && !large && (
         <p className="mt-4 text-center text-sm text-gray-500">🎧 Le son est diffusé sur l&apos;écran.</p>
       )}
     </div>

@@ -5,24 +5,75 @@ import { getSocket } from '@/lib/socket';
 import { POINT_TYPES, pointInfo, TeamPoints, AnswerBox, QuestionBody } from '../components';
 import { playMelody, stopMelody, unlockAudio } from '../audio';
 
-function ScreenAudioPlayer({ question, soundReady, onEnable }) {
-  useEffect(() => {
-    if (!soundReady || !question?.melody) return undefined;
-    playMelody(question.melody);
-    return () => stopMelody();
-  }, [question?.id, question?.melody, soundReady]);
+function getYoutubeId(url) {
+  if (!url) return null;
+  const match = String(url).match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([A-Za-z0-9_-]{6,})/);
+  if (match) return match[1];
+  return /^[A-Za-z0-9_-]{6,}$/.test(url) ? url : null;
+}
 
-  if (!question?.melody) return null;
+function YoutubeReveal({ url }) {
+  const videoId = getYoutubeId(url);
+  if (!videoId) return null;
+  return (
+    <div className="mt-6">
+      <iframe
+        src={`https://www.youtube.com/embed/${videoId}?autoplay=1&rel=0&modestbranding=1&playsinline=1`}
+        title="Vidéo YouTube"
+        className="w-full aspect-video rounded-2xl"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        allowFullScreen
+      />
+    </div>
+  );
+}
+
+function ScreenAudioPlayer({ question, soundReady, onEnable }) {
+  const audioRef = useRef(null);
+  const [youtubeKey, setYoutubeKey] = useState(0);
+  const youtubeId = getYoutubeId(question?.youtubeUrl);
+  const hasMedia = Boolean(youtubeId || question?.audioUrl || question?.melody);
+
+  const play = () => {
+    if (youtubeId) {
+      setYoutubeKey((key) => key + 1);
+      return;
+    }
+    if (question?.audioUrl) {
+      if (!audioRef.current) audioRef.current = new Audio(question.audioUrl);
+      audioRef.current.currentTime = 0;
+      audioRef.current.play().catch(() => {});
+      return;
+    }
+    if (question?.melody) playMelody(question.melody);
+  };
+
+  useEffect(() => {
+    if (!soundReady || youtubeId) return undefined;
+    if (question?.audioUrl) {
+      const audio = new Audio(question.audioUrl);
+      audioRef.current = audio;
+      audio.play().catch(() => {});
+      return () => audio.pause();
+    }
+    if (question?.melody) {
+      playMelody(question.melody);
+      return () => stopMelody();
+    }
+    return undefined;
+  }, [question?.id, question?.audioUrl, question?.melody, youtubeId, soundReady]);
+
+  if (!hasMedia) return null;
 
   return (
-    <div className="flex justify-center mt-6">
+    <div className="flex flex-col items-center gap-4 mt-6">
       {soundReady ? (
         <button
           type="button"
-          onClick={() => playMelody(question.melody)}
+          onClick={play}
           className="px-6 py-3 rounded-xl bg-fuchsia-600 hover:bg-fuchsia-500 text-xl font-bold"
         >
-          ▶ Réécouter la mélodie
+          ▶ Réécouter
         </button>
       ) : (
         <button
@@ -32,6 +83,16 @@ function ScreenAudioPlayer({ question, soundReady, onEnable }) {
         >
           🔊 Activer le son et écouter
         </button>
+      )}
+      {soundReady && youtubeId && (
+        <iframe
+          key={`${question.id}-${youtubeKey}`}
+          src={`https://www.youtube.com/embed/${youtubeId}?autoplay=1&controls=0&modestbranding=1&rel=0&playsinline=1`}
+          title="Extrait audio YouTube"
+          allow="autoplay; encrypted-media"
+          className="pointer-events-none opacity-0"
+          style={{ position: 'fixed', width: '1px', height: '1px', left: '-9999px' }}
+        />
       )}
     </div>
   );
@@ -234,6 +295,7 @@ export default function MatchScreenPage() {
         <p className="text-2xl text-slate-300 mt-2">Réponse affichée — validation sur le téléphone…</p>
         <div className="bg-white text-gray-900 rounded-3xl p-8 mt-6 shadow-2xl">
           <AnswerBox answer={state.answer} large />
+          <YoutubeReveal url={state.question?.youtubeUrl} />
         </div>
       </div>
     );
@@ -249,6 +311,7 @@ export default function MatchScreenPage() {
         <p className="text-3xl text-slate-300 mt-2">{team?.name}</p>
         <div className="bg-white text-gray-900 rounded-3xl p-8 mt-6 shadow-2xl">
           <AnswerBox answer={state.answer} large />
+          <YoutubeReveal url={state.question?.youtubeUrl} />
           <p className="text-2xl font-bold mt-4 text-gray-700">
             {result?.pointAwarded
               ? `Point ${info.icon} ${info.label} gagné !`
@@ -287,6 +350,7 @@ export default function MatchScreenPage() {
         <div className="bg-white text-gray-900 rounded-3xl p-8 md:p-12 mt-6 shadow-2xl">
           <QuestionBody question={state.question} large />
           <AnswerBox answer={state.answer} large />
+          <YoutubeReveal url={state.question?.youtubeUrl} />
         </div>
       </div>
     );
@@ -300,6 +364,7 @@ export default function MatchScreenPage() {
         {state.question && (
           <div className="bg-white text-gray-900 rounded-3xl p-8 md:p-12 mt-6 shadow-2xl">
             <QuestionBody question={state.question} large />
+            <YoutubeReveal url={state.question?.youtubeUrl} />
           </div>
         )}
       </div>
@@ -317,6 +382,7 @@ export default function MatchScreenPage() {
         </p>
         <div className="bg-white text-gray-900 rounded-3xl p-8 mt-6 shadow-2xl">
           <AnswerBox answer={state.answer} large />
+          <YoutubeReveal url={state.question?.youtubeUrl} />
         </div>
       </div>
     );

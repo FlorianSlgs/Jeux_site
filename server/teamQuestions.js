@@ -3,7 +3,7 @@
 // Banque de questions en dur pour le mode 2 équipes (à migrer vers MongoDB plus tard).
 // Pour chronologie : `items` est l'ordre affiché à l'écran, `answer` le bon ordre.
 // Pour lettres : `letters` est l'ordre affiché, `answer` le mot attendu.
-// Pour audio : `melody` est une suite de notes (nom + octave, séparées par des espaces).
+// Pour visuelle : `imageUrl` (Unsplash ou autre URL). Pour audio : `youtubeUrl`.
 
 module.exports = {
   classique: [
@@ -30,46 +30,74 @@ module.exports = {
     {
       id: 'visuelle-1',
       type: 'visuelle',
-      prompt: 'Quel animal est représenté ?',
-      visual: '🦒',
-      answer: 'Une girafe',
+      prompt: 'Quel monument est représenté ?',
+      imageUrl: 'https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80',
+      answer: 'La tour Eiffel',
     },
     {
       id: 'visuelle-2',
       type: 'visuelle',
-      prompt: 'Quel pays ce drapeau représente-t-il ?',
-      visual: '🇯🇵',
-      answer: 'Le Japon',
+      prompt: 'Quel animal est représenté ?',
+      imageUrl: 'https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=1200&q=80',
+      answer: 'Le panda géant',
     },
     {
       id: 'visuelle-3',
       type: 'visuelle',
-      prompt: 'Quel phénomène naturel est représenté ?',
-      visual: '🌋',
-      answer: 'Une éruption volcanique',
+      prompt: 'Quel monument romain est représenté ?',
+      imageUrl: 'https://images.unsplash.com/photo-1552832230-c0197dd311b5?auto=format&fit=crop&w=1200&q=80',
+      answer: 'Le Colisée',
+    },
+    {
+      id: 'visuelle-4',
+      type: 'visuelle',
+      prompt: 'Quel site archéologique est représenté ?',
+      imageUrl: 'https://images.unsplash.com/photo-1526392060635-9d6019884377?auto=format&fit=crop&w=1200&q=80',
+      answer: 'Le Machu Picchu',
+    },
+    {
+      id: 'visuelle-5',
+      type: 'visuelle',
+      prompt: 'Quel animal au long cou est représenté ?',
+      imageUrl: 'https://images.unsplash.com/photo-1534567153574-2b12153a87f0?auto=format&fit=crop&w=1200&q=80',
+      answer: 'La girafe',
     },
   ],
   audio: [
     {
       id: 'audio-1',
       type: 'audio',
-      prompt: 'Quel est cet air célèbre ?',
-      melody: 'C4 C4 C4 D4 E4 D4 C4 C4 C4 D4 E4 D4',
-      answer: 'Au clair de la lune',
+      prompt: 'Quelle est cette musique ?',
+      youtubeUrl: 'https://www.youtube.com/watch?v=dQw4w9WgXcQ',
+      answer: 'Never Gonna Give You Up – Rick Astley',
     },
     {
       id: 'audio-2',
       type: 'audio',
-      prompt: 'Quel est cet air célèbre ?',
-      melody: 'C4 D4 E4 C4 C4 D4 E4 C4 E4 F4 G4 E4 F4 G4',
-      answer: 'Frère Jacques',
+      prompt: 'Quelle est cette musique ?',
+      youtubeUrl: 'https://www.youtube.com/watch?v=fJ9rUzIMcZQ',
+      answer: 'Bohemian Rhapsody – Queen',
     },
     {
       id: 'audio-3',
       type: 'audio',
-      prompt: 'Quel est cet air célèbre ?',
-      melody: 'C4 C4 G4 G4 A4 A4 G4 F4 F4 E4 E4 D4 D4 C4',
-      answer: 'Ah ! vous dirai-je, maman',
+      prompt: 'Quelle est cette musique ?',
+      youtubeUrl: 'https://www.youtube.com/watch?v=Zi_XLOBDo_Y',
+      answer: 'Billie Jean – Michael Jackson',
+    },
+    {
+      id: 'audio-4',
+      type: 'audio',
+      prompt: 'Quelle est cette musique ?',
+      youtubeUrl: 'https://www.youtube.com/watch?v=9bZkp7q19f0',
+      answer: 'Gangnam Style – PSY',
+    },
+    {
+      id: 'audio-5',
+      type: 'audio',
+      prompt: 'Quelle est cette musique ?',
+      youtubeUrl: 'https://www.youtube.com/watch?v=kJQP7kiw5Fk',
+      answer: 'Despacito – Luis Fonsi feat. Daddy Yankee',
     },
   ],
   qcm: [

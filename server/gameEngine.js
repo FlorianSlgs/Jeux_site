@@ -52,7 +52,7 @@ function publicQuestion(question) {
     type: question.type,
     prompt: question.prompt,
   };
-  for (const field of ['options', 'visual', 'melody', 'letters', 'items']) {
+  for (const field of ['options', 'visual', 'imageUrl', 'melody', 'audioUrl', 'youtubeUrl', 'letters', 'items']) {
     if (question[field] !== undefined) result[field] = question[field];
   }
   return result;

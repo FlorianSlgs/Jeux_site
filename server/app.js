@@ -136,7 +136,7 @@ function normalizeDbTeamQuestion(doc, type) {
     prompt: doc.prompt.trim(),
     answer: doc.answer,
   };
-  for (const field of ['options', 'answerIndex', 'visual', 'melody', 'letters', 'items']) {
+  for (const field of ['options', 'answerIndex', 'visual', 'imageUrl', 'melody', 'audioUrl', 'youtubeUrl', 'letters', 'items']) {
     if (doc[field] !== undefined) question[field] = doc[field];
   }
 
@@ -151,12 +151,17 @@ function normalizeDbTeamQuestion(doc, type) {
     return valid ? question : null;
   }
   if (type === 'audio') {
-    return typeof question.answer === 'string' && question.answer.trim() && typeof question.melody === 'string'
+    const hasMedia = (typeof question.melody === 'string' && question.melody.trim())
+      || (typeof question.audioUrl === 'string' && question.audioUrl.trim())
+      || (typeof question.youtubeUrl === 'string' && question.youtubeUrl.trim());
+    return typeof question.answer === 'string' && question.answer.trim() && hasMedia
       ? question
       : null;
   }
   if (type === 'visuelle') {
-    return typeof question.answer === 'string' && question.answer.trim() && question.visual
+    const hasMedia = Boolean(question.visual)
+      || (typeof question.imageUrl === 'string' && question.imageUrl.trim());
+    return typeof question.answer === 'string' && question.answer.trim() && hasMedia
       ? question
       : null;
   }
