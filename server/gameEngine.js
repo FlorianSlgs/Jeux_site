@@ -3,60 +3,35 @@
 // Moteur de jeu pur : aucun accès réseau, base de données ou timer.
 // L'état d'une room est modifié ici, app.js gère les timers et Socket.IO.
 
+const TEAM_QUESTIONS = require('./teamQuestions');
+
 const SOLO_CONFIG = { questionTime: 10, revealTime: 5, winningScore: 5 };
-const TEAM_LIMITS = {
-  minRounds: 1,
-  maxRounds: 5,
-  minQuestions: 1,
-  maxQuestions: 10,
+const SOLO_LIMITS = {
   minQuestionTime: 5,
   maxQuestionTime: 60,
-  roundIntroTime: 4,
-  revealTime: 5,
-  roundEndTime: 4,
 };
-
+const TEAM_POINT_TYPES = ['classique', 'visuelle', 'audio', 'qcm', 'chronologie', 'lettres'];
+const TEAM_WINNING_SCORE = TEAM_POINT_TYPES.length;
 const TEAM_IDS = ['A', 'B'];
 
 function isTeamId(team) {
   return team === 'A' || team === 'B';
 }
 
+function otherTeamId(teamId) {
+  return teamId === 'A' ? 'B' : 'A';
+}
+
 function normalizeTeamConfig(raw) {
   if (!raw || typeof raw !== 'object') return { error: 'Configuration de match invalide.' };
-  const roundsInput = Array.isArray(raw.rounds) ? raw.rounds : [];
-  if (roundsInput.length < TEAM_LIMITS.minRounds || roundsInput.length > TEAM_LIMITS.maxRounds) {
-    return { error: `Le nombre de manches doit être compris entre ${TEAM_LIMITS.minRounds} et ${TEAM_LIMITS.maxRounds}.` };
-  }
-
-  const rounds = [];
-  for (const entry of roundsInput) {
-    const category = typeof entry?.category === 'string' ? entry.category.trim() : '';
-    if (!category) return { error: 'Catégorie de manche invalide.' };
-    const questionCount = Number(entry?.questionCount);
-    if (!Number.isInteger(questionCount) || questionCount < TEAM_LIMITS.minQuestions || questionCount > TEAM_LIMITS.maxQuestions) {
-      return { error: `Chaque manche doit contenir entre ${TEAM_LIMITS.minQuestions} et ${TEAM_LIMITS.maxQuestions} questions.` };
-    }
-    rounds.push({ category, questionCount });
-  }
-
-  const questionTime = raw.questionTime === undefined ? 15 : Number(raw.questionTime);
-  if (!Number.isInteger(questionTime) || questionTime < TEAM_LIMITS.minQuestionTime || questionTime > TEAM_LIMITS.maxQuestionTime) {
-    return { error: `Temps par question invalide (${TEAM_LIMITS.minQuestionTime} à ${TEAM_LIMITS.maxQuestionTime} s).` };
-  }
-
   const names = raw.teamNames && typeof raw.teamNames === 'object' ? raw.teamNames : {};
   const nameA = typeof names.A === 'string' && names.A.trim() ? names.A.trim().slice(0, 24) : 'Équipe A';
   const nameB = typeof names.B === 'string' && names.B.trim() ? names.B.trim().slice(0, 24) : 'Équipe B';
 
   return {
     config: {
-      rounds,
-      questionTime,
-      roundIntroTime: TEAM_LIMITS.roundIntroTime,
-      revealTime: TEAM_LIMITS.revealTime,
-      roundEndTime: TEAM_LIMITS.roundEndTime,
       teamNames: { A: nameA, B: nameB },
+      winningScore: TEAM_WINNING_SCORE,
     },
   };
 }
@@ -70,6 +45,39 @@ function normalizeQuestion(raw) {
     answers,
     correctAnswer: answers.findIndex(answer => answer.correct),
   };
+}
+
+function publicQuestion(question) {
+  if (!question) return null;
+  const result = {
+    id: question.id,
+    type: question.type,
+    prompt: question.prompt,
+  };
+  for (const field of ['options', 'visual', 'melody', 'letters', 'items']) {
+    if (question[field] !== undefined) result[field] = question[field];
+  }
+  return result;
+}
+
+function questionAnswer(question) {
+  if (!question) return '';
+  if (question.type === 'qcm') return question.options?.[question.answerIndex] ?? '';
+  if (question.type === 'chronologie') return (question.answer || []).join(' → ');
+  return question.answer ?? '';
+}
+
+function pickQuestion(room, type) {
+  const pool = TEAM_QUESTIONS[type];
+  const index = (room.questionCounters[type] || 0) % pool.length;
+  room.questionCounters[type] = index + 1;
+  return pool[index];
+}
+
+function pickDuelQuestion(room) {
+  const type = TEAM_POINT_TYPES[room.duelCounter % TEAM_POINT_TYPES.length];
+  room.duelCounter += 1;
+  return pickQuestion(room, type);
 }
 
 function createRoom({ id, mode, hostToken, category, teamConfig } = {}) {
@@ -97,6 +105,15 @@ function createRoom({ id, mode, hostToken, category, teamConfig } = {}) {
     answers: new Map(),
     lastResults: null,
     winner: null,
+    activeTeam: null,
+    cycleStarter: 'A',
+    turnPosition: 0,
+    currentPointType: null,
+    lastResult: null,
+    duelWinner: null,
+    duelPointType: null,
+    questionCounters: {},
+    duelCounter: 0,
   };
 
   if (mode === 'team') {
@@ -106,6 +123,7 @@ function createRoom({ id, mode, hostToken, category, teamConfig } = {}) {
     room.teams = TEAM_IDS.map(teamId => ({
       id: teamId,
       name: normalized.config.teamNames[teamId],
+      points: [],
       score: 0,
     }));
   } else {
@@ -132,7 +150,8 @@ function addPlayer(room, { token, name, team } = {}) {
     return { error: 'Cette partie a déjà commencé. Veuillez choisir un autre numéro de session.' };
   }
 
-  const cleanName = typeof name === 'string' ? name.trim().slice(0, 24) : '';
+  const rawName = typeof name === 'string' ? name.trim().slice(0, 24) : '';
+  const cleanName = rawName || (room.mode === 'team' ? 'Animateur' : '');
   if (!cleanName) return { error: 'Pseudo invalide.' };
   if (room.players.some(player => player.name.toLowerCase() === cleanName.toLowerCase())) {
     return { error: 'Ce pseudo est déjà utilisé dans cette partie.' };
@@ -140,8 +159,8 @@ function addPlayer(room, { token, name, team } = {}) {
 
   let cleanTeam = null;
   if (room.mode === 'team') {
-    if (!isTeamId(team)) return { error: 'Veuillez choisir une équipe.' };
-    cleanTeam = team;
+    // Un seul téléphone contrôle la partie ; il ne représente aucune équipe.
+    cleanTeam = isTeamId(team) ? team : null;
   }
 
   const player = {
@@ -187,7 +206,7 @@ function getSoloWinner(room) {
   return contenders.reduce((best, player) => (player.score > best.score ? player : best));
 }
 
-function loadCurrentQuestion(room, now) {
+function loadSoloQuestion(room, now) {
   const round = room.rounds[room.roundIndex];
   const question = round.questions[room.questionIndex];
   room.currentQuestion = question;
@@ -198,20 +217,58 @@ function loadCurrentQuestion(room, now) {
   room.phaseEndsAt = now + room.config.questionTime * 1000;
 }
 
+function getTeam(room, teamId) {
+  return room.teams?.find(team => team.id === teamId) || null;
+}
+
+function hasTeamPoint(team, pointType) {
+  return Boolean(team?.points.includes(pointType));
+}
+
+function awardTeamPoint(room, teamId, pointType) {
+  const team = getTeam(room, teamId);
+  if (!team || hasTeamPoint(team, pointType)) return false;
+  team.points.push(pointType);
+  team.score = team.points.length;
+  return true;
+}
+
+function getTeamWinner(room, teamId) {
+  const team = getTeam(room, teamId);
+  if (!team || team.points.length < TEAM_WINNING_SCORE) return null;
+  return { type: 'team', teamId: team.id, name: team.name };
+}
+
+function startTeamMatch(room) {
+  room.teams = room.teams.map(team => ({ ...team, points: [], score: 0 }));
+  room.cycleStarter = 'A';
+  room.activeTeam = 'A';
+  room.turnPosition = 0;
+  room.currentPointType = null;
+  room.lastResult = null;
+  room.duelWinner = null;
+  room.duelPointType = null;
+  room.questionCounters = {};
+  room.duelCounter = 0;
+  room.currentQuestion = null;
+  room.correctAnswer = null;
+  room.lastResults = null;
+  room.answers.clear();
+  room.winner = null;
+  room.phase = 'choose';
+  room.phaseEndsAt = null;
+}
+
 function startMatch(room, roundsData = [], now = Date.now()) {
   if (room.phase !== 'lobby') return { error: 'La partie a déjà commencé.' };
   if (!room.players.length) return { error: 'Aucun joueur dans la partie.' };
 
   if (room.mode === 'team') {
-    for (const teamId of TEAM_IDS) {
-      if (!room.players.some(player => player.team === teamId)) {
-        return { error: 'Chaque équipe doit avoir au moins un joueur.' };
-      }
-    }
-    if (!Array.isArray(roundsData) || roundsData.length !== room.config.rounds.length) {
-      return { error: 'Questions des manches incomplètes.' };
-    }
-  } else if (!Array.isArray(roundsData) || !roundsData[0]?.questions?.length) {
+    startTeamMatch(room);
+    return { ok: true };
+  }
+
+  if (!Array.isArray(roundsData) || !roundsData[0]?.questions?.length) {
     return { error: 'Aucune question disponible.' };
   }
 
@@ -220,34 +277,203 @@ function startMatch(room, roundsData = [], now = Date.now()) {
     questions: (round.questions || []).map(normalizeQuestion),
   }));
   room.roundIndex = 0;
-  room.questionIndex = -1;
+  room.questionIndex = 0;
   room.winner = null;
   room.lastResults = null;
   room.answers.clear();
   room.correctAnswer = null;
   room.currentQuestion = null;
   room.starting = false;
-
-  if (room.mode === 'team') {
-    room.phase = 'round_intro';
-    room.phaseEndsAt = now + room.config.roundIntroTime * 1000;
-  } else {
-    room.questionIndex = 0;
-    loadCurrentQuestion(room, now);
-  }
+  loadSoloQuestion(room, now);
   return { ok: true };
 }
 
+// --- Mode 2 équipes : écran + téléphone animateur, sans timer ---
+
+function chooseQuestionType(room, type) {
+  if (room.mode !== 'team' || room.phase !== 'choose') return { error: 'Phase invalide.' };
+  if (!TEAM_POINT_TYPES.includes(type)) return { error: 'Type de question invalide.' };
+  const team = getTeam(room, room.activeTeam);
+  if (!team) return { error: 'Équipe active introuvable.' };
+  if (hasTeamPoint(team, type)) {
+    return { error: 'Cette équipe possède déjà ce point.' };
+  }
+
+  room.currentPointType = type;
+  room.currentQuestion = pickQuestion(room, type);
+  room.lastResult = null;
+  room.phase = 'question';
+  return { ok: true };
+}
+
+function revealQuestion(room) {
+  if (room.mode !== 'team' || room.phase !== 'question' || !room.currentQuestion) {
+    return { error: 'Aucune question en cours.' };
+  }
+  room.phase = 'reveal';
+  return { ok: true };
+}
+
+function validateAnswer(room, correct) {
+  if (room.mode !== 'team' || room.phase !== 'reveal' || !room.currentQuestion) {
+    return { error: 'Aucune question en cours.' };
+  }
+  if (typeof correct !== 'boolean') return { error: 'Validation invalide.' };
+
+  let pointAwarded = false;
+  if (correct) {
+    pointAwarded = awardTeamPoint(room, room.activeTeam, room.currentPointType);
+  }
+  room.lastResult = {
+    kind: 'turn',
+    teamId: room.activeTeam,
+    pointType: room.currentPointType,
+    correct,
+    pointAwarded,
+    answer: questionAnswer(room.currentQuestion),
+  };
+  room.phase = 'result';
+  return { ok: true, pointAwarded };
+}
+
+function startDuel(room) {
+  room.activeTeam = null;
+  room.currentPointType = null;
+  room.duelWinner = null;
+  room.duelPointType = null;
+  room.lastResult = null;
+  room.currentQuestion = pickDuelQuestion(room);
+  room.phase = 'duel';
+}
+
+function advanceFromResult(room) {
+  if (room.mode !== 'team' || room.phase !== 'result') return { error: 'Phase invalide.' };
+
+  const winner = getTeamWinner(room, room.activeTeam);
+  if (winner) {
+    room.phase = 'ended';
+    room.phaseEndsAt = null;
+    room.winner = winner;
+    return { ok: true };
+  }
+
+  if (room.turnPosition === 0) {
+    room.activeTeam = otherTeamId(room.cycleStarter);
+    room.turnPosition = 1;
+    room.currentQuestion = null;
+    room.currentPointType = null;
+    room.lastResult = null;
+    room.phase = 'choose';
+    return { ok: true };
+  }
+
+  room.activeTeam = null;
+  room.currentQuestion = null;
+  room.currentPointType = null;
+  room.duelWinner = null;
+  room.duelPointType = null;
+  room.lastResult = null;
+  room.phase = 'duel_intro';
+  return { ok: true };
+}
+
+function beginDuel(room) {
+  if (room.mode !== 'team' || room.phase !== 'duel_intro') {
+    return { error: 'Phase invalide.' };
+  }
+  startDuel(room);
+  return { ok: true };
+}
+
+function revealDuel(room) {
+  if (room.mode !== 'team' || room.phase !== 'duel') return { error: 'Phase invalide.' };
+  room.phase = 'duel_reveal';
+  return { ok: true };
+}
+
+function relaunchDuel(room) {
+  if (room.mode !== 'team' || !['duel', 'duel_reveal', 'duel_point'].includes(room.phase)) {
+    return { error: 'Phase invalide.' };
+  }
+  room.duelWinner = null;
+  room.duelPointType = null;
+  room.lastResult = null;
+  room.currentQuestion = pickDuelQuestion(room);
+  room.phase = 'duel';
+  return { ok: true };
+}
+
+function chooseDuelWinner(room, teamId) {
+  if (room.mode !== 'team' || (room.phase !== 'duel' && room.phase !== 'duel_reveal')) {
+    return { error: 'Phase invalide.' };
+  }
+  if (!isTeamId(teamId)) return { error: 'Équipe invalide.' };
+  room.duelWinner = teamId;
+  room.phase = 'duel_point';
+  return { ok: true };
+}
+
+function awardDuelPoint(room, pointType) {
+  if (room.mode !== 'team' || room.phase !== 'duel_point' || !room.duelWinner) {
+    return { error: 'Phase invalide.' };
+  }
+  if (!TEAM_POINT_TYPES.includes(pointType)) return { error: 'Type de point invalide.' };
+  const team = getTeam(room, room.duelWinner);
+  if (!team) return { error: 'Équipe introuvable.' };
+  if (hasTeamPoint(team, pointType)) {
+    return { error: 'Cette équipe possède déjà ce point.' };
+  }
+
+  awardTeamPoint(room, room.duelWinner, pointType);
+  room.duelPointType = pointType;
+  room.lastResult = {
+    kind: 'duel',
+    teamId: room.duelWinner,
+    pointType,
+    correct: true,
+    pointAwarded: true,
+    answer: questionAnswer(room.currentQuestion),
+  };
+  room.phase = 'duel_result';
+  return { ok: true };
+}
+
+function advanceFromDuel(room) {
+  if (room.mode !== 'team' || room.phase !== 'duel_result') return { error: 'Phase invalide.' };
+
+  const winner = getTeamWinner(room, room.duelWinner);
+  if (winner) {
+    room.phase = 'ended';
+    room.phaseEndsAt = null;
+    room.winner = winner;
+    return { ok: true };
+  }
+
+  room.cycleStarter = otherTeamId(room.cycleStarter);
+  room.activeTeam = room.cycleStarter;
+  room.turnPosition = 0;
+  room.currentQuestion = null;
+  room.currentPointType = null;
+  room.duelWinner = null;
+  room.duelPointType = null;
+  room.lastResult = null;
+  room.phase = 'choose';
+  return { ok: true };
+}
+
+// --- Partie solo (inchangée) ---
+
 function beginQuestion(room, now = Date.now()) {
-  if (room.mode !== 'team' || room.phase !== 'round_intro') {
+  if (room.mode !== 'solo' || room.phase !== 'round_intro') {
     return { error: 'Phase invalide.' };
   }
   room.questionIndex = 0;
-  loadCurrentQuestion(room, now);
+  loadSoloQuestion(room, now);
   return { ok: true };
 }
 
 function submitAnswer(room, token, answerIndex) {
+  if (room.mode !== 'solo') return { error: 'Action réservée au mode solo.' };
   if (room.phase !== 'question' || !room.currentQuestion) {
     return { error: 'Aucune question en cours.' };
   }
@@ -265,7 +491,7 @@ function submitAnswer(room, token, answerIndex) {
 }
 
 function closeQuestion(room, now = Date.now()) {
-  if (room.phase !== 'question' || !room.currentQuestion) {
+  if (room.mode !== 'solo' || room.phase !== 'question' || !room.currentQuestion) {
     return { error: 'Aucune question en cours.' };
   }
 
@@ -276,10 +502,6 @@ function closeQuestion(room, now = Date.now()) {
     if (hasAnswered) {
       const delta = correct ? 1 : -1;
       player.score += delta;
-      if (room.mode === 'team') {
-        const team = room.teams.find(entry => entry.id === player.team);
-        if (team) team.score += delta;
-      }
     }
     return { name: player.name, team: player.team, answerIndex, correct };
   });
@@ -290,66 +512,64 @@ function closeQuestion(room, now = Date.now()) {
 }
 
 function advanceFromReveal(room, now = Date.now()) {
-  if (room.phase !== 'reveal') return { error: 'Phase invalide.' };
+  if (room.mode !== 'solo' || room.phase !== 'reveal') return { error: 'Phase invalide.' };
 
-  if (room.mode === 'solo') {
-    const winner = getSoloWinner(room);
-    if (winner) {
-      room.phase = 'ended';
-      room.phaseEndsAt = null;
-      room.winner = { type: 'player', name: winner.name };
-      return { ok: true };
-    }
-    const round = room.rounds[room.roundIndex];
-    room.questionIndex = (room.questionIndex + 1) % round.questions.length;
-    loadCurrentQuestion(room, now);
+  const winner = getSoloWinner(room);
+  if (winner) {
+    room.phase = 'ended';
+    room.phaseEndsAt = null;
+    room.winner = { type: 'player', name: winner.name };
     return { ok: true };
   }
-
   const round = room.rounds[room.roundIndex];
-  if (room.questionIndex + 1 < round.questions.length) {
-    room.questionIndex += 1;
-    loadCurrentQuestion(room, now);
-    return { ok: true };
-  }
-
-  room.phase = 'round_end';
-  room.phaseEndsAt = now + room.config.roundEndTime * 1000;
-  return { ok: true };
-}
-
-function advanceFromRoundEnd(room, now = Date.now()) {
-  if (room.phase !== 'round_end') return { error: 'Phase invalide.' };
-
-  if (room.roundIndex + 1 < room.rounds.length) {
-    room.roundIndex += 1;
-    room.questionIndex = -1;
-    room.currentQuestion = null;
-    room.correctAnswer = null;
-    room.lastResults = null;
-    room.phase = 'round_intro';
-    room.phaseEndsAt = now + room.config.roundIntroTime * 1000;
-    return { ok: true };
-  }
-
-  room.phase = 'ended';
-  room.phaseEndsAt = null;
-  const [teamA, teamB] = room.teams;
-  if (teamA.score === teamB.score) {
-    room.winner = { type: 'tie' };
-  } else {
-    const winningTeam = teamA.score > teamB.score ? teamA : teamB;
-    room.winner = { type: 'team', teamId: winningTeam.id, name: winningTeam.name };
-  }
+  room.questionIndex = (room.questionIndex + 1) % round.questions.length;
+  loadSoloQuestion(room, now);
   return { ok: true };
 }
 
 function getState(room, token, now = Date.now()) {
-  const you = room.players.find(player => player.token === token);
+  const you = token ? room.players.find(player => player.token === token) : null;
+  const remainingMs = room.phaseEndsAt ? Math.max(0, room.phaseEndsAt - now) : null;
+
+  if (room.mode === 'team') {
+    const isHost = room.hostToken === token;
+    const showQuestion = ['question', 'reveal', 'result', 'duel', 'duel_reveal', 'duel_point', 'duel_result']
+      .includes(room.phase) && room.currentQuestion;
+    // La réponse n'est jamais envoyée au téléphone : elle s'affiche sur le grand écran.
+    const revealAnswer = token === null
+      && ['reveal', 'result', 'duel_reveal', 'duel_result'].includes(room.phase);
+
+    return {
+      room: room.id,
+      mode: room.mode,
+      phase: room.phase,
+      isHost,
+      remainingSeconds: null,
+      config: room.config,
+      question: showQuestion ? publicQuestion(room.currentQuestion) : null,
+      answer: showQuestion && revealAnswer ? questionAnswer(room.currentQuestion) : null,
+      activeTeam: room.activeTeam,
+      cycleStarter: room.cycleStarter,
+      currentPointType: room.currentPointType,
+      duelWinner: room.duelWinner,
+      duelPointType: room.duelPointType,
+      lastResult: room.lastResult,
+      pointTypes: TEAM_POINT_TYPES,
+      winningScore: TEAM_WINNING_SCORE,
+      teams: room.teams.map(team => ({
+        id: team.id,
+        name: team.name,
+        points: [...team.points],
+        score: team.score,
+      })),
+      you: you ? { name: you.name, team: you.team } : null,
+      winner: room.winner,
+    };
+  }
+
   const round = room.rounds[room.roundIndex];
   const showQuestion = (room.phase === 'question' || room.phase === 'reveal') && room.currentQuestion;
   const showResults = room.phase === 'reveal' || room.phase === 'round_end';
-  const remainingMs = room.phaseEndsAt ? Math.max(0, room.phaseEndsAt - now) : null;
 
   return {
     room: room.id,
@@ -358,16 +578,12 @@ function getState(room, token, now = Date.now()) {
     category: room.category,
     isHost: room.hostToken === token,
     remainingSeconds: remainingMs === null ? null : Math.ceil(remainingMs / 1000),
-    config: room.mode === 'team'
-      ? { rounds: room.config.rounds, questionTime: room.config.questionTime }
-      : { winningScore: room.config.winningScore, questionTime: room.config.questionTime },
+    config: { winningScore: room.config.winningScore, questionTime: room.config.questionTime },
     roundIndex: room.roundIndex,
-    totalRounds: room.mode === 'team' ? (room.rounds.length || room.config.rounds.length) : 1,
-    roundCategory: room.mode === 'team'
-      ? (room.rounds[room.roundIndex]?.category ?? room.config.rounds[room.roundIndex]?.category ?? null)
-      : room.category,
+    totalRounds: 1,
+    roundCategory: room.category,
     questionIndex: room.questionIndex,
-    questionCount: round ? round.questions.length : (room.mode === 'team' ? room.config.rounds[room.roundIndex]?.questionCount ?? 0 : 0),
+    questionCount: round ? round.questions.length : 0,
     question: showQuestion
       ? { text: room.currentQuestion.question, answers: room.currentQuestion.answers.map(answer => answer.text) }
       : null,
@@ -380,14 +596,6 @@ function getState(room, token, now = Date.now()) {
       score: player.score,
       connected: player.connected,
     })),
-    teams: room.teams
-      ? room.teams.map(team => ({
-        id: team.id,
-        name: team.name,
-        score: team.score,
-        players: room.players.filter(player => player.team === team.id).map(player => player.name),
-      }))
-      : null,
     you: you
       ? {
         name: you.name,
@@ -402,17 +610,29 @@ function getState(room, token, now = Date.now()) {
 
 module.exports = {
   SOLO_CONFIG,
-  TEAM_LIMITS,
+  SOLO_LIMITS,
+  TEAM_LIMITS: { winningScore: TEAM_WINNING_SCORE },
+  TEAM_POINT_TYPES,
+  TEAM_WINNING_SCORE,
   normalizeTeamConfig,
   normalizeQuestion,
   createRoom,
   addPlayer,
   disconnectPlayer,
   startMatch,
+  chooseQuestionType,
+  revealQuestion,
+  validateAnswer,
+  advanceFromResult,
+  beginDuel,
+  revealDuel,
+  relaunchDuel,
+  chooseDuelWinner,
+  awardDuelPoint,
+  advanceFromDuel,
   beginQuestion,
   submitAnswer,
   closeQuestion,
   advanceFromReveal,
-  advanceFromRoundEnd,
   getState,
 };

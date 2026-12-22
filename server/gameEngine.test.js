@@ -20,6 +20,27 @@ function join(room, token, name, team) {
   return result.player;
 }
 
+function makeTeamGame(id = 'MATCH1', teamNames = { A: 'Rouges', B: 'Bleus' }) {
+  const hostToken = 'host-token-123';
+  const created = engine.createRoom({ id, mode: 'team', hostToken, teamConfig: { teamNames } });
+  assert.equal(created.error, undefined, created.error);
+  const room = created.room;
+  join(room, hostToken, undefined, undefined);
+  assert.equal(engine.startMatch(room).ok, true);
+  return { room, hostToken };
+}
+
+function playPoint(room, type, correct = true) {
+  assert.equal(room.phase, 'choose');
+  assert.equal(engine.chooseQuestionType(room, type).ok, true);
+  assert.equal(room.phase, 'question');
+  assert.equal(engine.revealQuestion(room).ok, true);
+  assert.equal(room.phase, 'reveal');
+  assert.equal(engine.validateAnswer(room, correct).ok, true);
+  assert.equal(room.phase, 'result');
+  assert.equal(engine.advanceFromResult(room).ok, true);
+}
+
 test('normalizeQuestion calcule la bonne réponse', () => {
   const question = makeQuestion('Q', 1);
   assert.equal(question.correctAnswer, 1);
@@ -71,119 +92,163 @@ test('partie solo : scoring, révélation progressive, victoire à 5 points', ()
   assert.deepEqual(room.winner, { type: 'player', name: 'Alice' });
 });
 
-test('match 2 équipes : manches, scores agrégés, révélation et vainqueur', () => {
-  const hostToken = 'host-token-123';
-  const mateToken = 'mate-token-123';
-  const rivalToken = 'rival-token-123';
-  const teamConfig = {
-    rounds: [
-      { category: 'Sciences', questionCount: 2 },
-      { category: 'Histoire', questionCount: 1 },
-    ],
-    teamNames: { A: 'Rouges', B: 'Bleus' },
-    questionTime: 15,
-  };
+test('mode 2 équipes : alternance, types de points, duel et victoire à 6 points', () => {
+  const { room, hostToken } = makeTeamGame();
+  assert.equal(room.phase, 'choose');
+  assert.equal(room.activeTeam, 'A');
+  assert.equal(room.teams.find(t => t.id === 'A').points.length, 0);
+  assert.equal(engine.getState(room, null).question, null);
 
-  const { room, error } = engine.createRoom({ id: 'MATCH1', mode: 'team', hostToken, teamConfig });
-  assert.equal(error, undefined);
-  assert.equal(engine.createRoom({ id: 'X', mode: 'team', hostToken, teamConfig: { rounds: [] } }).error !== undefined, true);
-
-  join(room, hostToken, 'Alice', 'A');
-  join(room, mateToken, 'Alex', 'A');
-  assert.match(engine.addPlayer(room, { token: 'not-team-token', name: 'Sans équipe' }).error, /équipe/);
-  join(room, rivalToken, 'Bob', 'B');
-
-  const rounds = [
-    { category: 'Sciences', questions: [makeQuestion('S1'), makeQuestion('S2')] },
-    { category: 'Histoire', questions: [makeQuestion('H1')] },
-  ];
-  assert.equal(engine.startMatch(room, rounds).ok, true);
-  assert.equal(room.phase, 'round_intro');
-  assert.equal(engine.getState(room, hostToken).question, null);
-
-  assert.equal(engine.beginQuestion(room).ok, true);
+  // Équipe A choisit une question classique.
+  assert.equal(engine.chooseQuestionType(room, 'classique').ok, true);
   assert.equal(room.phase, 'question');
-  assert.equal(engine.getState(room, hostToken).correctAnswer, null);
+  const questionId = room.currentQuestion.id;
+  // La réponse n'est jamais envoyée au téléphone, ni à l'écran avant révélation.
+  assert.equal(engine.getState(room, null).answer, null);
+  assert.equal(engine.getState(room, hostToken).answer, null);
+  // Validation impossible avant la révélation.
+  assert.equal(engine.validateAnswer(room, true).error !== undefined, true);
 
-  engine.submitAnswer(room, hostToken, 0); // +1 pour A
-  engine.submitAnswer(room, mateToken, 1); // -1 pour A
-  const lastAnswer = engine.submitAnswer(room, rivalToken, 0); // +1 pour B
-  assert.equal(lastAnswer.allAnswered, true);
-  engine.closeQuestion(room);
+  // Le téléphone annonce que la question est répondue : la réponse s'affiche sur l'écran.
+  assert.equal(engine.revealQuestion(room).ok, true);
+  assert.equal(room.phase, 'reveal');
+  assert.equal(engine.getState(room, null).answer, 'Canberra');
+  assert.equal(engine.getState(room, hostToken).answer, null);
 
-  let state = engine.getState(room, hostToken);
-  assert.equal(state.phase, 'reveal');
-  assert.equal(state.correctAnswer, 0);
+  // Mauvaise réponse : aucun point, on passe à l'équipe B.
+  engine.validateAnswer(room, false);
+  let state = engine.getState(room, null);
+  assert.equal(state.phase, 'result');
+  assert.equal(state.answer, 'Canberra');
+  assert.equal(state.lastResult.pointAwarded, false);
+  assert.equal(engine.getState(room, hostToken).answer, null);
   assert.equal(state.teams.find(t => t.id === 'A').score, 0);
-  assert.equal(state.teams.find(t => t.id === 'B').score, 1);
 
-  engine.advanceFromReveal(room);
-  assert.equal(room.phase, 'question');
-  assert.equal(room.questionIndex, 1);
-  engine.submitAnswer(room, hostToken, 0);
-  engine.submitAnswer(room, mateToken, 0);
-  engine.submitAnswer(room, rivalToken, 1);
-  engine.closeQuestion(room);
-  // A : +2, B : +1 -1 = 0
-  state = engine.getState(room, hostToken);
-  assert.equal(state.teams.find(t => t.id === 'A').score, 2);
-  assert.equal(state.teams.find(t => t.id === 'B').score, 0);
+  engine.advanceFromResult(room);
+  assert.equal(room.phase, 'choose');
+  assert.equal(room.activeTeam, 'B');
+  assert.equal(room.turnPosition, 1);
 
-  engine.advanceFromReveal(room);
-  assert.equal(room.phase, 'round_end');
-  engine.advanceFromRoundEnd(room);
-  assert.equal(room.phase, 'round_intro');
-  assert.equal(room.roundIndex, 1);
+  // Équipe B gagne le point classique.
+  assert.equal(engine.chooseQuestionType(room, 'classique').ok, true);
+  assert.equal(engine.revealQuestion(room).ok, true);
+  engine.validateAnswer(room, true);
+  assert.equal(room.teams.find(t => t.id === 'B').points.includes('classique'), true);
+  engine.advanceFromResult(room);
 
-  engine.beginQuestion(room);
-  engine.submitAnswer(room, hostToken, 0);
-  engine.submitAnswer(room, mateToken, 0);
-  engine.submitAnswer(room, rivalToken, 0);
-  engine.closeQuestion(room);
-  engine.advanceFromReveal(room);
-  assert.equal(room.phase, 'round_end');
-  engine.advanceFromRoundEnd(room);
+  // Après les deux équipes : écran d'annonce du duel, lancé depuis le téléphone.
+  assert.equal(room.phase, 'duel_intro');
+  assert.equal(room.activeTeam, null);
+  assert.equal(room.currentQuestion, null);
+  assert.equal(engine.beginDuel(room).ok, true);
+  assert.equal(room.phase, 'duel');
+  assert.ok(room.currentQuestion);
+  assert.equal(engine.getState(room, null).answer, null);
+  assert.equal(engine.getState(room, hostToken).answer, null);
+
+  // Égalité : le téléphone relance un nouveau duel.
+  const firstDuelId = room.currentQuestion.id;
+  assert.equal(engine.revealDuel(room).ok, true);
+  assert.equal(room.phase, 'duel_reveal');
+  assert.ok(engine.getState(room, null).answer);
+  assert.equal(engine.getState(room, hostToken).answer, null);
+  assert.equal(engine.relaunchDuel(room).ok, true);
+  assert.notEqual(room.currentQuestion.id, firstDuelId);
+  assert.equal(room.phase, 'duel');
+  assert.equal(engine.revealDuel(room).ok, true);
+
+  // Le gagnant du duel choisit son point parmi ceux qu'il n'a pas.
+  assert.equal(engine.chooseDuelWinner(room, 'A').ok, true);
+  assert.equal(room.phase, 'duel_point');
+  assert.equal(engine.awardDuelPoint(room, 'classique').ok, true);
+  assert.equal(room.teams.find(t => t.id === 'A').points.includes('classique'), true);
+  assert.equal(engine.awardDuelPoint(room, 'audio').error !== undefined, true); // plus en phase duel_point
+  assert.equal(room.phase, 'duel_result');
+  engine.advanceFromDuel(room);
+
+  // Le starter alterne au cycle suivant.
+  assert.equal(room.phase, 'choose');
+  assert.equal(room.activeTeam, 'B');
+  assert.equal(room.cycleStarter, 'B');
+
+  // On complète les points de A pour vérifier la victoire à 6.
+  assert.equal(engine.TEAM_WINNING_SCORE, 6);
+  assert.ok(questionId);
+  let guard = 0;
+  while (room.phase !== 'ended' && guard < 50) {
+    guard += 1;
+    if (room.phase === 'choose') {
+      const team = room.teams.find(item => item.id === room.activeTeam);
+      const type = engine.TEAM_POINT_TYPES.find(t => !team.points.includes(t));
+      assert.equal(engine.chooseQuestionType(room, type).ok, true);
+      assert.equal(engine.revealQuestion(room).ok, true);
+      assert.equal(engine.validateAnswer(room, room.activeTeam === 'A').ok, true);
+      assert.equal(engine.advanceFromResult(room).ok, true);
+    } else if (room.phase === 'duel_intro') {
+      assert.equal(engine.beginDuel(room).ok, true);
+      assert.equal(room.phase, 'duel');
+    } else if (room.phase === 'duel') {
+      assert.equal(engine.revealDuel(room).ok, true);
+      assert.equal(engine.chooseDuelWinner(room, 'A').ok, true);
+    } else if (room.phase === 'duel_point') {
+      const teamA = room.teams.find(t => t.id === 'A');
+      const type = engine.TEAM_POINT_TYPES.find(t => !teamA.points.includes(t));
+      assert.equal(engine.awardDuelPoint(room, type).ok, true);
+      assert.equal(engine.advanceFromDuel(room).ok, true);
+    } else {
+      assert.fail(`Phase inattendue : ${room.phase}`);
+    }
+  }
   assert.equal(room.phase, 'ended');
+  assert.equal(room.teams.find(t => t.id === 'A').points.length, 6);
   assert.deepEqual(room.winner, { type: 'team', teamId: 'A', name: 'Rouges' });
 });
 
-test('match équipes : égalité en fin de match', () => {
-  const hostToken = 'host-token-123';
-  const rivalToken = 'rival-token-123';
-  const teamConfig = { rounds: [{ category: 'Sport', questionCount: 1 }] };
-  const { room } = engine.createRoom({ id: 'TIE', mode: 'team', hostToken, teamConfig });
-  join(room, hostToken, 'Alice', 'A');
-  join(room, rivalToken, 'Bob', 'B');
-  engine.startMatch(room, [{ category: 'Sport', questions: [makeQuestion('S')] }]);
-  engine.beginQuestion(room);
-  engine.submitAnswer(room, hostToken, 1);
-  engine.submitAnswer(room, rivalToken, 1);
-  engine.closeQuestion(room);
-  engine.advanceFromReveal(room);
-  engine.advanceFromRoundEnd(room);
-  assert.deepEqual(room.winner, { type: 'tie' });
+test('mode 2 équipes : un point par type, pas de doublon', () => {
+  const { room } = makeTeamGame('NODUP', { A: 'Les Rouges', B: 'Les Bleus' });
+  // On donne classique à A via un tour, puis on vérifie qu'elle ne peut pas le rechoisir.
+  engine.chooseQuestionType(room, 'classique');
+  engine.revealQuestion(room);
+  engine.validateAnswer(room, true);
+  engine.advanceFromResult(room);
+  engine.chooseQuestionType(room, 'audio');
+  engine.revealQuestion(room);
+  engine.validateAnswer(room, false);
+  engine.advanceFromResult(room);
+  assert.equal(room.phase, 'duel_intro');
+  assert.equal(engine.beginDuel(room).ok, true);
+  assert.equal(room.phase, 'duel');
+  engine.chooseDuelWinner(room, 'A');
+  assert.match(engine.awardDuelPoint(room, 'classique').error, /déjà/);
+
+  // Au cycle suivant A commence : classique est grisé / refusé.
+  engine.awardDuelPoint(room, 'visuelle');
+  engine.advanceFromDuel(room);
+  assert.equal(room.activeTeam, 'B');
+  engine.chooseQuestionType(room, 'qcm');
+  engine.revealQuestion(room);
+  engine.validateAnswer(room, false);
+  engine.advanceFromResult(room);
+  assert.equal(room.activeTeam, 'A');
+  assert.match(engine.chooseQuestionType(room, 'classique').error, /déjà/);
+  assert.match(engine.chooseQuestionType(room, 'inconnu').error, /invalide/);
 });
 
-test('déconnexion, transfert d\'hôte et reconnexion par jeton', () => {
+test('déconnexion, transfert d\'hôte et reconnexion par jeton (solo)', () => {
   const hostToken = 'host-token-123';
   const guestToken = 'guest-token-123';
-  const teamConfig = { rounds: [{ category: 'Sport', questionCount: 1 }] };
-
-  // En lobby, un joueur déconnecté est retiré et l'hôte est transféré.
-  const lobby = engine.createRoom({ id: 'LOBBY', mode: 'team', hostToken, teamConfig }).room;
-  join(lobby, hostToken, 'Alice', 'A');
-  join(lobby, guestToken, 'Bob', 'B');
+  const lobby = engine.createRoom({ id: 'LOBBY', mode: 'solo', hostToken, category: 'Sport' }).room;
+  join(lobby, hostToken, 'Alice');
+  join(lobby, guestToken, 'Bob');
   const lobbyLeave = engine.disconnectPlayer(lobby, hostToken);
   assert.equal(lobbyLeave.removed, true);
   assert.equal(lobbyLeave.hostChanged, true);
   assert.equal(lobby.hostToken, guestToken);
 
-  // En jeu, le joueur reste dans son équipe et peut reprendre avec le même jeton.
-  const game = engine.createRoom({ id: 'GAME', mode: 'team', hostToken, teamConfig }).room;
-  join(game, hostToken, 'Alice', 'A');
-  join(game, guestToken, 'Bob', 'B');
+  const game = engine.createRoom({ id: 'GAME', mode: 'solo', hostToken, category: 'Sport' }).room;
+  join(game, hostToken, 'Alice');
+  join(game, guestToken, 'Bob');
   engine.startMatch(game, [{ category: 'Sport', questions: [makeQuestion('S')] }]);
-  engine.beginQuestion(game);
   engine.submitAnswer(game, hostToken, 0);
 
   const gameLeave = engine.disconnectPlayer(game, hostToken);
@@ -192,10 +257,9 @@ test('déconnexion, transfert d\'hôte et reconnexion par jeton', () => {
   assert.equal(game.hostToken, guestToken);
   assert.equal(game.players.find(p => p.token === hostToken).connected, false);
 
-  const reconnect = engine.addPlayer(game, { token: hostToken, name: 'Autre pseudo', team: 'B' });
+  const reconnect = engine.addPlayer(game, { token: hostToken, name: 'Autre pseudo' });
   assert.equal(reconnect.reconnected, true);
   assert.equal(reconnect.player.name, 'Alice');
-  assert.equal(reconnect.player.team, 'A');
   assert.equal(reconnect.player.connected, true);
 
   // La reconnexion ne permet pas de répondre une deuxième fois.
@@ -206,23 +270,29 @@ test('déconnexion, transfert d\'hôte et reconnexion par jeton', () => {
   assert.equal(lastLeave.isEmpty, true);
 });
 
-test('validation de la configuration des manches', () => {
-  assert.ok(engine.normalizeTeamConfig({ rounds: [] }).error);
-  assert.ok(engine.normalizeTeamConfig({ rounds: [{ category: '', questionCount: 5 }] }).error);
-  assert.ok(engine.normalizeTeamConfig({ rounds: [{ category: 'Sport', questionCount: 0 }] }).error);
-  assert.ok(engine.normalizeTeamConfig({ rounds: [{ category: 'Sport', questionCount: 11 }] }).error);
-  assert.ok(engine.normalizeTeamConfig({ rounds: [{ category: 'Sport', questionCount: 5 }], questionTime: 4 }).error);
-  assert.ok(engine.normalizeTeamConfig({ rounds: [{ category: 'Sport', questionCount: 5 }], questionTime: 61 }).error);
-  const valid = engine.normalizeTeamConfig({ rounds: [{ category: 'Sport', questionCount: 5 }] });
-  assert.equal(valid.error, undefined);
-  assert.equal(valid.config.teamNames.A, 'Équipe A');
-  assert.equal(valid.config.questionTime, 15);
+test('mode 2 équipes : un seul téléphone animateur, pas besoin de joueurs dans les équipes', () => {
+  const hostToken = 'host-token-123';
+  const { room } = engine.createRoom({
+    id: 'SOLO_PHONE',
+    mode: 'team',
+    hostToken,
+    teamConfig: { teamNames: { A: 'Équipe Une', B: 'Équipe Deux' } },
+  });
+  join(room, hostToken, undefined, undefined);
+  assert.equal(room.players.length, 1);
+  assert.equal(room.players[0].team, null);
+  assert.equal(engine.startMatch(room).ok, true);
+  assert.equal(room.phase, 'choose');
 });
 
-test('startMatch refuse une équipe vide', () => {
-  const teamConfig = { rounds: [{ category: 'Sport', questionCount: 1 }] };
-  const { room } = engine.createRoom({ id: 'EMPTY', mode: 'team', hostToken: 'host-token-123', teamConfig });
-  join(room, 'host-token-123', 'Alice', 'A');
-  const result = engine.startMatch(room, [{ category: 'Sport', questions: [makeQuestion('S')] }]);
-  assert.match(result.error, /Chaque équipe/);
+test('validation de la configuration des équipes', () => {
+  assert.ok(engine.normalizeTeamConfig(null).error);
+  const valid = engine.normalizeTeamConfig({ teamNames: { A: '  Les Rouges  ', B: '' } });
+  assert.equal(valid.error, undefined);
+  assert.equal(valid.config.teamNames.A, 'Les Rouges');
+  assert.equal(valid.config.teamNames.B, 'Équipe B');
+  assert.equal(valid.config.winningScore, 6);
+  const defaults = engine.normalizeTeamConfig({});
+  assert.equal(defaults.config.teamNames.A, 'Équipe A');
+  assert.equal(defaults.config.teamNames.B, 'Équipe B');
 });

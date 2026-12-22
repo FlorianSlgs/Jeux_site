@@ -77,18 +77,8 @@ async function loadQuestions(category, limit) {
   return limit ? questions.slice(0, limit) : questions;
 }
 
-async function loadRounds(configRounds) {
-  const rounds = await Promise.all(
-    configRounds.map(async (round) => ({
-      category: round.category,
-      questions: await loadQuestions(round.category, round.questionCount),
-    }))
-  );
-  const emptyRound = rounds.find((round) => round.questions.length === 0);
-  if (emptyRound) {
-    throw new Error(`Aucune question disponible pour la catégorie ${emptyRound.category}`);
-  }
-  return rounds;
+function screenChannel(roomId) {
+  return `screens:${roomId}`;
 }
 
 function broadcastRoom(room) {
@@ -96,6 +86,9 @@ function broadcastRoom(room) {
     if (player.connected && player.socketId) {
       io.to(player.socketId).emit('roomState', engine.getState(room, player.token));
     }
+  }
+  if (room.mode === 'team') {
+    io.to(screenChannel(room.id)).emit('roomState', engine.getState(room, null));
   }
 }
 
@@ -110,9 +103,17 @@ function emitToRoom(room, event, payload) {
 function destroyRoom(room) {
   if (room.timer) clearTimeout(room.timer);
   if (room.endTimer) clearTimeout(room.endTimer);
+  if (room.cleanupTimer) clearTimeout(room.cleanupTimer);
   room.timer = null;
   room.endTimer = null;
+  room.cleanupTimer = null;
+  io.to(screenChannel(room.id)).emit('roomClosed');
   rooms.delete(room.id);
+}
+
+function scheduleCleanup(room, delay = CONFIG.ROOM_CLEANUP_DELAY) {
+  if (room.cleanupTimer) clearTimeout(room.cleanupTimer);
+  room.cleanupTimer = setTimeout(() => destroyRoom(room), delay);
 }
 
 function schedulePhase(room) {
@@ -129,21 +130,15 @@ function schedulePhase(room) {
 }
 
 function advancePhase(room) {
-  if (!rooms.has(room.id)) return;
+  if (!rooms.has(room.id) || room.mode !== 'solo') return;
 
   let result;
   switch (room.phase) {
-    case 'round_intro':
-      result = engine.beginQuestion(room);
-      break;
     case 'question':
       result = engine.closeQuestion(room);
       break;
     case 'reveal':
       result = engine.advanceFromReveal(room);
-      break;
-    case 'round_end':
-      result = engine.advanceFromRoundEnd(room);
       break;
     default:
       return;
@@ -177,10 +172,38 @@ function leaveRoom(socket) {
 
   const result = engine.disconnectPlayer(room, token);
   if (result.isEmpty) {
-    destroyRoom(room);
+    if (room.mode === 'team') {
+      // On garde la room pour que le téléphone puisse se reconnecter et l'écran rester affiché.
+      broadcastRoom(room);
+      scheduleCleanup(room);
+    } else {
+      destroyRoom(room);
+    }
     return;
   }
   broadcastRoom(room);
+}
+
+function getHostTeamRoom(socket) {
+  const { roomId, token } = socket.data || {};
+  const room = rooms.get(roomId);
+  if (!room || room.mode !== 'team') return null;
+  if (room.hostToken !== token) {
+    socket.emit('error', "Action réservée au téléphone animateur.");
+    return null;
+  }
+  return room;
+}
+
+function afterHostAction(socket, room, result) {
+  if (result?.error) {
+    socket.emit('error', result.error);
+    return;
+  }
+  broadcastRoom(room);
+  if (room.phase === 'ended') {
+    scheduleCleanup(room);
+  }
 }
 
 // Socket.IO event handlers
@@ -210,6 +233,10 @@ io.on('connection', (socket) => {
         socket.emit('error', mode === 'team' ? 'Cette session est une partie solo.' : 'Cette session est un match par équipes.');
         return;
       }
+      if (mode === 'team' && room.hostToken !== token) {
+        socket.emit('error', 'Cette partie est contrôlée par un autre téléphone.');
+        return;
+      }
     } else {
       if (mode === 'team' && !payload?.create) {
         socket.emit('error', "Cette partie n'existe pas. Vérifiez le numéro de session.");
@@ -231,10 +258,6 @@ io.on('connection', (socket) => {
         socket.emit('error', created.error);
         return;
       }
-      if (mode === 'team' && !created.room.config.rounds.every((round) => isValidCategory(round.category))) {
-        socket.emit('error', 'Catégorie de manche invalide.');
-        return;
-      }
       room = created.room;
       rooms.set(roomId, room);
     }
@@ -246,14 +269,35 @@ io.on('connection', (socket) => {
       return;
     }
 
+    if (room.mode === 'team' && room.cleanupTimer) {
+      clearTimeout(room.cleanupTimer);
+      room.cleanupTimer = null;
+    }
     joined.player.socketId = socket.id;
     socket.data = { roomId, token };
     socket.emit('roomJoined');
     broadcastRoom(room);
 
-    if (!joined.reconnected) {
+    if (!joined.reconnected && room.mode !== 'team') {
       emitToRoom(room, 'message', `${joined.player.name} a rejoint la partie!`);
     }
+  });
+
+  socket.on('joinScreen', (payload) => {
+    const roomId = typeof payload?.room === 'string' ? payload.room.trim() : '';
+    if (!/^[A-Za-z0-9_-]{1,20}$/.test(roomId)) {
+      socket.emit('screenError', 'Code de session invalide.');
+      return;
+    }
+    const room = rooms.get(roomId);
+    if (!room || room.mode !== 'team') {
+      socket.emit('screenError', "Aucune partie trouvée pour ce code.");
+      return;
+    }
+    socket.data = { roomId, screen: true };
+    socket.join(screenChannel(roomId));
+    socket.emit('screenJoined');
+    socket.emit('roomState', engine.getState(room, null));
   });
 
   socket.on('leaveRoom', () => {
@@ -270,20 +314,25 @@ io.on('connection', (socket) => {
     }
     if (room.phase !== 'lobby' || room.starting) return;
 
+    if (room.mode === 'team') {
+      const result = engine.startMatch(room);
+      if (result.error) {
+        socket.emit('error', result.error);
+        return;
+      }
+      afterHostAction(socket, room, result);
+      return;
+    }
+
     room.starting = true;
     try {
-      let roundsData;
-      if (room.mode === 'team') {
-        roundsData = await loadRounds(room.config.rounds);
-      } else {
-        const questions = await loadQuestions(room.category);
-        if (!questions.length) {
-          room.starting = false;
-          socket.emit('error', 'Aucune question disponible pour cette catégorie.');
-          return;
-        }
-        roundsData = [{ category: room.category, questions }];
+      const questions = await loadQuestions(room.category);
+      if (!questions.length) {
+        room.starting = false;
+        socket.emit('error', 'Aucune question disponible pour cette catégorie.');
+        return;
       }
+      const roundsData = [{ category: room.category, questions }];
 
       if (!rooms.has(roomId)) return;
       const result = engine.startMatch(room, roundsData);
@@ -299,6 +348,66 @@ io.on('connection', (socket) => {
       console.error('Error fetching questions:', err);
       socket.emit('error', 'Impossible de charger les questions.');
     }
+  });
+
+  socket.on('chooseQuestionType', (payload) => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.chooseQuestionType(room, payload?.type));
+  });
+
+  socket.on('revealQuestion', () => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.revealQuestion(room));
+  });
+
+  socket.on('validateAnswer', (payload) => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.validateAnswer(room, payload?.correct));
+  });
+
+  socket.on('advanceFromResult', () => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.advanceFromResult(room));
+  });
+
+  socket.on('beginDuel', () => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.beginDuel(room));
+  });
+
+  socket.on('revealDuel', () => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.revealDuel(room));
+  });
+
+  socket.on('relaunchDuel', () => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.relaunchDuel(room));
+  });
+
+  socket.on('chooseDuelWinner', (payload) => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.chooseDuelWinner(room, payload?.teamId));
+  });
+
+  socket.on('awardDuelPoint', (payload) => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.awardDuelPoint(room, payload?.pointType));
+  });
+
+  socket.on('advanceFromDuel', () => {
+    const room = getHostTeamRoom(socket);
+    if (!room) return;
+    afterHostAction(socket, room, engine.advanceFromDuel(room));
   });
 
   socket.on('submitAnswer', (payload) => {

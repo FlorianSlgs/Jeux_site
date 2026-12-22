@@ -8,7 +8,7 @@ Stockage des questions avec **MongoDB**.
 ## 🚀 Fonctionnalités
 
 * Quiz solo en temps réel (premier à 5 points)
-* Mode **match 2 équipes** avec manches configurables (catégorie + nombre de questions)
+* Mode **match 2 équipes** en dev (pages non référencées) : un téléphone animateur (`/match`) + un grand écran (`/match/ecran`). Les équipes alternent et choisissent un type de question (classique, visuelle, audio, QCM, chronologie, lettres) ; premier à 6 points, avec un duel après chaque passage des deux équipes.
 * Classements et scores en direct
 * Reconnexion des joueurs par jeton (localStorage)
 * Pages vitrine statiques (SSG) + jeu en SPA côté client

@@ -1,6 +1,8 @@
 # *
 User-agent: *
 Allow: /
+Disallow: /match
+Disallow: /match/ecran
 
 # Host
 Host: https://quiz-multijoueur.fr/
