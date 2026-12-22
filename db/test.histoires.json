@@ -1,0 +1,7474 @@
+[{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffade4"
+  },
+  "question": "Qui a été le premier président des États-Unis ?",
+  "answers": [
+    {
+      "text": "George Washington",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffade5"
+      }
+    },
+    {
+      "text": "Abraham Lincoln",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffade6"
+      }
+    },
+    {
+      "text": "Thomas Jefferson",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffade7"
+      }
+    },
+    {
+      "text": "John Adams",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffade8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffadfd"
+  },
+  "question": "Quel événement a marqué le début de la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "L'invasion de la Pologne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadfe"
+      }
+    },
+    {
+      "text": "Le bombardement de Pearl Harbor",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadff"
+      }
+    },
+    {
+      "text": "Le traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae00"
+      }
+    },
+    {
+      "text": "La bataille de Stalingrad",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae01"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffae07"
+  },
+  "question": "Qui a mené la Russie pendant la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Joseph Staline",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae08"
+      }
+    },
+    {
+      "text": "Vladimir Lénine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae09"
+      }
+    },
+    {
+      "text": "Nikita Khrouchtchev",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae0a"
+      }
+    },
+    {
+      "text": "Leon Trotski",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae0b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffaddf"
+  },
+  "question": "Quelle année marque la chute de l'Empire romain d'Occident ?",
+  "answers": [
+    {
+      "text": "476",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffade0"
+      }
+    },
+    {
+      "text": "395",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffade1"
+      }
+    },
+    {
+      "text": "800",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffade2"
+      }
+    },
+    {
+      "text": "1453",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffade3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffade9"
+  },
+  "question": "Quel traité a mis fin à la Première Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Traité de Versailles",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadea"
+      }
+    },
+    {
+      "text": "Traité de Tordesillas",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadeb"
+      }
+    },
+    {
+      "text": "Traité de Paris",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadec"
+      }
+    },
+    {
+      "text": "Traité de Westphalie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffaded"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffae0c"
+  },
+  "question": "Quelle guerre a opposé le Nord et le Sud des États-Unis ?",
+  "answers": [
+    {
+      "text": "La guerre de Sécession",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae0d"
+      }
+    },
+    {
+      "text": "La guerre d'Indépendance",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae0e"
+      }
+    },
+    {
+      "text": "La guerre de 1812",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae0f"
+      }
+    },
+    {
+      "text": "La guerre du Golfe",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae10"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffadee"
+  },
+  "question": "En quelle année la Révolution française a-t-elle commencé ?",
+  "answers": [
+    {
+      "text": "1789",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadef"
+      }
+    },
+    {
+      "text": "1776",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadf0"
+      }
+    },
+    {
+      "text": "1804",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadf1"
+      }
+    },
+    {
+      "text": "1815",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadf2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffadf3"
+  },
+  "question": "Quel explorateur a découvert l'Amérique en 1492 ?",
+  "answers": [
+    {
+      "text": "Christophe Colomb",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadf4"
+      }
+    },
+    {
+      "text": "Vasco de Gama",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadf5"
+      }
+    },
+    {
+      "text": "Ferdinand Magellan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadf6"
+      }
+    },
+    {
+      "text": "Marco Polo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadf7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffadf8"
+  },
+  "question": "Qui était le roi de France lors de la Révolution française ?",
+  "answers": [
+    {
+      "text": "Louis XVI",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadf9"
+      }
+    },
+    {
+      "text": "Louis XIV",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadfa"
+      }
+    },
+    {
+      "text": "Napoléon Bonaparte",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadfb"
+      }
+    },
+    {
+      "text": "Henri IV",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffadfc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e38b3a1bb506140ffae02"
+  },
+  "question": "Quel pays a été le premier à envoyer un homme sur la Lune ?",
+  "answers": [
+    {
+      "text": "États-Unis",
+      "correct": true,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae03"
+      }
+    },
+    {
+      "text": "Union soviétique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae04"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae05"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "679e38b3a1bb506140ffae06"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76449"
+  },
+  "question": "Qui a écrit 'Le Prince', un traité de science politique ?",
+  "answers": [
+    {
+      "text": "Nicolas Machiavel",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7644a"
+      }
+    },
+    {
+      "text": "Thomas Hobbes",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7644b"
+      }
+    },
+    {
+      "text": "John Locke",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7644c"
+      }
+    },
+    {
+      "text": "Jean-Jacques Rousseau",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7644d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76462"
+  },
+  "question": "Qui a peint la 'Joconde' ?",
+  "answers": [
+    {
+      "text": "Léonard de Vinci",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76463"
+      }
+    },
+    {
+      "text": "Michel-Ange",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76464"
+      }
+    },
+    {
+      "text": "Raphaël",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76465"
+      }
+    },
+    {
+      "text": "Pablo Picasso",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76466"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76485"
+  },
+  "question": "Quand a eu lieu la Révolution russe ?",
+  "answers": [
+    {
+      "text": "1917",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76486"
+      }
+    },
+    {
+      "text": "1905",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76487"
+      }
+    },
+    {
+      "text": "1922",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76488"
+      }
+    },
+    {
+      "text": "1939",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76489"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee7642b"
+  },
+  "question": "Quelle bataille a marqué la fin de Napoléon Bonaparte ?",
+  "answers": [
+    {
+      "text": "Waterloo",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7642c"
+      }
+    },
+    {
+      "text": "Austerlitz",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7642d"
+      }
+    },
+    {
+      "text": "Trafalgar",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7642e"
+      }
+    },
+    {
+      "text": "Ligny",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7642f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76435"
+  },
+  "question": "Quand a eu lieu la Révolution française ?",
+  "answers": [
+    {
+      "text": "1789",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76436"
+      }
+    },
+    {
+      "text": "1689",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76437"
+      }
+    },
+    {
+      "text": "1815",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76438"
+      }
+    },
+    {
+      "text": "1917",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76439"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee7643f"
+  },
+  "question": "Quelle bataille a marqué la fin de Napoléon Bonaparte en 1815 ?",
+  "answers": [
+    {
+      "text": "Bataille de Waterloo",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76440"
+      }
+    },
+    {
+      "text": "Bataille d'Austerlitz",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76441"
+      }
+    },
+    {
+      "text": "Bataille de Trafalgar",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76442"
+      }
+    },
+    {
+      "text": "Bataille de Borodino",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76443"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76444"
+  },
+  "question": "Quand a été signé le Traité de Versailles, mettant fin à la Première Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "1919",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76445"
+      }
+    },
+    {
+      "text": "1918",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76446"
+      }
+    },
+    {
+      "text": "1920",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76447"
+      }
+    },
+    {
+      "text": "1945",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76448"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee7644e"
+  },
+  "question": "Quelle civilisation a construit les pyramides de Gizeh ?",
+  "answers": [
+    {
+      "text": "Les Égyptiens",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7644f"
+      }
+    },
+    {
+      "text": "Les Mayas",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76450"
+      }
+    },
+    {
+      "text": "Les Grecs",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76451"
+      }
+    },
+    {
+      "text": "Les Romains",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76452"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76430"
+  },
+  "question": "Qui a découvert l'Amérique en 1492 ?",
+  "answers": [
+    {
+      "text": "Christophe Colomb",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76431"
+      }
+    },
+    {
+      "text": "Vasco de Gama",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76432"
+      }
+    },
+    {
+      "text": "Ferdinand Magellan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76433"
+      }
+    },
+    {
+      "text": "Marco Polo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76434"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee7643a"
+  },
+  "question": "Qui était le premier président des États-Unis ?",
+  "answers": [
+    {
+      "text": "George Washington",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7643b"
+      }
+    },
+    {
+      "text": "Thomas Jefferson",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7643c"
+      }
+    },
+    {
+      "text": "Abraham Lincoln",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7643d"
+      }
+    },
+    {
+      "text": "Benjamin Franklin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7643e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76453"
+  },
+  "question": "Quand a eu lieu la Révolution industrielle en Angleterre ?",
+  "answers": [
+    {
+      "text": "Fin du XVIIIe siècle",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76454"
+      }
+    },
+    {
+      "text": "Début du XVIIe siècle",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76455"
+      }
+    },
+    {
+      "text": "Milieu du XIXe siècle",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76456"
+      }
+    },
+    {
+      "text": "Début du XXe siècle",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76457"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76458"
+  },
+  "question": "Qui a été le premier empereur romain ?",
+  "answers": [
+    {
+      "text": "Auguste",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76459"
+      }
+    },
+    {
+      "text": "Jules César",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7645a"
+      }
+    },
+    {
+      "text": "Néron",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7645b"
+      }
+    },
+    {
+      "text": "Marc Aurèle",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7645c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee7645d"
+  },
+  "question": "Quelle guerre a opposé les États-Unis et le Vietnam de 1955 à 1975 ?",
+  "answers": [
+    {
+      "text": "Guerre du Vietnam",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7645e"
+      }
+    },
+    {
+      "text": "Guerre de Corée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7645f"
+      }
+    },
+    {
+      "text": "Guerre froide",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76460"
+      }
+    },
+    {
+      "text": "Guerre du Golfe",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76461"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee7646c"
+  },
+  "question": "Qui a été le premier tsar de Russie ?",
+  "answers": [
+    {
+      "text": "Ivan IV (Ivan le Terrible)",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7646d"
+      }
+    },
+    {
+      "text": "Pierre le Grand",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7646e"
+      }
+    },
+    {
+      "text": "Catherine II",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7646f"
+      }
+    },
+    {
+      "text": "Nicolas II",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76470"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76471"
+  },
+  "question": "Quelle est la date de la Déclaration d'Indépendance des États-Unis ?",
+  "answers": [
+    {
+      "text": "4 juillet 1776",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76472"
+      }
+    },
+    {
+      "text": "14 juillet 1789",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76473"
+      }
+    },
+    {
+      "text": "4 juillet 1789",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76474"
+      }
+    },
+    {
+      "text": "14 juillet 1776",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76475"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76476"
+  },
+  "question": "Qui a dirigé l'Union soviétique pendant la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Joseph Staline",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76477"
+      }
+    },
+    {
+      "text": "Vladimir Lénine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76478"
+      }
+    },
+    {
+      "text": "Leon Trotsky",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76479"
+      }
+    },
+    {
+      "text": "Nikita Khrouchtchev",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7647a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76480"
+  },
+  "question": "Qui a été le premier empereur de Chine ?",
+  "answers": [
+    {
+      "text": "Qin Shi Huang",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76481"
+      }
+    },
+    {
+      "text": "Confucius",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76482"
+      }
+    },
+    {
+      "text": "Sun Tzu",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76483"
+      }
+    },
+    {
+      "text": "Genghis Khan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76484"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee76467"
+  },
+  "question": "Quand a eu lieu la chute du mur de Berlin ?",
+  "answers": [
+    {
+      "text": "1989",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76468"
+      }
+    },
+    {
+      "text": "1979",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee76469"
+      }
+    },
+    {
+      "text": "1991",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7646a"
+      }
+    },
+    {
+      "text": "1961",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7646b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee7647b"
+  },
+  "question": "Quelle est la capitale de l'Empire byzantin ?",
+  "answers": [
+    {
+      "text": "Constantinople",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7647c"
+      }
+    },
+    {
+      "text": "Rome",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7647d"
+      }
+    },
+    {
+      "text": "Athènes",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7647e"
+      }
+    },
+    {
+      "text": "Alexandrie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7647f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3a1ffb9b5092fee7648a"
+  },
+  "question": "Qui a été le premier président de la République française ?",
+  "answers": [
+    {
+      "text": "Louis-Napoléon Bonaparte",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7648b"
+      }
+    },
+    {
+      "text": "Charles de Gaulle",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7648c"
+      }
+    },
+    {
+      "text": "Adolphe Thiers",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7648d"
+      }
+    },
+    {
+      "text": "François Mitterrand",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3a1ffb9b5092fee7648e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d042"
+  },
+  "question": "Qui a peint le plafond de la chapelle Sixtine ?",
+  "answers": [
+    {
+      "text": "Michel-Ange",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d043"
+      }
+    },
+    {
+      "text": "Raphaël",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d044"
+      }
+    },
+    {
+      "text": "Léonard de Vinci",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d045"
+      }
+    },
+    {
+      "text": "Donatello",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d046"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d088"
+  },
+  "question": "Qui a été le premier président de l'Inde après son indépendance ?",
+  "answers": [
+    {
+      "text": "Rajendra Prasad",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d089"
+      }
+    },
+    {
+      "text": "Jawaharlal Nehru",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d08a"
+      }
+    },
+    {
+      "text": "Mahatma Gandhi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d08b"
+      }
+    },
+    {
+      "text": "Indira Gandhi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d08c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d08d"
+  },
+  "question": "Quelle année marque l'indépendance de l'Inde ?",
+  "answers": [
+    {
+      "text": "1947",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d08e"
+      }
+    },
+    {
+      "text": "1945",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d08f"
+      }
+    },
+    {
+      "text": "1950",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d090"
+      }
+    },
+    {
+      "text": "1960",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d091"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d04c"
+  },
+  "question": "Quel traité a mis fin à la guerre de Trente Ans ?",
+  "answers": [
+    {
+      "text": "Traité de Westphalie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d04d"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d04e"
+      }
+    },
+    {
+      "text": "Traité de Paris",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d04f"
+      }
+    },
+    {
+      "text": "Traité de Tordesillas",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d050"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d074"
+  },
+  "question": "Quelle année a marqué la chute du mur de Berlin ?",
+  "answers": [
+    {
+      "text": "1989",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d075"
+      }
+    },
+    {
+      "text": "1979",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d076"
+      }
+    },
+    {
+      "text": "1991",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d077"
+      }
+    },
+    {
+      "text": "1961",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d078"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d092"
+  },
+  "question": "Qui a peint 'La nuit étoilée' ?",
+  "answers": [
+    {
+      "text": "Vincent van Gogh",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d093"
+      }
+    },
+    {
+      "text": "Claude Monet",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d094"
+      }
+    },
+    {
+      "text": "Pablo Picasso",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d095"
+      }
+    },
+    {
+      "text": "Édouard Manet",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d096"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d038"
+  },
+  "question": "Qui était l'empereur romain pendant la Pax Romana ?",
+  "answers": [
+    {
+      "text": "Auguste",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d039"
+      }
+    },
+    {
+      "text": "Néron",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d03a"
+      }
+    },
+    {
+      "text": "Caligula",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d03b"
+      }
+    },
+    {
+      "text": "Trajan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d03c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d047"
+  },
+  "question": "Quand a eu lieu la bataille de Hastings ?",
+  "answers": [
+    {
+      "text": "1066",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d048"
+      }
+    },
+    {
+      "text": "1215",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d049"
+      }
+    },
+    {
+      "text": "1314",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d04a"
+      }
+    },
+    {
+      "text": "1415",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d04b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d056"
+  },
+  "question": "Quand a été signé le Traité de Paris mettant fin à la guerre d'indépendance des États-Unis ?",
+  "answers": [
+    {
+      "text": "1783",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d057"
+      }
+    },
+    {
+      "text": "1776",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d058"
+      }
+    },
+    {
+      "text": "1781",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d059"
+      }
+    },
+    {
+      "text": "1789",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d05a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d065"
+  },
+  "question": "Quel événement a déclenché la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Invasion de la Pologne par l'Allemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d066"
+      }
+    },
+    {
+      "text": "Assassinat de l'archiduc François-Ferdinand",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d067"
+      }
+    },
+    {
+      "text": "Bombardement de Pearl Harbor",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d068"
+      }
+    },
+    {
+      "text": "Bataille de Stalingrad",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d069"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d079"
+  },
+  "question": "Qui a écrit la pièce de théâtre 'Hamlet' ?",
+  "answers": [
+    {
+      "text": "William Shakespeare",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d07a"
+      }
+    },
+    {
+      "text": "Molière",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d07b"
+      }
+    },
+    {
+      "text": "Sophocle",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d07c"
+      }
+    },
+    {
+      "text": "Victor Hugo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d07d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d03d"
+  },
+  "question": "Quelle année marque la fin de la guerre de Cent Ans ?",
+  "answers": [
+    {
+      "text": "1453",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d03e"
+      }
+    },
+    {
+      "text": "1492",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d03f"
+      }
+    },
+    {
+      "text": "1415",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d040"
+      }
+    },
+    {
+      "text": "1337",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d041"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d051"
+  },
+  "question": "Qui était le roi de France pendant la Révolution française ?",
+  "answers": [
+    {
+      "text": "Louis XVI",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d052"
+      }
+    },
+    {
+      "text": "Louis XIV",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d053"
+      }
+    },
+    {
+      "text": "Louis XV",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d054"
+      }
+    },
+    {
+      "text": "Napoléon Bonaparte",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d055"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d05b"
+  },
+  "question": "Quelle année a vu le début de la Première Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "1914",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d05c"
+      }
+    },
+    {
+      "text": "1917",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d05d"
+      }
+    },
+    {
+      "text": "1939",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d05e"
+      }
+    },
+    {
+      "text": "1941",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d05f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d060"
+  },
+  "question": "Qui a été le premier homme à marcher sur la Lune ?",
+  "answers": [
+    {
+      "text": "Neil Armstrong",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d061"
+      }
+    },
+    {
+      "text": "Buzz Aldrin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d062"
+      }
+    },
+    {
+      "text": "Yuri Gagarin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d063"
+      }
+    },
+    {
+      "text": "Michael Collins",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d064"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d06a"
+  },
+  "question": "Quand a eu lieu la révolution de Juillet en France ?",
+  "answers": [
+    {
+      "text": "1830",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d06b"
+      }
+    },
+    {
+      "text": "1848",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d06c"
+      }
+    },
+    {
+      "text": "1789",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d06d"
+      }
+    },
+    {
+      "text": "1871",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d06e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d06f"
+  },
+  "question": "Qui a succédé à Lénine à la tête de l'Union soviétique ?",
+  "answers": [
+    {
+      "text": "Joseph Staline",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d070"
+      }
+    },
+    {
+      "text": "Nikita Khrouchtchev",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d071"
+      }
+    },
+    {
+      "text": "Leon Trotsky",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d072"
+      }
+    },
+    {
+      "text": "Vladimir Poutine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d073"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d07e"
+  },
+  "question": "Quel est le nom du célèbre manifeste publié par Karl Marx et Friedrich Engels en 1848 ?",
+  "answers": [
+    {
+      "text": "Le Manifeste du parti communiste",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d07f"
+      }
+    },
+    {
+      "text": "Le Capital",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d080"
+      }
+    },
+    {
+      "text": "Le Contrat social",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d081"
+      }
+    },
+    {
+      "text": "La République",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d082"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d083"
+  },
+  "question": "Quand a été fondée l'Organisation des Nations Unies ?",
+  "answers": [
+    {
+      "text": "1945",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d084"
+      }
+    },
+    {
+      "text": "1919",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d085"
+      }
+    },
+    {
+      "text": "1939",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d086"
+      }
+    },
+    {
+      "text": "1955",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d087"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b4e5c0b29fa80b3d097"
+  },
+  "question": "Quand a eu lieu la guerre d'indépendance d'Algérie ?",
+  "answers": [
+    {
+      "text": "1954-1962",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d098"
+      }
+    },
+    {
+      "text": "1945-1954",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d099"
+      }
+    },
+    {
+      "text": "1962-1970",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d09a"
+      }
+    },
+    {
+      "text": "1950-1954",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b4e5c0b29fa80b3d09b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0aa"
+  },
+  "question": "Qui a dirigé la Révolution bolchevique en Russie en 1917 ?",
+  "answers": [
+    {
+      "text": "Vladimir Lénine",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ab"
+      }
+    },
+    {
+      "text": "Joseph Staline",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ac"
+      }
+    },
+    {
+      "text": "Leon Trotsky",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ad"
+      }
+    },
+    {
+      "text": "Mikhail Gorbatchev",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ae"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0b9"
+  },
+  "question": "Qui a été le chef des forces alliées en Europe pendant la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Dwight D. Eisenhower",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ba"
+      }
+    },
+    {
+      "text": "Douglas MacArthur",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0bb"
+      }
+    },
+    {
+      "text": "George S. Patton",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0bc"
+      }
+    },
+    {
+      "text": "Bernard Montgomery",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0bd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0d2"
+  },
+  "question": "Qui a été le premier président élu de l'Afrique du Sud après la fin de l'apartheid ?",
+  "answers": [
+    {
+      "text": "Nelson Mandela",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0d3"
+      }
+    },
+    {
+      "text": "F.W. de Klerk",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0d4"
+      }
+    },
+    {
+      "text": "Jacob Zuma",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0d5"
+      }
+    },
+    {
+      "text": "Thabo Mbeki",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0d6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0e1"
+  },
+  "question": "Qui a été le leader du mouvement pour les droits civiques aux États-Unis dans les années 1960 ?",
+  "answers": [
+    {
+      "text": "Martin Luther King Jr.",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0e2"
+      }
+    },
+    {
+      "text": "Malcolm X",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0e3"
+      }
+    },
+    {
+      "text": "Rosa Parks",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0e4"
+      }
+    },
+    {
+      "text": "John F. Kennedy",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0e5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0f5"
+  },
+  "question": "Qui a été le premier chancelier de l'Allemagne après la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Konrad Adenauer",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0f6"
+      }
+    },
+    {
+      "text": "Willy Brandt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0f7"
+      }
+    },
+    {
+      "text": "Helmut Kohl",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0f8"
+      }
+    },
+    {
+      "text": "Ludwig Erhard",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0f9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0a0"
+  },
+  "question": "Quand a eu lieu la bataille de Verdun pendant la Première Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "1916",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0a1"
+      }
+    },
+    {
+      "text": "1914",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0a2"
+      }
+    },
+    {
+      "text": "1918",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0a3"
+      }
+    },
+    {
+      "text": "1915",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0a4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0c8"
+  },
+  "question": "Quel pays a été envahi par l'Irak en 1990, déclenchant la guerre du Golfe ?",
+  "answers": [
+    {
+      "text": "Koweït",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0c9"
+      }
+    },
+    {
+      "text": "Arabie Saoudite",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ca"
+      }
+    },
+    {
+      "text": "Iran",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0cb"
+      }
+    },
+    {
+      "text": "Israël",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0cc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0cd"
+  },
+  "question": "Quand a eu lieu le lancement de la station spatiale internationale (ISS) ?",
+  "answers": [
+    {
+      "text": "1998",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ce"
+      }
+    },
+    {
+      "text": "2001",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0cf"
+      }
+    },
+    {
+      "text": "1995",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0d0"
+      }
+    },
+    {
+      "text": "2000",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0d1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f09b"
+  },
+  "question": "Qui a été la première femme à obtenir un prix Nobel ?",
+  "answers": [
+    {
+      "text": "Marie Curie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f09c"
+      }
+    },
+    {
+      "text": "Rosalind Franklin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f09d"
+      }
+    },
+    {
+      "text": "Ada Lovelace",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f09e"
+      }
+    },
+    {
+      "text": "Florence Nightingale",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f09f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0a5"
+  },
+  "question": "Quel explorateur a été le premier à atteindre le pôle Sud ?",
+  "answers": [
+    {
+      "text": "Roald Amundsen",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0a6"
+      }
+    },
+    {
+      "text": "Ernest Shackleton",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0a7"
+      }
+    },
+    {
+      "text": "Robert Falcon Scott",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0a8"
+      }
+    },
+    {
+      "text": "James Cook",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0a9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0be"
+  },
+  "question": "Quelle année marque la chute de l'Union soviétique ?",
+  "answers": [
+    {
+      "text": "1991",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0bf"
+      }
+    },
+    {
+      "text": "1989",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0c0"
+      }
+    },
+    {
+      "text": "1993",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0c1"
+      }
+    },
+    {
+      "text": "1985",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0c2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0c3"
+  },
+  "question": "Qui a été la première femme Premier ministre du Royaume-Uni ?",
+  "answers": [
+    {
+      "text": "Margaret Thatcher",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0c4"
+      }
+    },
+    {
+      "text": "Theresa May",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0c5"
+      }
+    },
+    {
+      "text": "Angela Merkel",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0c6"
+      }
+    },
+    {
+      "text": "Golda Meir",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0c7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0d7"
+  },
+  "question": "Quand a eu lieu la guerre de Crimée ?",
+  "answers": [
+    {
+      "text": "1853-1856",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0d8"
+      }
+    },
+    {
+      "text": "1820-1825",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0d9"
+      }
+    },
+    {
+      "text": "1861-1865",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0da"
+      }
+    },
+    {
+      "text": "1870-1871",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0db"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0e6"
+  },
+  "question": "Quel événement a déclenché la guerre d'indépendance américaine ?",
+  "answers": [
+    {
+      "text": "Boston Tea Party",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0e7"
+      }
+    },
+    {
+      "text": "Bataille de Lexington",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0e8"
+      }
+    },
+    {
+      "text": "Déclaration d'indépendance",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0e9"
+      }
+    },
+    {
+      "text": "Bataille de Saratoga",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ea"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0eb"
+  },
+  "question": "Qui a été le premier empereur du Saint-Empire romain germanique ?",
+  "answers": [
+    {
+      "text": "Charlemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ec"
+      }
+    },
+    {
+      "text": "Otton Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ed"
+      }
+    },
+    {
+      "text": "Henri IV",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ee"
+      }
+    },
+    {
+      "text": "Frédéric Barberousse",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0ef"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0f0"
+  },
+  "question": "Quand a eu lieu la guerre de Corée ?",
+  "answers": [
+    {
+      "text": "1950-1953",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0f1"
+      }
+    },
+    {
+      "text": "1949-1952",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0f2"
+      }
+    },
+    {
+      "text": "1951-1954",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0f3"
+      }
+    },
+    {
+      "text": "1953-1956",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0f4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f096"
+  },
+  "question": "Quel était le nom de l'opération de débarquement en Normandie pendant la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Opération Overlord",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f097"
+      }
+    },
+    {
+      "text": "Opération Barbarossa",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f098"
+      }
+    },
+    {
+      "text": "Opération Torch",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f099"
+      }
+    },
+    {
+      "text": "Opération Market Garden",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f09a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0af"
+  },
+  "question": "Quel roi a été célèbre pour avoir épousé six femmes ?",
+  "answers": [
+    {
+      "text": "Henri VIII",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0b0"
+      }
+    },
+    {
+      "text": "François Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0b1"
+      }
+    },
+    {
+      "text": "Louis XIV",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0b2"
+      }
+    },
+    {
+      "text": "Charles II",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0b3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0b4"
+  },
+  "question": "Quand a eu lieu le premier vol des frères Wright ?",
+  "answers": [
+    {
+      "text": "1903",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0b5"
+      }
+    },
+    {
+      "text": "1899",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0b6"
+      }
+    },
+    {
+      "text": "1912",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0b7"
+      }
+    },
+    {
+      "text": "1905",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0b8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3b9b7aa6f2f205a9f0dc"
+  },
+  "question": "Quel traité a mis fin à la Première Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Traité de Versailles",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0dd"
+      }
+    },
+    {
+      "text": "Traité de Paris",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0de"
+      }
+    },
+    {
+      "text": "Traité de Brest-Litovsk",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0df"
+      }
+    },
+    {
+      "text": "Traité de Trianon",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3b9b7aa6f2f205a9f0e0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc8469378"
+  },
+  "question": "Quand a été fondée la Ligue des Nations ?",
+  "answers": [
+    {
+      "text": "1919",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469379"
+      }
+    },
+    {
+      "text": "1920",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846937a"
+      }
+    },
+    {
+      "text": "1918",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846937b"
+      }
+    },
+    {
+      "text": "1939",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846937c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc84693af"
+  },
+  "question": "Quel événement a provoqué la crise de Cuba en 1962 ?",
+  "answers": [
+    {
+      "text": "L'installation de missiles soviétiques à Cuba",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693b0"
+      }
+    },
+    {
+      "text": "L'invasion de la baie des Cochons",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693b1"
+      }
+    },
+    {
+      "text": "La guerre de Corée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693b2"
+      }
+    },
+    {
+      "text": "La signature du pacte de Varsovie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693b3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc84693be"
+  },
+  "question": "Quand a été créée l'Union européenne (UE) ?",
+  "answers": [
+    {
+      "text": "1993",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693bf"
+      }
+    },
+    {
+      "text": "1989",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693c0"
+      }
+    },
+    {
+      "text": "2000",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693c1"
+      }
+    },
+    {
+      "text": "1991",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693c2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc846935f"
+  },
+  "question": "Quel était le nom du célèbre général carthaginois qui a traversé les Alpes avec des éléphants ?",
+  "answers": [
+    {
+      "text": "Hannibal Barca",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469360"
+      }
+    },
+    {
+      "text": "Scipion l'Africain",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469361"
+      }
+    },
+    {
+      "text": "Jules César",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469362"
+      }
+    },
+    {
+      "text": "Pyrrhus",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469363"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc8469369"
+  },
+  "question": "Qui a été le premier Premier ministre de l'Inde indépendante ?",
+  "answers": [
+    {
+      "text": "Jawaharlal Nehru",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846936a"
+      }
+    },
+    {
+      "text": "Mahatma Gandhi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846936b"
+      }
+    },
+    {
+      "text": "Indira Gandhi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846936c"
+      }
+    },
+    {
+      "text": "Rajendra Prasad",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846936d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc846936e"
+  },
+  "question": "Quel explorateur portugais a été le premier à contourner le Cap de Bonne-Espérance ?",
+  "answers": [
+    {
+      "text": "Bartolomeu Dias",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846936f"
+      }
+    },
+    {
+      "text": "Vasco de Gama",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469370"
+      }
+    },
+    {
+      "text": "Ferdinand Magellan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469371"
+      }
+    },
+    {
+      "text": "Christophe Colomb",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469372"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc8469387"
+  },
+  "question": "Quand a eu lieu la bataille de Gettysburg pendant la guerre de Sécession ?",
+  "answers": [
+    {
+      "text": "1863",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469388"
+      }
+    },
+    {
+      "text": "1861",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469389"
+      }
+    },
+    {
+      "text": "1865",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846938a"
+      }
+    },
+    {
+      "text": "1862",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846938b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc846938c"
+  },
+  "question": "Qui a été le premier ministre britannique pendant la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Winston Churchill",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846938d"
+      }
+    },
+    {
+      "text": "Neville Chamberlain",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846938e"
+      }
+    },
+    {
+      "text": "Clement Attlee",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846938f"
+      }
+    },
+    {
+      "text": "Anthony Eden",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469390"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc84693a0"
+  },
+  "question": "Quel était le nom du plan économique pour la reconstruction de l'Europe après la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Plan Marshall",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693a1"
+      }
+    },
+    {
+      "text": "Plan Dawes",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693a2"
+      }
+    },
+    {
+      "text": "Plan Schuman",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693a3"
+      }
+    },
+    {
+      "text": "Plan Beveridge",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693a4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc84693aa"
+  },
+  "question": "Qui a été le premier président de la République italienne en 1946 ?",
+  "answers": [
+    {
+      "text": "Enrico De Nicola",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693ab"
+      }
+    },
+    {
+      "text": "Alcide De Gasperi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693ac"
+      }
+    },
+    {
+      "text": "Sandro Pertini",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693ad"
+      }
+    },
+    {
+      "text": "Giuseppe Garibaldi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693ae"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc84693b4"
+  },
+  "question": "Quand a eu lieu la bataille de Marathon pendant les guerres médiques ?",
+  "answers": [
+    {
+      "text": "490 av. J.-C.",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693b5"
+      }
+    },
+    {
+      "text": "480 av. J.-C.",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693b6"
+      }
+    },
+    {
+      "text": "500 av. J.-C.",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693b7"
+      }
+    },
+    {
+      "text": "470 av. J.-C.",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693b8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc8469364"
+  },
+  "question": "Quand a eu lieu la bataille de Trafalgar ?",
+  "answers": [
+    {
+      "text": "1805",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469365"
+      }
+    },
+    {
+      "text": "1804",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469366"
+      }
+    },
+    {
+      "text": "1815",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469367"
+      }
+    },
+    {
+      "text": "1798",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469368"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc8469373"
+  },
+  "question": "Qui a été le fondateur de l'Empire moghol en Inde ?",
+  "answers": [
+    {
+      "text": "Babur",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469374"
+      }
+    },
+    {
+      "text": "Akbar",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469375"
+      }
+    },
+    {
+      "text": "Aurangzeb",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469376"
+      }
+    },
+    {
+      "text": "Shah Jahan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469377"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc846937d"
+  },
+  "question": "Qui a été le premier président de la cinquième République française ?",
+  "answers": [
+    {
+      "text": "Charles de Gaulle",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846937e"
+      }
+    },
+    {
+      "text": "François Mitterrand",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846937f"
+      }
+    },
+    {
+      "text": "Valéry Giscard d'Estaing",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469380"
+      }
+    },
+    {
+      "text": "Georges Pompidou",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469381"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc8469382"
+  },
+  "question": "Quel traité a mis fin à la guerre franco-prussienne de 1870-1871 ?",
+  "answers": [
+    {
+      "text": "Traité de Francfort",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469383"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469384"
+      }
+    },
+    {
+      "text": "Traité de Paris",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469385"
+      }
+    },
+    {
+      "text": "Traité de Vienne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469386"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc8469391"
+  },
+  "question": "Quel empereur romain a été assassiné le 15 mars 44 av. J.-C. ?",
+  "answers": [
+    {
+      "text": "Jules César",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469392"
+      }
+    },
+    {
+      "text": "Néron",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469393"
+      }
+    },
+    {
+      "text": "Caligula",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469394"
+      }
+    },
+    {
+      "text": "Auguste",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469395"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc8469396"
+  },
+  "question": "Quand a eu lieu l'indépendance de l'Algérie ?",
+  "answers": [
+    {
+      "text": "1962",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469397"
+      }
+    },
+    {
+      "text": "1954",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469398"
+      }
+    },
+    {
+      "text": "1960",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc8469399"
+      }
+    },
+    {
+      "text": "1958",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846939a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc846939b"
+  },
+  "question": "Qui a été le premier chancelier de l'Empire allemand en 1871 ?",
+  "answers": [
+    {
+      "text": "Otto von Bismarck",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846939c"
+      }
+    },
+    {
+      "text": "Kaiser Wilhelm II",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846939d"
+      }
+    },
+    {
+      "text": "Helmut Kohl",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846939e"
+      }
+    },
+    {
+      "text": "Adolf Hitler",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc846939f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc84693a5"
+  },
+  "question": "Quand a été fondée l'Organisation mondiale de la Santé (OMS) ?",
+  "answers": [
+    {
+      "text": "1948",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693a6"
+      }
+    },
+    {
+      "text": "1945",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693a7"
+      }
+    },
+    {
+      "text": "1950",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693a8"
+      }
+    },
+    {
+      "text": "1960",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693a9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3bfe1315fa4fc84693b9"
+  },
+  "question": "Qui a été le fondateur de l'Empire ottoman ?",
+  "answers": [
+    {
+      "text": "Osman Ier",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693ba"
+      }
+    },
+    {
+      "text": "Suleiman le Magnifique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693bb"
+      }
+    },
+    {
+      "text": "Mehmed II",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693bc"
+      }
+    },
+    {
+      "text": "Bayezid Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3bfe1315fa4fc84693bd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed7c"
+  },
+  "question": "Quand a eu lieu la guerre des Boers en Afrique du Sud ?",
+  "answers": [
+    {
+      "text": "1899-1902",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed7d"
+      }
+    },
+    {
+      "text": "1880-1881",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed7e"
+      }
+    },
+    {
+      "text": "1902-1905",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed7f"
+      }
+    },
+    {
+      "text": "1910-1912",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed80"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed86"
+  },
+  "question": "Quel traité a mis fin à la guerre de 1812 entre les États-Unis et le Royaume-Uni ?",
+  "answers": [
+    {
+      "text": "Traité de Gand",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed87"
+      }
+    },
+    {
+      "text": "Traité de Paris",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed88"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed89"
+      }
+    },
+    {
+      "text": "Traité de Madrid",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed8a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998eda4"
+  },
+  "question": "Quel était le nom du leader communiste vietnamien qui a fondé la République démocratique du Vietnam ?",
+  "answers": [
+    {
+      "text": "Ho Chi Minh",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998eda5"
+      }
+    },
+    {
+      "text": "Mao Zedong",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998eda6"
+      }
+    },
+    {
+      "text": "Kim Il-sung",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998eda7"
+      }
+    },
+    {
+      "text": "Pol Pot",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998eda8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998edae"
+  },
+  "question": "Qui était le roi de Prusse pendant les guerres napoléoniennes ?",
+  "answers": [
+    {
+      "text": "Frédéric-Guillaume III",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edaf"
+      }
+    },
+    {
+      "text": "Frédéric II (le Grand)",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edb0"
+      }
+    },
+    {
+      "text": "Guillaume Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edb1"
+      }
+    },
+    {
+      "text": "Frédéric-Guillaume II",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edb2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998edb3"
+  },
+  "question": "Quel roi a été décapité pendant la Révolution anglaise ?",
+  "answers": [
+    {
+      "text": "Charles Ier",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edb4"
+      }
+    },
+    {
+      "text": "Charles II",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edb5"
+      }
+    },
+    {
+      "text": "Jacques II",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edb6"
+      }
+    },
+    {
+      "text": "Henri VIII",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edb7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed59"
+  },
+  "question": "Quel explorateur a été le premier à faire le tour du monde ?",
+  "answers": [
+    {
+      "text": "Ferdinand Magellan",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed5a"
+      }
+    },
+    {
+      "text": "Vasco de Gama",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed5b"
+      }
+    },
+    {
+      "text": "Christophe Colomb",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed5c"
+      }
+    },
+    {
+      "text": "James Cook",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed5d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed63"
+  },
+  "question": "Qui était le roi d'Angleterre pendant la guerre de Cent Ans ?",
+  "answers": [
+    {
+      "text": "Henri V",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed64"
+      }
+    },
+    {
+      "text": "Richard III",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed65"
+      }
+    },
+    {
+      "text": "Jean sans Terre",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed66"
+      }
+    },
+    {
+      "text": "Édouard III",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed67"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed8b"
+  },
+  "question": "Quand a eu lieu la bataille de la Marne pendant la Première Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "1914",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed8c"
+      }
+    },
+    {
+      "text": "1915",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed8d"
+      }
+    },
+    {
+      "text": "1916",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed8e"
+      }
+    },
+    {
+      "text": "1917",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed8f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed95"
+  },
+  "question": "Quel événement a déclenché la guerre de Sécession aux États-Unis ?",
+  "answers": [
+    {
+      "text": "L'attaque de Fort Sumter",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed96"
+      }
+    },
+    {
+      "text": "La bataille de Gettysburg",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed97"
+      }
+    },
+    {
+      "text": "La proclamation d'émancipation",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed98"
+      }
+    },
+    {
+      "text": "L'assassinat d'Abraham Lincoln",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed99"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998eda9"
+  },
+  "question": "Quand a été adoptée la Déclaration universelle des droits de l'homme ?",
+  "answers": [
+    {
+      "text": "1948",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edaa"
+      }
+    },
+    {
+      "text": "1945",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edab"
+      }
+    },
+    {
+      "text": "1950",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edac"
+      }
+    },
+    {
+      "text": "1960",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edad"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed5e"
+  },
+  "question": "Quand a eu lieu la bataille de Stalingrad ?",
+  "answers": [
+    {
+      "text": "1942-1943",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed5f"
+      }
+    },
+    {
+      "text": "1941-1942",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed60"
+      }
+    },
+    {
+      "text": "1940-1941",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed61"
+      }
+    },
+    {
+      "text": "1943-1944",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed62"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed6d"
+  },
+  "question": "Quand a eu lieu la première croisade ?",
+  "answers": [
+    {
+      "text": "1096-1099",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed6e"
+      }
+    },
+    {
+      "text": "1066-1071",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed6f"
+      }
+    },
+    {
+      "text": "1189-1192",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed70"
+      }
+    },
+    {
+      "text": "1202-1204",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed71"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed72"
+  },
+  "question": "Qui a été le premier président des États-Unis à démissionner ?",
+  "answers": [
+    {
+      "text": "Richard Nixon",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed73"
+      }
+    },
+    {
+      "text": "John F. Kennedy",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed74"
+      }
+    },
+    {
+      "text": "Herbert Hoover",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed75"
+      }
+    },
+    {
+      "text": "Franklin D. Roosevelt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed76"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed81"
+  },
+  "question": "Qui a fondé la dynastie des Habsbourg ?",
+  "answers": [
+    {
+      "text": "Rodolphe Ier",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed82"
+      }
+    },
+    {
+      "text": "Maximilien Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed83"
+      }
+    },
+    {
+      "text": "Charles Quint",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed84"
+      }
+    },
+    {
+      "text": "Marie-Thérèse",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed85"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed9a"
+  },
+  "question": "Qui a été le premier président de l'Allemagne de l'Ouest après la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Theodor Heuss",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed9b"
+      }
+    },
+    {
+      "text": "Willy Brandt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed9c"
+      }
+    },
+    {
+      "text": "Konrad Adenauer",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed9d"
+      }
+    },
+    {
+      "text": "Helmut Schmidt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed9e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed68"
+  },
+  "question": "Quel événement a marqué le début de la Révolution française ?",
+  "answers": [
+    {
+      "text": "Prise de la Bastille",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed69"
+      }
+    },
+    {
+      "text": "Serment du Jeu de Paume",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed6a"
+      }
+    },
+    {
+      "text": "Déclaration des droits de l'homme et du citoyen",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed6b"
+      }
+    },
+    {
+      "text": "Exécution de Louis XVI",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed6c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed77"
+  },
+  "question": "Quel célèbre scientifique a proposé la théorie de la relativité ?",
+  "answers": [
+    {
+      "text": "Albert Einstein",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed78"
+      }
+    },
+    {
+      "text": "Isaac Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed79"
+      }
+    },
+    {
+      "text": "Galileo Galilei",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed7a"
+      }
+    },
+    {
+      "text": "Niels Bohr",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed7b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed90"
+  },
+  "question": "Qui a été le fondateur de la dynastie Qing en Chine ?",
+  "answers": [
+    {
+      "text": "Nurhaci",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed91"
+      }
+    },
+    {
+      "text": "Kangxi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed92"
+      }
+    },
+    {
+      "text": "Qianlong",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed93"
+      }
+    },
+    {
+      "text": "Yongzheng",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998ed94"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998ed9f"
+  },
+  "question": "Quand a eu lieu l'assassinat de l'archiduc François-Ferdinand d'Autriche ?",
+  "answers": [
+    {
+      "text": "1914",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998eda0"
+      }
+    },
+    {
+      "text": "1912",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998eda1"
+      }
+    },
+    {
+      "text": "1915",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998eda2"
+      }
+    },
+    {
+      "text": "1916",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998eda3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3c3f1961d91f9998edb8"
+  },
+  "question": "Quand a eu lieu la chute de Constantinople ?",
+  "answers": [
+    {
+      "text": "1453",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edb9"
+      }
+    },
+    {
+      "text": "1492",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edba"
+      }
+    },
+    {
+      "text": "1204",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edbb"
+      }
+    },
+    {
+      "text": "1529",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3c3f1961d91f9998edbc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386ca6"
+  },
+  "question": "Quel événement a marqué le début de la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Invasion de la Pologne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ca7"
+      }
+    },
+    {
+      "text": "Assassinat de l'archiduc François-Ferdinand",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ca8"
+      }
+    },
+    {
+      "text": "Bombardement de Pearl Harbor",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ca9"
+      }
+    },
+    {
+      "text": "Débarquement en Normandie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386caa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cba"
+  },
+  "question": "Quand a été fondée la République populaire de Chine ?",
+  "answers": [
+    {
+      "text": "1949",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cbb"
+      }
+    },
+    {
+      "text": "1945",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cbc"
+      }
+    },
+    {
+      "text": "1950",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cbd"
+      }
+    },
+    {
+      "text": "1960",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cbe"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cbf"
+  },
+  "question": "Qui a été le roi de France pendant la guerre de Cent Ans ?",
+  "answers": [
+    {
+      "text": "Charles VII",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cc0"
+      }
+    },
+    {
+      "text": "Louis IX",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cc1"
+      }
+    },
+    {
+      "text": "Philippe le Bel",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cc2"
+      }
+    },
+    {
+      "text": "Henri IV",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cc3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cc4"
+  },
+  "question": "Quel événement a marqué la fin de l'Empire byzantin ?",
+  "answers": [
+    {
+      "text": "Chute de Constantinople",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cc5"
+      }
+    },
+    {
+      "text": "Sacre de Charlemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cc6"
+      }
+    },
+    {
+      "text": "Exécution de Louis XVI",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cc7"
+      }
+    },
+    {
+      "text": "Prise de Jérusalem",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cc8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cd3"
+  },
+  "question": "Quel traité a mis fin à la guerre d'indépendance américaine ?",
+  "answers": [
+    {
+      "text": "Traité de Paris",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cd4"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cd5"
+      }
+    },
+    {
+      "text": "Traité de Gand",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cd6"
+      }
+    },
+    {
+      "text": "Traité de Tordesillas",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cd7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cd8"
+  },
+  "question": "Quand a eu lieu la bataille d'Hastings ?",
+  "answers": [
+    {
+      "text": "1066",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cd9"
+      }
+    },
+    {
+      "text": "1215",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cda"
+      }
+    },
+    {
+      "text": "1314",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cdb"
+      }
+    },
+    {
+      "text": "1415",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cdc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cdd"
+  },
+  "question": "Quel célèbre révolutionnaire a mené la lutte pour l'indépendance de l'Inde ?",
+  "answers": [
+    {
+      "text": "Mahatma Gandhi",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cde"
+      }
+    },
+    {
+      "text": "Jawaharlal Nehru",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cdf"
+      }
+    },
+    {
+      "text": "Subhas Chandra Bose",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ce0"
+      }
+    },
+    {
+      "text": "Bhagat Singh",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ce1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cab"
+  },
+  "question": "Quand a eu lieu la bataille de Waterloo ?",
+  "answers": [
+    {
+      "text": "1815",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cac"
+      }
+    },
+    {
+      "text": "1805",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cad"
+      }
+    },
+    {
+      "text": "1812",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cae"
+      }
+    },
+    {
+      "text": "1821",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386caf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cb0"
+  },
+  "question": "Qui a été le premier président de l'Allemagne réunifiée ?",
+  "answers": [
+    {
+      "text": "Richard von Weizsäcker",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cb1"
+      }
+    },
+    {
+      "text": "Helmut Kohl",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cb2"
+      }
+    },
+    {
+      "text": "Joachim Gauck",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cb3"
+      }
+    },
+    {
+      "text": "Willy Brandt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cb4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cb5"
+  },
+  "question": "Quel célèbre physicien a découvert la loi de la gravitation universelle ?",
+  "answers": [
+    {
+      "text": "Isaac Newton",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cb6"
+      }
+    },
+    {
+      "text": "Albert Einstein",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cb7"
+      }
+    },
+    {
+      "text": "Galileo Galilei",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cb8"
+      }
+    },
+    {
+      "text": "Johannes Kepler",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cb9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cc9"
+  },
+  "question": "Quand a été construit le mur de Berlin ?",
+  "answers": [
+    {
+      "text": "1961",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cca"
+      }
+    },
+    {
+      "text": "1945",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ccb"
+      }
+    },
+    {
+      "text": "1955",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ccc"
+      }
+    },
+    {
+      "text": "1971",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ccd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3cba25211e80ab386cce"
+  },
+  "question": "Qui a dirigé l'Union soviétique après la mort de Lénine ?",
+  "answers": [
+    {
+      "text": "Joseph Staline",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386ccf"
+      }
+    },
+    {
+      "text": "Leon Trotsky",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cd0"
+      }
+    },
+    {
+      "text": "Nikita Khrouchtchev",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cd1"
+      }
+    },
+    {
+      "text": "Vladimir Poutine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3cba25211e80ab386cd2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27ca"
+  },
+  "question": "Quelle civilisation a construit les célèbres statues de l'Île de Pâques ?",
+  "answers": [
+    {
+      "text": "Les Rapa Nui",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27cb"
+      }
+    },
+    {
+      "text": "Les Incas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27cc"
+      }
+    },
+    {
+      "text": "Les Aztèques",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27cd"
+      }
+    },
+    {
+      "text": "Les Mayas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27ce"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27fc"
+  },
+  "question": "Quel pays a connu une révolution en 1910 menée par Emiliano Zapata et Pancho Villa ?",
+  "answers": [
+    {
+      "text": "Mexique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27fd"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27fe"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27ff"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2800"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f2801"
+  },
+  "question": "Qui fut la première femme à obtenir le prix Nobel de la paix en 1905 ?",
+  "answers": [
+    {
+      "text": "Bertha von Suttner",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2802"
+      }
+    },
+    {
+      "text": "Marie Curie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2803"
+      }
+    },
+    {
+      "text": "Rosa Luxemburg",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2804"
+      }
+    },
+    {
+      "text": "Margaret Thatcher",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2805"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27b6"
+  },
+  "question": "Quel pays a été fondé par Gengis Khan au XIIIe siècle ?",
+  "answers": [
+    {
+      "text": "Empire mongol",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27b7"
+      }
+    },
+    {
+      "text": "Empire ottoman",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27b8"
+      }
+    },
+    {
+      "text": "Empire byzantin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27b9"
+      }
+    },
+    {
+      "text": "Empire perse",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27ba"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27de"
+  },
+  "question": "Qui fut la première femme à monter sur le trône d'Angleterre ?",
+  "answers": [
+    {
+      "text": "Marie Ire",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27df"
+      }
+    },
+    {
+      "text": "Élisabeth Ire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27e0"
+      }
+    },
+    {
+      "text": "Victoria",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27e1"
+      }
+    },
+    {
+      "text": "Anne de Bretagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27e2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27f7"
+  },
+  "question": "Qui était le président des États-Unis pendant la guerre de Sécession ?",
+  "answers": [
+    {
+      "text": "Abraham Lincoln",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27f8"
+      }
+    },
+    {
+      "text": "George Washington",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27f9"
+      }
+    },
+    {
+      "text": "Theodore Roosevelt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27fa"
+      }
+    },
+    {
+      "text": "Thomas Jefferson",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27fb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f2810"
+  },
+  "question": "Quel explorateur portugais a été le premier à contourner l'Afrique pour atteindre l'Inde ?",
+  "answers": [
+    {
+      "text": "Vasco de Gama",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2811"
+      }
+    },
+    {
+      "text": "Christophe Colomb",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2812"
+      }
+    },
+    {
+      "text": "Fernand de Magellan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2813"
+      }
+    },
+    {
+      "text": "Bartolomeu Dias",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2814"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27bb"
+  },
+  "question": "Quelle ville a été détruite par l'éruption du Vésuve en 79 après J.-C. ?",
+  "answers": [
+    {
+      "text": "Pompéi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27bc"
+      }
+    },
+    {
+      "text": "Athènes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27bd"
+      }
+    },
+    {
+      "text": "Rome",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27be"
+      }
+    },
+    {
+      "text": "Carthage",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27bf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27c0"
+  },
+  "question": "Qui était le premier chancelier de l'Allemagne unifiée en 1871 ?",
+  "answers": [
+    {
+      "text": "Otto von Bismarck",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27c1"
+      }
+    },
+    {
+      "text": "Adolf Hitler",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27c2"
+      }
+    },
+    {
+      "text": "Wilhelm II",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27c3"
+      }
+    },
+    {
+      "text": "Franz Joseph",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27c4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27c5"
+  },
+  "question": "Quel pays a déclenché la guerre de Cent Ans contre la France ?",
+  "answers": [
+    {
+      "text": "Angleterre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27c6"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27c7"
+      }
+    },
+    {
+      "text": "Saint-Empire romain germanique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27c8"
+      }
+    },
+    {
+      "text": "Portugal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27c9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27cf"
+  },
+  "question": "Qui a signé l'Édit de Nantes en 1598 ?",
+  "answers": [
+    {
+      "text": "Henri IV",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27d0"
+      }
+    },
+    {
+      "text": "Louis XIII",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27d1"
+      }
+    },
+    {
+      "text": "François Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27d2"
+      }
+    },
+    {
+      "text": "Napoléon Bonaparte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27d3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27d4"
+  },
+  "question": "Quelle guerre a opposé les Britanniques aux colons américains entre 1775 et 1783 ?",
+  "answers": [
+    {
+      "text": "Guerre d'Indépendance américaine",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27d5"
+      }
+    },
+    {
+      "text": "Guerre de Sécession",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27d6"
+      }
+    },
+    {
+      "text": "Guerre de Sept Ans",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27d7"
+      }
+    },
+    {
+      "text": "Guerre de 1812",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27d8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27e3"
+  },
+  "question": "Quel navire a coulé après avoir heurté un iceberg en 1912 ?",
+  "answers": [
+    {
+      "text": "Titanic",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27e4"
+      }
+    },
+    {
+      "text": "Lusitania",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27e5"
+      }
+    },
+    {
+      "text": "Britannic",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27e6"
+      }
+    },
+    {
+      "text": "Queen Mary",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27e7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27ed"
+  },
+  "question": "Quel peuple a fondé la ville de Carthage ?",
+  "answers": [
+    {
+      "text": "Les Phéniciens",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27ee"
+      }
+    },
+    {
+      "text": "Les Romains",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27ef"
+      }
+    },
+    {
+      "text": "Les Grecs",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27f0"
+      }
+    },
+    {
+      "text": "Les Égyptiens",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27f1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27f2"
+  },
+  "question": "Quelle ville a été bombardée par les États-Unis en août 1945 ?",
+  "answers": [
+    {
+      "text": "Hiroshima",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27f3"
+      }
+    },
+    {
+      "text": "Tokyo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27f4"
+      }
+    },
+    {
+      "text": "Nagasaki",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27f5"
+      }
+    },
+    {
+      "text": "Séoul",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27f6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f2806"
+  },
+  "question": "Quel événement a précipité l'entrée des États-Unis dans la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "L'attaque de Pearl Harbor",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2807"
+      }
+    },
+    {
+      "text": "La bataille de Midway",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2808"
+      }
+    },
+    {
+      "text": "Le débarquement de Normandie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f2809"
+      }
+    },
+    {
+      "text": "L'attaque de Stalingrad",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f280a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f280b"
+  },
+  "question": "Quel roi a signé la Magna Carta en 1215 ?",
+  "answers": [
+    {
+      "text": "Jean sans Terre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f280c"
+      }
+    },
+    {
+      "text": "Henri VIII",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f280d"
+      }
+    },
+    {
+      "text": "Édouard Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f280e"
+      }
+    },
+    {
+      "text": "Richard Cœur de Lion",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f280f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27b1"
+  },
+  "question": "Quel roi de France a été surnommé 'le Roi Soleil' ?",
+  "answers": [
+    {
+      "text": "Louis XIV",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27b2"
+      }
+    },
+    {
+      "text": "Louis XVI",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27b3"
+      }
+    },
+    {
+      "text": "François Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27b4"
+      }
+    },
+    {
+      "text": "Henri IV",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27b5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27d9"
+  },
+  "question": "Quel célèbre mur fut construit en 1961 et détruit en 1989 ?",
+  "answers": [
+    {
+      "text": "Le mur de Berlin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27da"
+      }
+    },
+    {
+      "text": "La Grande Muraille de Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27db"
+      }
+    },
+    {
+      "text": "Le mur d'Hadrien",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27dc"
+      }
+    },
+    {
+      "text": "Le mur de l'Atlantique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27dd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a929f2ee4dae2a802f27e8"
+  },
+  "question": "Quel traité a mis fin à la guerre froide entre les États-Unis et l'Union soviétique ?",
+  "answers": [
+    {
+      "text": "Traité INF",
+      "correct": true,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27e9"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27ea"
+      }
+    },
+    {
+      "text": "Accords de Camp David",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27eb"
+      }
+    },
+    {
+      "text": "Traité de Yalta",
+      "correct": false,
+      "_id": {
+        "$oid": "67a929f2ee4dae2a802f27ec"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063144"
+  },
+  "question": "Qui était l'empereur du Japon pendant la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "Hirohito",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063145"
+      }
+    },
+    {
+      "text": "Meiji",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063146"
+      }
+    },
+    {
+      "text": "Akihito",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063147"
+      }
+    },
+    {
+      "text": "Yoshihito",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063148"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063171"
+  },
+  "question": "Quelle bataille a marqué la fin de l'Empire napoléonien en 1815 ?",
+  "answers": [
+    {
+      "text": "Waterloo",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063172"
+      }
+    },
+    {
+      "text": "Austerlitz",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063173"
+      }
+    },
+    {
+      "text": "Trafalgar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063174"
+      }
+    },
+    {
+      "text": "Ligny",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063175"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063176"
+  },
+  "question": "Qui a mené la révolte des esclaves en Haïti en 1791 ?",
+  "answers": [
+    {
+      "text": "Toussaint Louverture",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063177"
+      }
+    },
+    {
+      "text": "Jean-Jacques Dessalines",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063178"
+      }
+    },
+    {
+      "text": "Simon Bolivar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063179"
+      }
+    },
+    {
+      "text": "Napoléon Bonaparte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06317a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063194"
+  },
+  "question": "Quel général a mené la guerre d’indépendance de l'Argentine ?",
+  "answers": [
+    {
+      "text": "José de San Martín",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063195"
+      }
+    },
+    {
+      "text": "Simón Bolívar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063196"
+      }
+    },
+    {
+      "text": "Che Guevara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063197"
+      }
+    },
+    {
+      "text": "Francisco Pizarro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063198"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b06313f"
+  },
+  "question": "Quel pays a envahi l'Éthiopie en 1935 ?",
+  "answers": [
+    {
+      "text": "Italie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063140"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063141"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063142"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063143"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b06314e"
+  },
+  "question": "Quel était le nom de code du débarquement en Normandie en 1944 ?",
+  "answers": [
+    {
+      "text": "Opération Overlord",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06314f"
+      }
+    },
+    {
+      "text": "Opération Dynamo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063150"
+      }
+    },
+    {
+      "text": "Opération Market Garden",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063151"
+      }
+    },
+    {
+      "text": "Opération Torch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063152"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063153"
+  },
+  "question": "Quel pays a connu la 'Grande Terreur' sous Staline ?",
+  "answers": [
+    {
+      "text": "URSS",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063154"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063155"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063156"
+      }
+    },
+    {
+      "text": "Cuba",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063157"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063158"
+  },
+  "question": "Qui a dirigé la dictature franquiste en Espagne de 1939 à 1975 ?",
+  "answers": [
+    {
+      "text": "Francisco Franco",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063159"
+      }
+    },
+    {
+      "text": "Benito Mussolini",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06315a"
+      }
+    },
+    {
+      "text": "Juan Carlos Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06315b"
+      }
+    },
+    {
+      "text": "Salvador Allende",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06315c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b06316c"
+  },
+  "question": "Quel dirigeant soviétique a succédé à Lénine en 1924 ?",
+  "answers": [
+    {
+      "text": "Joseph Staline",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06316d"
+      }
+    },
+    {
+      "text": "Nikita Khrouchtchev",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06316e"
+      }
+    },
+    {
+      "text": "Leon Trotski",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06316f"
+      }
+    },
+    {
+      "text": "Mikhaïl Gorbatchev",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063170"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b06318f"
+  },
+  "question": "Quelle bataille a opposé les forces britanniques et françaises en 1805 ?",
+  "answers": [
+    {
+      "text": "Trafalgar",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063190"
+      }
+    },
+    {
+      "text": "Austerlitz",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063191"
+      }
+    },
+    {
+      "text": "Marengo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063192"
+      }
+    },
+    {
+      "text": "Iéna",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063193"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063135"
+  },
+  "question": "Quel pays a construit la Ligne Maginot avant la Seconde Guerre mondiale ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063136"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063137"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063138"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063139"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063149"
+  },
+  "question": "Quel empereur romain a fait construire un mur en Grande-Bretagne ?",
+  "answers": [
+    {
+      "text": "Hadrien",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06314a"
+      }
+    },
+    {
+      "text": "Néron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06314b"
+      }
+    },
+    {
+      "text": "Caligula",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06314c"
+      }
+    },
+    {
+      "text": "Augustus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06314d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b06315d"
+  },
+  "question": "Quel événement a eu lieu le 14 juillet 1789 ?",
+  "answers": [
+    {
+      "text": "Prise de la Bastille",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06315e"
+      }
+    },
+    {
+      "text": "Déclaration d'Indépendance américaine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06315f"
+      }
+    },
+    {
+      "text": "Coup d'État de Napoléon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063160"
+      }
+    },
+    {
+      "text": "Fin de la guerre de Cent Ans",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063161"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063162"
+  },
+  "question": "Quel traité a mis fin à la guerre franco-prussienne de 1870 ?",
+  "answers": [
+    {
+      "text": "Traité de Francfort",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063163"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063164"
+      }
+    },
+    {
+      "text": "Traité de Trianon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063165"
+      }
+    },
+    {
+      "text": "Traité de Vienne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063166"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063167"
+  },
+  "question": "Quel était le surnom de Jeanne d'Arc ?",
+  "answers": [
+    {
+      "text": "La Pucelle d'Orléans",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063168"
+      }
+    },
+    {
+      "text": "La Dame de Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063169"
+      }
+    },
+    {
+      "text": "La Reine des Francs",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06316a"
+      }
+    },
+    {
+      "text": "L'Amazone de France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06316b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063180"
+  },
+  "question": "Quel président américain a aboli l'esclavage aux États-Unis ?",
+  "answers": [
+    {
+      "text": "Abraham Lincoln",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063181"
+      }
+    },
+    {
+      "text": "Thomas Jefferson",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063182"
+      }
+    },
+    {
+      "text": "George Washington",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063183"
+      }
+    },
+    {
+      "text": "Franklin Roosevelt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063184"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b06318a"
+  },
+  "question": "Quel empire contrôlait la majeure partie de l'Amérique du Sud au XVIe siècle ?",
+  "answers": [
+    {
+      "text": "Empire espagnol",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06318b"
+      }
+    },
+    {
+      "text": "Empire aztèque",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06318c"
+      }
+    },
+    {
+      "text": "Empire maya",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06318d"
+      }
+    },
+    {
+      "text": "Empire inca",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06318e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b06313a"
+  },
+  "question": "Quel roi anglais a été décapité en 1649 après la guerre civile ?",
+  "answers": [
+    {
+      "text": "Charles Ier",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06313b"
+      }
+    },
+    {
+      "text": "Henri VIII",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06313c"
+      }
+    },
+    {
+      "text": "Richard III",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06313d"
+      }
+    },
+    {
+      "text": "Édouard VI",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06313e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b06317b"
+  },
+  "question": "Quelle dynastie a régné sur la Chine pendant la construction de la Grande Muraille ?",
+  "answers": [
+    {
+      "text": "Dynastie Qin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06317c"
+      }
+    },
+    {
+      "text": "Dynastie Ming",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06317d"
+      }
+    },
+    {
+      "text": "Dynastie Tang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06317e"
+      }
+    },
+    {
+      "text": "Dynastie Yuan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b06317f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92a30d1fc02a88b063185"
+  },
+  "question": "Quel pays a connu la guerre des Boers à la fin du XIXe siècle ?",
+  "answers": [
+    {
+      "text": "Afrique du Sud",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063186"
+      }
+    },
+    {
+      "text": "Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063187"
+      }
+    },
+    {
+      "text": "Inde",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063188"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92a30d1fc02a88b063189"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87b8"
+  },
+  "question": "Quel était le nom de la route commerciale reliant la Chine à l'Europe ?",
+  "answers": [
+    {
+      "text": "La Route de la Soie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87b9"
+      }
+    },
+    {
+      "text": "La Route des Indes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ba"
+      }
+    },
+    {
+      "text": "La Route de l'ambre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87bb"
+      }
+    },
+    {
+      "text": "La Route des épices",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87bc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87d1"
+  },
+  "question": "Qui était le dernier tsar de Russie avant la révolution de 1917 ?",
+  "answers": [
+    {
+      "text": "Nicolas II",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87d2"
+      }
+    },
+    {
+      "text": "Alexandre III",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87d3"
+      }
+    },
+    {
+      "text": "Pierre le Grand",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87d4"
+      }
+    },
+    {
+      "text": "Ivan le Terrible",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87d5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87e0"
+  },
+  "question": "Quelle ville a été divisée par un mur entre 1961 et 1989 ?",
+  "answers": [
+    {
+      "text": "Berlin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87e1"
+      }
+    },
+    {
+      "text": "Moscou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87e2"
+      }
+    },
+    {
+      "text": "Varsovie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87e3"
+      }
+    },
+    {
+      "text": "Vienne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87e4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87fe"
+  },
+  "question": "Quel empire a été dirigé par Charlemagne ?",
+  "answers": [
+    {
+      "text": "Empire carolingien",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ff"
+      }
+    },
+    {
+      "text": "Empire romain",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc8800"
+      }
+    },
+    {
+      "text": "Empire byzantin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc8801"
+      }
+    },
+    {
+      "text": "Empire ottoman",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc8802"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87a9"
+  },
+  "question": "Quel roi anglais a signé la Grande Charte en 1215 ?",
+  "answers": [
+    {
+      "text": "Jean sans Terre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87aa"
+      }
+    },
+    {
+      "text": "Henri VIII",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ab"
+      }
+    },
+    {
+      "text": "Richard Cœur de Lion",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ac"
+      }
+    },
+    {
+      "text": "Édouard III",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ad"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87bd"
+  },
+  "question": "Quel empire fut conquis par Hernán Cortés en 1521 ?",
+  "answers": [
+    {
+      "text": "Empire aztèque",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87be"
+      }
+    },
+    {
+      "text": "Empire inca",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87bf"
+      }
+    },
+    {
+      "text": "Empire maya",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87c0"
+      }
+    },
+    {
+      "text": "Empire mongol",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87c1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87cc"
+  },
+  "question": "Quel peuple a envahi l’Angleterre en 1066 ?",
+  "answers": [
+    {
+      "text": "Les Normands",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87cd"
+      }
+    },
+    {
+      "text": "Les Vikings",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ce"
+      }
+    },
+    {
+      "text": "Les Saxons",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87cf"
+      }
+    },
+    {
+      "text": "Les Francs",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87d0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87ea"
+  },
+  "question": "Quel était le but de la Réforme protestante menée par Martin Luther ?",
+  "answers": [
+    {
+      "text": "Réformer l'Église catholique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87eb"
+      }
+    },
+    {
+      "text": "Abolir la monarchie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ec"
+      }
+    },
+    {
+      "text": "Créer une nouvelle religion",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ed"
+      }
+    },
+    {
+      "text": "Reconquérir Jérusalem",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ee"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87ef"
+  },
+  "question": "Quel est le nom du traité signé en 1494 qui partageait le Nouveau Monde entre l'Espagne et le Portugal ?",
+  "answers": [
+    {
+      "text": "Traité de Tordesillas",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87f0"
+      }
+    },
+    {
+      "text": "Traité de Madrid",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87f1"
+      }
+    },
+    {
+      "text": "Traité de Lisbonne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87f2"
+      }
+    },
+    {
+      "text": "Traité de Séville",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87f3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87f9"
+  },
+  "question": "Qui a été le premier président de l'Afrique du Sud après l’apartheid ?",
+  "answers": [
+    {
+      "text": "Nelson Mandela",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87fa"
+      }
+    },
+    {
+      "text": "Desmond Tutu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87fb"
+      }
+    },
+    {
+      "text": "Jacob Zuma",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87fc"
+      }
+    },
+    {
+      "text": "F.W. de Klerk",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87fd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87a4"
+  },
+  "question": "Qui a mené la campagne d'Égypte en 1798 ?",
+  "answers": [
+    {
+      "text": "Napoléon Bonaparte",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87a5"
+      }
+    },
+    {
+      "text": "Louis XIV",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87a6"
+      }
+    },
+    {
+      "text": "François Ier",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87a7"
+      }
+    },
+    {
+      "text": "Charles de Gaulle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87a8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87e5"
+  },
+  "question": "Qui a été le premier président de la Ve République française ?",
+  "answers": [
+    {
+      "text": "Charles de Gaulle",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87e6"
+      }
+    },
+    {
+      "text": "François Mitterrand",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87e7"
+      }
+    },
+    {
+      "text": "Georges Pompidou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87e8"
+      }
+    },
+    {
+      "text": "Napoléon III",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87e9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87f4"
+  },
+  "question": "Quel roi de Macédoine a conquis l'Empire perse au IVe siècle av. J.-C. ?",
+  "answers": [
+    {
+      "text": "Alexandre le Grand",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87f5"
+      }
+    },
+    {
+      "text": "Philippe II",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87f6"
+      }
+    },
+    {
+      "text": "Darius III",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87f7"
+      }
+    },
+    {
+      "text": "Périclès",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc879f"
+  },
+  "question": "Quel événement a marqué le début du Moyen Âge en Europe ?",
+  "answers": [
+    {
+      "text": "La chute de l'Empire romain d'Occident",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87a0"
+      }
+    },
+    {
+      "text": "La découverte de l'Amérique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87a1"
+      }
+    },
+    {
+      "text": "Le couronnement de Charlemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87a2"
+      }
+    },
+    {
+      "text": "La prise de Constantinople",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87a3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87ae"
+  },
+  "question": "Quel pays a été le premier à reconnaître officiellement l'indépendance des États-Unis ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87af"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87b0"
+      }
+    },
+    {
+      "text": "Pays-Bas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87b1"
+      }
+    },
+    {
+      "text": "Portugal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87b2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87b3"
+  },
+  "question": "Qui a mené l’unification de l’Italie au XIXe siècle ?",
+  "answers": [
+    {
+      "text": "Giuseppe Garibaldi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87b4"
+      }
+    },
+    {
+      "text": "Victor-Emmanuel II",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87b5"
+      }
+    },
+    {
+      "text": "Benito Mussolini",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87b6"
+      }
+    },
+    {
+      "text": "Camillo Cavour",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87b7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87c2"
+  },
+  "question": "Quel pape a lancé la première croisade en 1095 ?",
+  "answers": [
+    {
+      "text": "Urbain II",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87c3"
+      }
+    },
+    {
+      "text": "Grégoire VII",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87c4"
+      }
+    },
+    {
+      "text": "Alexandre III",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87c5"
+      }
+    },
+    {
+      "text": "Innocent III",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87c6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87c7"
+  },
+  "question": "Quel traité a mis fin à la guerre de Sept Ans en 1763 ?",
+  "answers": [
+    {
+      "text": "Traité de Paris",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87c8"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87c9"
+      }
+    },
+    {
+      "text": "Traité de Vienne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87ca"
+      }
+    },
+    {
+      "text": "Traité de Westphalie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87cb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87d6"
+  },
+  "question": "Quel philosophe a écrit 'Du contrat social' en 1762 ?",
+  "answers": [
+    {
+      "text": "Jean-Jacques Rousseau",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87d7"
+      }
+    },
+    {
+      "text": "Voltaire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87d8"
+      }
+    },
+    {
+      "text": "John Locke",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87d9"
+      }
+    },
+    {
+      "text": "Montesquieu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87da"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92aceff9f751ec3fc87db"
+  },
+  "question": "Qui a découvert l'Australie pour la Grande-Bretagne en 1770 ?",
+  "answers": [
+    {
+      "text": "James Cook",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87dc"
+      }
+    },
+    {
+      "text": "Ferdinand Magellan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87dd"
+      }
+    },
+    {
+      "text": "Marco Polo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87de"
+      }
+    },
+    {
+      "text": "Bartolomeu Dias",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92aceff9f751ec3fc87df"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa17296900598e"
+  },
+  "question": "Qui a écrit 'L'Art de la guerre' au VIe siècle av. J.-C. ?",
+  "answers": [
+    {
+      "text": "Sun Tzu",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa17296900598f"
+      }
+    },
+    {
+      "text": "Confucius",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005990"
+      }
+    },
+    {
+      "text": "Alexandre le Grand",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005991"
+      }
+    },
+    {
+      "text": "Jules César",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005992"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa172969005998"
+  },
+  "question": "Quelle bataille a marqué la fin de la présence française en Amérique du Nord en 1759 ?",
+  "answers": [
+    {
+      "text": "Bataille des Plaines d'Abraham",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa172969005999"
+      }
+    },
+    {
+      "text": "Bataille de Yorktown",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900599a"
+      }
+    },
+    {
+      "text": "Bataille de Saratoga",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900599b"
+      }
+    },
+    {
+      "text": "Bataille de Waterloo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900599c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa1729690059b6"
+  },
+  "question": "Quel pays a été formé en 1867 avec l’Acte de l'Amérique du Nord britannique ?",
+  "answers": [
+    {
+      "text": "Canada",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa1729690059b7"
+      }
+    },
+    {
+      "text": "Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059b8"
+      }
+    },
+    {
+      "text": "Nouvelle-Zélande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059b9"
+      }
+    },
+    {
+      "text": "Afrique du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059ba"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa1729690059bb"
+  },
+  "question": "Qui a mené la marche du sel en 1930 contre la domination britannique en Inde ?",
+  "answers": [
+    {
+      "text": "Mahatma Gandhi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa1729690059bc"
+      }
+    },
+    {
+      "text": "Jawaharlal Nehru",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059bd"
+      }
+    },
+    {
+      "text": "Subhas Chandra Bose",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059be"
+      }
+    },
+    {
+      "text": "Indira Gandhi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059bf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa1729690059c5"
+  },
+  "question": "Quel accord a mis fin à l’apartheid en Afrique du Sud ?",
+  "answers": [
+    {
+      "text": "Accords de Pretoria",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa1729690059c6"
+      }
+    },
+    {
+      "text": "Accords de Camp David",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059c7"
+      }
+    },
+    {
+      "text": "Accords d'Oslo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059c8"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059c9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa17296900596b"
+  },
+  "question": "Quel pays a été fondé par les Vikings en 874 ?",
+  "answers": [
+    {
+      "text": "Islande",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa17296900596c"
+      }
+    },
+    {
+      "text": "Norvège",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900596d"
+      }
+    },
+    {
+      "text": "Suède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900596e"
+      }
+    },
+    {
+      "text": "Groenland",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900596f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa172969005970"
+  },
+  "question": "Qui a mené la révolution cubaine en 1959 ?",
+  "answers": [
+    {
+      "text": "Fidel Castro",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa172969005971"
+      }
+    },
+    {
+      "text": "Che Guevara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005972"
+      }
+    },
+    {
+      "text": "Hugo Chávez",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005973"
+      }
+    },
+    {
+      "text": "Augusto Pinochet",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005974"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa172969005984"
+  },
+  "question": "Qui a dirigé la Révolution française après la chute de la monarchie ?",
+  "answers": [
+    {
+      "text": "Maximilien Robespierre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa172969005985"
+      }
+    },
+    {
+      "text": "Napoléon Bonaparte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005986"
+      }
+    },
+    {
+      "text": "Louis XVI",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005987"
+      }
+    },
+    {
+      "text": "Georges Danton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005988"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa172969005989"
+  },
+  "question": "Quel roi d'Angleterre a été vaincu à la bataille de Hastings en 1066 ?",
+  "answers": [
+    {
+      "text": "Harold II",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa17296900598a"
+      }
+    },
+    {
+      "text": "Richard Cœur de Lion",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900598b"
+      }
+    },
+    {
+      "text": "Jean sans Terre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900598c"
+      }
+    },
+    {
+      "text": "Guillaume le Conquérant",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900598d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa17296900597a"
+  },
+  "question": "Quel traité a mis fin à la guerre d’Indépendance des États-Unis en 1783 ?",
+  "answers": [
+    {
+      "text": "Traité de Paris",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa17296900597b"
+      }
+    },
+    {
+      "text": "Traité de Versailles",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900597c"
+      }
+    },
+    {
+      "text": "Traité de Tordesillas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900597d"
+      }
+    },
+    {
+      "text": "Traité de Vienne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900597e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa17296900599d"
+  },
+  "question": "Quelle ville a été assiégée pendant 872 jours entre 1941 et 1944 ?",
+  "answers": [
+    {
+      "text": "Leningrad",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa17296900599e"
+      }
+    },
+    {
+      "text": "Berlin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900599f"
+      }
+    },
+    {
+      "text": "Moscou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059a0"
+      }
+    },
+    {
+      "text": "Varsovie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059a1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa1729690059ac"
+  },
+  "question": "Qui était président des États-Unis pendant la crise des missiles de Cuba en 1962 ?",
+  "answers": [
+    {
+      "text": "John F. Kennedy",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa1729690059ad"
+      }
+    },
+    {
+      "text": "Dwight Eisenhower",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059ae"
+      }
+    },
+    {
+      "text": "Lyndon B. Johnson",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059af"
+      }
+    },
+    {
+      "text": "Richard Nixon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059b0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa1729690059b1"
+  },
+  "question": "Quelle ville est considérée comme le berceau de la démocratie ?",
+  "answers": [
+    {
+      "text": "Athènes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa1729690059b2"
+      }
+    },
+    {
+      "text": "Rome",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059b3"
+      }
+    },
+    {
+      "text": "Babylone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059b4"
+      }
+    },
+    {
+      "text": "Istanbul",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059b5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92af9fefa172969005966"
+  },
+  "question": "Quel événement a marqué la fin du Moyen Âge en 1492 ?",
+  "answers": [
+    {
+      "text": "La découverte de l'Amérique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa172969005967"
+      }
+    },
+    {
+      "text": "La prise de Constantinople",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005968"
+      }
+    },
+    {
+      "text": "La guerre de Cent Ans",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005969"
+      }
+    },
+    {
+      "text": "La Réforme protestante",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa17296900596a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa172969005975"
+  },
+  "question": "Quel empereur romain a converti l’Empire au christianisme ?",
+  "answers": [
+    {
+      "text": "Constantin Ier",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa172969005976"
+      }
+    },
+    {
+      "text": "Jules César",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005977"
+      }
+    },
+    {
+      "text": "Augustus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005978"
+      }
+    },
+    {
+      "text": "Néron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005979"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa17296900597f"
+  },
+  "question": "Quel général carthaginois a traversé les Alpes avec des éléphants ?",
+  "answers": [
+    {
+      "text": "Hannibal Barca",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa172969005980"
+      }
+    },
+    {
+      "text": "Scipion l'Africain",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005981"
+      }
+    },
+    {
+      "text": "Jules César",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005982"
+      }
+    },
+    {
+      "text": "Alexandre le Grand",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005983"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa172969005993"
+  },
+  "question": "Quel empereur a construit la Cité interdite en Chine ?",
+  "answers": [
+    {
+      "text": "Yongle",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa172969005994"
+      }
+    },
+    {
+      "text": "Qin Shi Huang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005995"
+      }
+    },
+    {
+      "text": "Kangxi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005996"
+      }
+    },
+    {
+      "text": "Hongwu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa172969005997"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa1729690059a2"
+  },
+  "question": "Quel pays a été le premier à abolir officiellement l'esclavage en 1794 ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa1729690059a3"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059a4"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059a5"
+      }
+    },
+    {
+      "text": "Portugal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059a6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa1729690059a7"
+  },
+  "question": "Quel peuple a envahi l’Europe au Ve siècle et est connu pour avoir conquis Rome en 476 ?",
+  "answers": [
+    {
+      "text": "Les Ostrogoths",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa1729690059a8"
+      }
+    },
+    {
+      "text": "Les Huns",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059a9"
+      }
+    },
+    {
+      "text": "Les Francs",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059aa"
+      }
+    },
+    {
+      "text": "Les Normands",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059ab"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92afafefa1729690059c0"
+  },
+  "question": "Quelle guerre a opposé les États-Unis à l’Irak en 2003 ?",
+  "answers": [
+    {
+      "text": "Guerre d'Irak",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92afafefa1729690059c1"
+      }
+    },
+    {
+      "text": "Guerre du Golfe",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059c2"
+      }
+    },
+    {
+      "text": "Guerre d'Afghanistan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059c3"
+      }
+    },
+    {
+      "text": "Guerre froide",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92afafefa1729690059c4"
+      }
+    }
+  ],
+  "__v": 0
+}]

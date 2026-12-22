@@ -4,6 +4,7 @@ const { Server } = require('socket.io');
 const cors = require('cors');
 const mongoose = require('mongoose');
 const engine = require('./gameEngine');
+const { TEAM_QUESTION_COLLECTIONS, getTeamQuestionModel } = require('./teamQuestionModel');
 require('dotenv').config();
 
 // Configuration constants
@@ -25,9 +26,26 @@ const server = http.createServer(app);
 app.use(cors(CONFIG.CORS_OPTIONS));
 const io = new Server(server, { cors: CONFIG.CORS_OPTIONS });
 
+async function ensureTeamCollections() {
+  const existing = await mongoose.connection.db.listCollections({}, { nameOnly: true }).toArray();
+  const names = new Set(existing.map((collection) => collection.name));
+  for (const [type, collectionName] of Object.entries(TEAM_QUESTION_COLLECTIONS)) {
+    if (names.has(collectionName)) continue;
+    await getTeamQuestionModel(type).createCollection();
+    console.log(`Collection ${collectionName} créée`);
+  }
+}
+
 // MongoDB connection
 mongoose.connect(CONFIG.MONGO_URI)
-  .then(() => console.log('Connected to MongoDB'))
+  .then(async () => {
+    console.log('Connected to MongoDB');
+    try {
+      await ensureTeamCollections();
+    } catch (err) {
+      console.error('Création des collections équipes impossible:', err.message);
+    }
+  })
   .catch((err) => console.error('Failed to connect to MongoDB:', err));
 
 // Quiz schema and models
@@ -83,6 +101,117 @@ async function loadQuestions(category, limit) {
   const docs = await categoryModels[category].find().lean();
   const questions = shuffle(docs).map(engine.normalizeQuestion);
   return limit ? questions.slice(0, limit) : questions;
+}
+
+function classicDocToTeamQuestion(doc, index, type) {
+  const answers = Array.isArray(doc?.answers) ? doc.answers : [];
+  const options = answers.map((answer) => String(answer?.text ?? '').trim());
+  const answerIndex = answers.findIndex((answer) => Boolean(answer?.correct));
+  const prompt = typeof doc?.question === 'string' ? doc.question.trim() : '';
+  if (!prompt || answerIndex < 0 || !options[answerIndex]) return null;
+
+  if (type === 'classique') {
+    return {
+      id: `classique-${doc._id ?? index}`,
+      type: 'classique',
+      prompt,
+      answer: options[answerIndex],
+    };
+  }
+  if (options.length < 2 || options.some((option) => !option)) return null;
+  return {
+    id: `qcm-${doc._id ?? index}`,
+    type: 'qcm',
+    prompt,
+    options,
+    answerIndex,
+  };
+}
+
+function normalizeDbTeamQuestion(doc, type) {
+  if (!doc || typeof doc.prompt !== 'string' || !doc.prompt.trim()) return null;
+  const question = {
+    id: String(doc._id ?? `${type}-${doc.prompt}`),
+    type,
+    prompt: doc.prompt.trim(),
+    answer: doc.answer,
+  };
+  for (const field of ['options', 'answerIndex', 'visual', 'melody', 'letters', 'items']) {
+    if (doc[field] !== undefined) question[field] = doc[field];
+  }
+
+  if (type === 'chronologie') {
+    const valid = Array.isArray(question.items) && question.items.length >= 2
+      && Array.isArray(question.answer) && question.answer.length === question.items.length;
+    return valid ? question : null;
+  }
+  if (type === 'lettres') {
+    const valid = Array.isArray(question.letters) && question.letters.length >= 2
+      && typeof question.answer === 'string' && question.answer.trim();
+    return valid ? question : null;
+  }
+  if (type === 'audio') {
+    return typeof question.answer === 'string' && question.answer.trim() && typeof question.melody === 'string'
+      ? question
+      : null;
+  }
+  if (type === 'visuelle') {
+    return typeof question.answer === 'string' && question.answer.trim() && question.visual
+      ? question
+      : null;
+  }
+  return typeof question.answer === 'string' && question.answer.trim() ? question : null;
+}
+
+function teamQuestionError(message) {
+  const err = new Error(message);
+  err.userMessage = message;
+  return err;
+}
+
+async function loadTeamQuestionBank() {
+  if (mongoose.connection.readyState !== 1) {
+    throw teamQuestionError('Connexion à la base de données indisponible.');
+  }
+
+  const bank = {};
+  try {
+    // Classique et QCM : on reprend les questions des collections du mode classique
+    // (Culture Générale, Sciences, Histoire, Géographie, Sport, Divertissement).
+    const classicDocs = (await Promise.all(
+      Object.values(categoryModels).map((model) => model.find().lean())
+    )).flat();
+    const classique = shuffle(
+      classicDocs.map((doc, index) => classicDocToTeamQuestion(doc, index, 'classique')).filter(Boolean)
+    );
+    if (classique.length) bank.classique = classique;
+    const qcm = shuffle(
+      classicDocs.map((doc, index) => classicDocToTeamQuestion(doc, index, 'qcm')).filter(Boolean)
+    );
+    if (qcm.length) bank.qcm = qcm;
+
+    // Autres modes : une collection dédiée par type.
+    await Promise.all(
+      engine.TEAM_POINT_TYPES.filter((type) => !['classique', 'qcm'].includes(type)).map(async (type) => {
+        const Model = getTeamQuestionModel(type);
+        if (!Model) return;
+        const docs = await Model.find().lean();
+        const questions = shuffle(
+          docs.map((doc) => normalizeDbTeamQuestion(doc, type)).filter(Boolean)
+        );
+        if (questions.length) bank[type] = questions;
+      })
+    );
+  } catch (err) {
+    console.error('Erreur chargement questions équipes MongoDB:', err.message);
+    throw teamQuestionError('Impossible de charger les questions depuis la base de données.');
+  }
+
+  const missing = engine.TEAM_POINT_TYPES.filter((type) => !bank[type]?.length);
+  if (missing.length) {
+    throw teamQuestionError(`Aucune question disponible pour : ${missing.join(', ')}.`);
+  }
+  return bank;
 }
 
 function screenChannel(roomId) {
@@ -335,12 +464,22 @@ io.on('connection', (socket) => {
     if (room.phase !== 'lobby' || room.starting) return;
 
     if (room.mode === 'team') {
-      const result = engine.startMatch(room);
-      if (result.error) {
-        socket.emit('error', result.error);
-        return;
+      room.starting = true;
+      try {
+        const questionBank = await loadTeamQuestionBank();
+        if (!rooms.has(roomId)) return;
+        const result = engine.startMatch(room, { questionBank });
+        room.starting = false;
+        if (result.error) {
+          socket.emit('error', result.error);
+          return;
+        }
+        afterHostAction(socket, room, result);
+      } catch (err) {
+        room.starting = false;
+        console.error('Error loading team questions:', err);
+        socket.emit('error', err.userMessage || 'Impossible de charger les questions.');
       }
-      afterHostAction(socket, room, result);
       return;
     }
 

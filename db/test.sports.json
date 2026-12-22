@@ -1,0 +1,7400 @@
+[{
+  "_id": {
+    "$oid": "678917ec6d6e886fa83c3c80"
+  },
+  "question": "Quel joueur français a remporté le tournoi de Roland-Garros en 1983 ?",
+  "answers": [
+    {
+      "text": "Guy Forget",
+      "correct": false,
+      "_id": {
+        "$oid": "678917ec6d6e886fa83c3c81"
+      }
+    },
+    {
+      "text": "Jo-Wilfried Tsonga",
+      "correct": false,
+      "_id": {
+        "$oid": "678917ec6d6e886fa83c3c82"
+      }
+    },
+    {
+      "text": "Yannick Noah",
+      "correct": true,
+      "_id": {
+        "$oid": "678917ec6d6e886fa83c3c83"
+      }
+    },
+    {
+      "text": "Richard Gasquet",
+      "correct": false,
+      "_id": {
+        "$oid": "678917ec6d6e886fa83c3c84"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a33405b125b8d70138010"
+  },
+  "question": "Bien que remplies d'air, de quelle matière sont fabriquées les balles de tennis ?",
+  "answers": [
+    {
+      "text": "Plastique",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33405b125b8d70138011"
+      }
+    },
+    {
+      "text": "Verre",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33405b125b8d70138012"
+      }
+    },
+    {
+      "text": "Carton",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33405b125b8d70138013"
+      }
+    },
+    {
+      "text": "Caoutchouc",
+      "correct": true,
+      "_id": {
+        "$oid": "679a33405b125b8d70138014"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a33b35b125b8d70138016"
+  },
+  "question": "Quel joueur de tennis brésilien professionnel surnomme-t-on Kuga ?",
+  "answers": [
+    {
+      "text": "Björn Borg",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33b35b125b8d70138017"
+      }
+    },
+    {
+      "text": "Novak Djokovic",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33b35b125b8d70138018"
+      }
+    },
+    {
+      "text": "Gustavo Kuerten",
+      "correct": true,
+      "_id": {
+        "$oid": "679a33b35b125b8d70138019"
+      }
+    },
+    {
+      "text": "John McEnroe",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33b35b125b8d7013801a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a33da5b125b8d7013801c"
+  },
+  "question": "Quelle équipe a remporté la Coupe Davis de 2017, 106e édition de ce tournoi ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "679a33da5b125b8d7013801d"
+      }
+    },
+    {
+      "text": "Belgique",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33da5b125b8d7013801e"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33da5b125b8d7013801f"
+      }
+    },
+    {
+      "text": "Suisse",
+      "correct": false,
+      "_id": {
+        "$oid": "679a33da5b125b8d70138020"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a341e5b125b8d70138022"
+  },
+  "question": "Quelle joueuse belge au petit gabarit a remporté le tournoi de Roland-Garros ?",
+  "answers": [
+    {
+      "text": "Kim Clijsters",
+      "correct": false,
+      "_id": {
+        "$oid": "679a341e5b125b8d70138023"
+      }
+    },
+    {
+      "text": "Justine Henin",
+      "correct": true,
+      "_id": {
+        "$oid": "679a341e5b125b8d70138024"
+      }
+    },
+    {
+      "text": "Elise Mertens",
+      "correct": false,
+      "_id": {
+        "$oid": "679a341e5b125b8d70138025"
+      }
+    },
+    {
+      "text": "Nancy Feber",
+      "correct": false,
+      "_id": {
+        "$oid": "679a341e5b125b8d70138026"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a34445b125b8d70138028"
+  },
+  "question": "Dans un match de tennis professionnel, que change-t-on tous les neuf jeux ?",
+  "answers": [
+    {
+      "text": "Raquette",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34445b125b8d70138029"
+      }
+    },
+    {
+      "text": "Maillot",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34445b125b8d7013802a"
+      }
+    },
+    {
+      "text": "Arbitre",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34445b125b8d7013802b"
+      }
+    },
+    {
+      "text": "Balle",
+      "correct": true,
+      "_id": {
+        "$oid": "679a34445b125b8d7013802c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a34625b125b8d7013802e"
+  },
+  "question": "Fin 2019, combien de fois Rafael Nadal a-t-il remporté Roland-Garros ?",
+  "answers": [
+    {
+      "text": "Onze",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34625b125b8d7013802f"
+      }
+    },
+    {
+      "text": "Sept",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34625b125b8d70138030"
+      }
+    },
+    {
+      "text": "Douze",
+      "correct": true,
+      "_id": {
+        "$oid": "679a34625b125b8d70138031"
+      }
+    },
+    {
+      "text": "Treize",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34625b125b8d70138032"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a34ad5b125b8d70138034"
+  },
+  "question": "Quelle est la nationalité du tennisman professionnel Roger Federer ?",
+  "answers": [
+    {
+      "text": "Suisse",
+      "correct": true,
+      "_id": {
+        "$oid": "679a34ad5b125b8d70138035"
+      }
+    },
+    {
+      "text": "Suédoise",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34ad5b125b8d70138036"
+      }
+    },
+    {
+      "text": "Autrichienne",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34ad5b125b8d70138037"
+      }
+    },
+    {
+      "text": "Française",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34ad5b125b8d70138038"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a34ca5b125b8d7013803a"
+  },
+  "question": "De combien de tournois majeurs est composé le Grand Chelem de tennis ?",
+  "answers": [
+    {
+      "text": "Six",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34ca5b125b8d7013803b"
+      }
+    },
+    {
+      "text": "Quatre",
+      "correct": true,
+      "_id": {
+        "$oid": "679a34ca5b125b8d7013803c"
+      }
+    },
+    {
+      "text": "Cinq",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34ca5b125b8d7013803d"
+      }
+    },
+    {
+      "text": "Trois",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34ca5b125b8d7013803e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a34f15b125b8d70138040"
+  },
+  "question": "Combien de joueurs français ont remporté Roland-Garros entre 1925 et 2019 ?",
+  "answers": [
+    {
+      "text": "Dix",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34f15b125b8d70138041"
+      }
+    },
+    {
+      "text": "Sept",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34f15b125b8d70138042"
+      }
+    },
+    {
+      "text": "Cinq",
+      "correct": true,
+      "_id": {
+        "$oid": "679a34f15b125b8d70138043"
+      }
+    },
+    {
+      "text": "Trois",
+      "correct": false,
+      "_id": {
+        "$oid": "679a34f15b125b8d70138044"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a350a5b125b8d70138046"
+  },
+  "question": "Quelle est la nationalité de la joueuse de tennis Serena Williams ?",
+  "answers": [
+    {
+      "text": "Anglaise",
+      "correct": false,
+      "_id": {
+        "$oid": "679a350a5b125b8d70138047"
+      }
+    },
+    {
+      "text": "Américaine",
+      "correct": true,
+      "_id": {
+        "$oid": "679a350a5b125b8d70138048"
+      }
+    },
+    {
+      "text": "Brésilienne",
+      "correct": false,
+      "_id": {
+        "$oid": "679a350a5b125b8d70138049"
+      }
+    },
+    {
+      "text": "Française",
+      "correct": false,
+      "_id": {
+        "$oid": "679a350a5b125b8d7013804a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a35275b125b8d7013804c"
+  },
+  "question": "Quel joueur de tennis français peut-on voir dans une publicité de Kinder Bueno ?",
+  "answers": [
+    {
+      "text": "Jo-Wilfried Tsonga",
+      "correct": true,
+      "_id": {
+        "$oid": "679a35275b125b8d7013804d"
+      }
+    },
+    {
+      "text": "Gaël Monfils",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35275b125b8d7013804e"
+      }
+    },
+    {
+      "text": "Yannick Noah",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35275b125b8d7013804f"
+      }
+    },
+    {
+      "text": "Richard Gasquet",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35275b125b8d70138050"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a35475b125b8d70138052"
+  },
+  "question": "Sur quel revêtement se sont déroulés les premiers matches de tennis ?",
+  "answers": [
+    {
+      "text": "Béton",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35475b125b8d70138053"
+      }
+    },
+    {
+      "text": "Terre battue",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35475b125b8d70138054"
+      }
+    },
+    {
+      "text": "Herbe",
+      "correct": true,
+      "_id": {
+        "$oid": "679a35475b125b8d70138055"
+      }
+    },
+    {
+      "text": "Gazon synthétique",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35475b125b8d70138056"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a35645b125b8d70138058"
+  },
+  "question": "En finale de quel tournoi du Grand Chelem Björn Borg a-t-il échoué à quatre reprises ?",
+  "answers": [
+    {
+      "text": "Wimbeldon",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35645b125b8d70138059"
+      }
+    },
+    {
+      "text": "Roland-Garros",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35645b125b8d7013805a"
+      }
+    },
+    {
+      "text": "US Open",
+      "correct": true,
+      "_id": {
+        "$oid": "679a35645b125b8d7013805b"
+      }
+    },
+    {
+      "text": "Open d'Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35645b125b8d7013805c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a357d5b125b8d7013805e"
+  },
+  "question": "Quel tournoi de tennis du Grand Chelem se joue exclusivement sur gazon ?",
+  "answers": [
+    {
+      "text": "US Open",
+      "correct": false,
+      "_id": {
+        "$oid": "679a357d5b125b8d7013805f"
+      }
+    },
+    {
+      "text": "Open d'Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "679a357d5b125b8d70138060"
+      }
+    },
+    {
+      "text": "Roland-Garros",
+      "correct": false,
+      "_id": {
+        "$oid": "679a357d5b125b8d70138061"
+      }
+    },
+    {
+      "text": "Wimbeldon",
+      "correct": true,
+      "_id": {
+        "$oid": "679a357d5b125b8d70138062"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a359e5b125b8d70138064"
+  },
+  "question": "Quel était le surnom du joueur de tennis allemand Boris Becker ?",
+  "answers": [
+    {
+      "text": "Big Ben",
+      "correct": false,
+      "_id": {
+        "$oid": "679a359e5b125b8d70138065"
+      }
+    },
+    {
+      "text": "Boum Boum",
+      "correct": true,
+      "_id": {
+        "$oid": "679a359e5b125b8d70138066"
+      }
+    },
+    {
+      "text": "Bam Bam",
+      "correct": false,
+      "_id": {
+        "$oid": "679a359e5b125b8d70138067"
+      }
+    },
+    {
+      "text": "Bang Bang",
+      "correct": false,
+      "_id": {
+        "$oid": "679a359e5b125b8d70138068"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a35cb5b125b8d7013806a"
+  },
+  "question": "En tennis, quel est le record de vitesse approximatif actuel enregistré au service ?",
+  "answers": [
+    {
+      "text": "170 km/h",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35cb5b125b8d7013806b"
+      }
+    },
+    {
+      "text": "280 km/h",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35cb5b125b8d7013806c"
+      }
+    },
+    {
+      "text": "260 km/h",
+      "correct": true,
+      "_id": {
+        "$oid": "679a35cb5b125b8d7013806d"
+      }
+    },
+    {
+      "text": "200 km/h",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35cb5b125b8d7013806e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a35eb5b125b8d70138070"
+  },
+  "question": "Quel métier exerçait Roland Garros, qui a donné son nom au stade construit en 1928 ?",
+  "answers": [
+    {
+      "text": "Navigateur",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35eb5b125b8d70138071"
+      }
+    },
+    {
+      "text": "Aviateur",
+      "correct": true,
+      "_id": {
+        "$oid": "679a35eb5b125b8d70138072"
+      }
+    },
+    {
+      "text": "Avocat",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35eb5b125b8d70138073"
+      }
+    },
+    {
+      "text": "Footballeur",
+      "correct": false,
+      "_id": {
+        "$oid": "679a35eb5b125b8d70138074"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a36065b125b8d70138076"
+  },
+  "question": "En 2019, qui détenait le record de titres mondiaux en tennis masculin ?",
+  "answers": [
+    {
+      "text": "Federer",
+      "correct": true,
+      "_id": {
+        "$oid": "679a36065b125b8d70138077"
+      }
+    },
+    {
+      "text": "Sampras",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36065b125b8d70138078"
+      }
+    },
+    {
+      "text": "Djokovic",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36065b125b8d70138079"
+      }
+    },
+    {
+      "text": "Nadal",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36065b125b8d7013807a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a36705b125b8d7013807c"
+  },
+  "question": "Qui remit au gagnant le trophée masculin de Roland-Garros en 2005 ?",
+  "answers": [
+    {
+      "text": "Teddy Riner",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36705b125b8d7013807d"
+      }
+    },
+    {
+      "text": "Cedric Pioline",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36705b125b8d7013807e"
+      }
+    },
+    {
+      "text": "Tony Parker",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36705b125b8d7013807f"
+      }
+    },
+    {
+      "text": "Zinédine Zidane",
+      "correct": true,
+      "_id": {
+        "$oid": "679a36705b125b8d70138080"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a36925b125b8d70138082"
+  },
+  "question": "Quel célèbre joueur de tennis français est originaire du Cameroun ?",
+  "answers": [
+    {
+      "text": "Gille Simons",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36925b125b8d70138083"
+      }
+    },
+    {
+      "text": "Yannick Noah",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36925b125b8d70138084"
+      }
+    },
+    {
+      "text": "Jo-Wilfried Tsonga",
+      "correct": false,
+      "_id": {
+        "$oid": "679a36925b125b8d70138085"
+      }
+    },
+    {
+      "text": "Gaël Monfils",
+      "correct": true,
+      "_id": {
+        "$oid": "679a36925b125b8d70138086"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a378a5b125b8d70138088"
+  },
+  "question": "Quel pays a remporté la Coupe du Monde de football 2018 ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "679a378a5b125b8d70138089"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "679a378a5b125b8d7013808a"
+      }
+    },
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "679a378a5b125b8d7013808b"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "679a378a5b125b8d7013808c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a37a05b125b8d7013808e"
+  },
+  "question": "Combien de joueurs y a-t-il dans une équipe de basket-ball sur le terrain ?",
+  "answers": [
+    {
+      "text": "5",
+      "correct": true,
+      "_id": {
+        "$oid": "679a37a05b125b8d7013808f"
+      }
+    },
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "679a37a05b125b8d70138090"
+      }
+    },
+    {
+      "text": "7",
+      "correct": false,
+      "_id": {
+        "$oid": "679a37a05b125b8d70138091"
+      }
+    },
+    {
+      "text": "8",
+      "correct": false,
+      "_id": {
+        "$oid": "679a37a05b125b8d70138092"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a37f75b125b8d70138094"
+  },
+  "question": "Quel est le sport pratiqué par Roger Federer ?",
+  "answers": [
+    {
+      "text": "Tennis",
+      "correct": true,
+      "_id": {
+        "$oid": "679a37f75b125b8d70138095"
+      }
+    },
+    {
+      "text": "Badminton",
+      "correct": false,
+      "_id": {
+        "$oid": "679a37f75b125b8d70138096"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "679a37f75b125b8d70138097"
+      }
+    },
+    {
+      "text": "Athlétisme",
+      "correct": false,
+      "_id": {
+        "$oid": "679a37f75b125b8d70138098"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a380c5b125b8d7013809a"
+  },
+  "question": "Combien de trous y a-t-il sur un parcours de golf standard ?",
+  "answers": [
+    {
+      "text": "9",
+      "correct": false,
+      "_id": {
+        "$oid": "679a380c5b125b8d7013809b"
+      }
+    },
+    {
+      "text": "12",
+      "correct": false,
+      "_id": {
+        "$oid": "679a380c5b125b8d7013809c"
+      }
+    },
+    {
+      "text": "18",
+      "correct": true,
+      "_id": {
+        "$oid": "679a380c5b125b8d7013809d"
+      }
+    },
+    {
+      "text": "24",
+      "correct": false,
+      "_id": {
+        "$oid": "679a380c5b125b8d7013809e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a38f65b125b8d701380a0"
+  },
+  "question": "Quel est le surnom de l'équipe nationale de rugby de Nouvelle-Zélande ?",
+  "answers": [
+    {
+      "text": "Wallabies",
+      "correct": false,
+      "_id": {
+        "$oid": "679a38f65b125b8d701380a1"
+      }
+    },
+    {
+      "text": "Springboks",
+      "correct": false,
+      "_id": {
+        "$oid": "679a38f65b125b8d701380a2"
+      }
+    },
+    {
+      "text": "Pumas",
+      "correct": false,
+      "_id": {
+        "$oid": "679a38f65b125b8d701380a3"
+      }
+    },
+    {
+      "text": "All Blacks",
+      "correct": true,
+      "_id": {
+        "$oid": "679a38f65b125b8d701380a4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a39175b125b8d701380a6"
+  },
+  "question": "Quelle ville a accueilli les Jeux Olympiques d'été en 2016 ?",
+  "answers": [
+    {
+      "text": "Pékin",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39175b125b8d701380a7"
+      }
+    },
+    {
+      "text": "Londres",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39175b125b8d701380a8"
+      }
+    },
+    {
+      "text": "Rio de Janeiro",
+      "correct": true,
+      "_id": {
+        "$oid": "679a39175b125b8d701380a9"
+      }
+    },
+    {
+      "text": "Tokyo",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39175b125b8d701380aa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a39305b125b8d701380ac"
+  },
+  "question": "Quel coureur détient le record du monde du 100 mètres (en 2023) ?",
+  "answers": [
+    {
+      "text": "Carl Lewis",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39305b125b8d701380ad"
+      }
+    },
+    {
+      "text": "Usain Bolt",
+      "correct": true,
+      "_id": {
+        "$oid": "679a39305b125b8d701380ae"
+      }
+    },
+    {
+      "text": "Yohan Blake",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39305b125b8d701380af"
+      }
+    },
+    {
+      "text": "Justin Gatlin",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39305b125b8d701380b0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a39485b125b8d701380b2"
+  },
+  "question": "Quel est le sport principal du tournoi du \"Tournoi des Six Nations\" ?",
+  "answers": [
+    {
+      "text": "Football",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39485b125b8d701380b3"
+      }
+    },
+    {
+      "text": "Rugby",
+      "correct": true,
+      "_id": {
+        "$oid": "679a39485b125b8d701380b4"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39485b125b8d701380b5"
+      }
+    },
+    {
+      "text": "Hockey",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39485b125b8d701380b6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a395d5b125b8d701380b8"
+  },
+  "question": "Quelle équipe de la NBA a remporté le plus de titres de champion en 2023 ?",
+  "answers": [
+    {
+      "text": "Los Angeles Lakers",
+      "correct": false,
+      "_id": {
+        "$oid": "679a395d5b125b8d701380b9"
+      }
+    },
+    {
+      "text": "Boston Celtics",
+      "correct": true,
+      "_id": {
+        "$oid": "679a395d5b125b8d701380ba"
+      }
+    },
+    {
+      "text": "Golden State Warriors",
+      "correct": false,
+      "_id": {
+        "$oid": "679a395d5b125b8d701380bb"
+      }
+    },
+    {
+      "text": "Chicago Bulls",
+      "correct": false,
+      "_id": {
+        "$oid": "679a395d5b125b8d701380bc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a397e5b125b8d701380be"
+  },
+  "question": "Dans quel pays se déroule le Tour de France ?",
+  "answers": [
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "679a397e5b125b8d701380bf"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "679a397e5b125b8d701380c0"
+      }
+    },
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "679a397e5b125b8d701380c1"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "679a397e5b125b8d701380c2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a39985b125b8d701380c4"
+  },
+  "question": "Qui est considéré comme le plus grand boxeur de tous les temps ?",
+  "answers": [
+    {
+      "text": "Mike Tyson",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39985b125b8d701380c5"
+      }
+    },
+    {
+      "text": "Floyd Mayweather",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39985b125b8d701380c6"
+      }
+    },
+    {
+      "text": "Muhammad Ali",
+      "correct": true,
+      "_id": {
+        "$oid": "679a39985b125b8d701380c7"
+      }
+    },
+    {
+      "text": "Rocky Marciano",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39985b125b8d701380c8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a39ad5b125b8d701380ca"
+  },
+  "question": "Combien de points vaut un panier à trois points au basket-ball ?",
+  "answers": [
+    {
+      "text": "1",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39ad5b125b8d701380cb"
+      }
+    },
+    {
+      "text": "2",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39ad5b125b8d701380cc"
+      }
+    },
+    {
+      "text": "3",
+      "correct": true,
+      "_id": {
+        "$oid": "679a39ad5b125b8d701380cd"
+      }
+    },
+    {
+      "text": "4",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39ad5b125b8d701380ce"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a39c85b125b8d701380d0"
+  },
+  "question": "Quel joueur de football est surnommé \"CR7\" ?",
+  "answers": [
+    {
+      "text": "Lionel Messi",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39c85b125b8d701380d1"
+      }
+    },
+    {
+      "text": "Neymar",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39c85b125b8d701380d2"
+      }
+    },
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": true,
+      "_id": {
+        "$oid": "679a39c85b125b8d701380d3"
+      }
+    },
+    {
+      "text": "Kylian Mbappé",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39c85b125b8d701380d4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a39e05b125b8d701380d6"
+  },
+  "question": "Quelle est la durée d'un match de football professionnel (temps réglementaire) ?",
+  "answers": [
+    {
+      "text": "60 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39e05b125b8d701380d7"
+      }
+    },
+    {
+      "text": "90 minutes",
+      "correct": true,
+      "_id": {
+        "$oid": "679a39e05b125b8d701380d8"
+      }
+    },
+    {
+      "text": "120 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39e05b125b8d701380d9"
+      }
+    },
+    {
+      "text": "105 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39e05b125b8d701380da"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a39f85b125b8d701380dc"
+  },
+  "question": "Quelle couleur est le maillot du leader du Tour de France ?",
+  "answers": [
+    {
+      "text": "Rouge",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39f85b125b8d701380dd"
+      }
+    },
+    {
+      "text": "Bleu",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39f85b125b8d701380de"
+      }
+    },
+    {
+      "text": "Vert",
+      "correct": false,
+      "_id": {
+        "$oid": "679a39f85b125b8d701380df"
+      }
+    },
+    {
+      "text": "Jaune",
+      "correct": true,
+      "_id": {
+        "$oid": "679a39f85b125b8d701380e0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a3d655b125b8d701380e2"
+  },
+  "question": "Quel est le sport où l'on utilise un \"putter\" ?",
+  "answers": [
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d655b125b8d701380e3"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": true,
+      "_id": {
+        "$oid": "679a3d655b125b8d701380e4"
+      }
+    },
+    {
+      "text": "Hockey",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d655b125b8d701380e5"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d655b125b8d701380e6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a3d7c5b125b8d701380e8"
+  },
+  "question": "Quel club a remporté la Ligue des Champions en 2023 ?",
+  "answers": [
+    {
+      "text": "Manchester City",
+      "correct": true,
+      "_id": {
+        "$oid": "679a3d7c5b125b8d701380e9"
+      }
+    },
+    {
+      "text": "Real Madrid",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d7c5b125b8d701380ea"
+      }
+    },
+    {
+      "text": "Bayern Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d7c5b125b8d701380eb"
+      }
+    },
+    {
+      "text": "Paris Saint-Germain",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d7c5b125b8d701380ec"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a3d965b125b8d701380ee"
+  },
+  "question": "Dans quel sport utilise-t-on une crosse et un palet ?",
+  "answers": [
+    {
+      "text": "Cricket",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d965b125b8d701380ef"
+      }
+    },
+    {
+      "text": "Hockey sur glace",
+      "correct": true,
+      "_id": {
+        "$oid": "679a3d965b125b8d701380f0"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d965b125b8d701380f1"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3d965b125b8d701380f2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a3daa5b125b8d701380f4"
+  },
+  "question": "Quel pays a remporté le plus de Coupes du Monde de football ?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3daa5b125b8d701380f5"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "679a3daa5b125b8d701380f6"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3daa5b125b8d701380f7"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3daa5b125b8d701380f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679a3dc65b125b8d701380fa"
+  },
+  "question": "Dans quel sport peut-on réussir un \"home run\" ?",
+  "answers": [
+    {
+      "text": "Cricket",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3dc65b125b8d701380fb"
+      }
+    },
+    {
+      "text": "Football américain",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3dc65b125b8d701380fc"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": true,
+      "_id": {
+        "$oid": "679a3dc65b125b8d701380fd"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "679a3dc65b125b8d701380fe"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f884"
+  },
+  "question": "Quelle est la distance d’un marathon ?",
+  "answers": [
+    {
+      "text": "42,195 km",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f885"
+      }
+    },
+    {
+      "text": "50 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f886"
+      }
+    },
+    {
+      "text": "21 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f887"
+      }
+    },
+    {
+      "text": "35 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f888"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f889"
+  },
+  "question": "Quel pays a remporté la Coupe du Monde de rugby en 2019 ?",
+  "answers": [
+    {
+      "text": "Nouvelle-Zélande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f88a"
+      }
+    },
+    {
+      "text": "Angleterre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f88b"
+      }
+    },
+    {
+      "text": "Afrique du Sud",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f88c"
+      }
+    },
+    {
+      "text": "Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f88d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f89d"
+  },
+  "question": "Quel joueur détient le record du plus grand nombre de buts en Coupe du Monde de football ?",
+  "answers": [
+    {
+      "text": "Pelé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f89e"
+      }
+    },
+    {
+      "text": "Miroslav Klose",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f89f"
+      }
+    },
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8a0"
+      }
+    },
+    {
+      "text": "Lionel Messi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8a1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8a7"
+  },
+  "question": "Combien de manches faut-il gagner pour remporter un match en simple messieurs à Wimbledon ?",
+  "answers": [
+    {
+      "text": "2",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8a8"
+      }
+    },
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8a9"
+      }
+    },
+    {
+      "text": "4",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8aa"
+      }
+    },
+    {
+      "text": "5",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8ab"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f88e"
+  },
+  "question": "Combien de joueurs composent une équipe de football sur le terrain ?",
+  "answers": [
+    {
+      "text": "9",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f88f"
+      }
+    },
+    {
+      "text": "10",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f890"
+      }
+    },
+    {
+      "text": "11",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f891"
+      }
+    },
+    {
+      "text": "12",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f892"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f893"
+  },
+  "question": "Quelle est la durée d’un match de basket-ball en NBA ?",
+  "answers": [
+    {
+      "text": "40 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f894"
+      }
+    },
+    {
+      "text": "48 minutes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f895"
+      }
+    },
+    {
+      "text": "50 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f896"
+      }
+    },
+    {
+      "text": "60 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f897"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8b1"
+  },
+  "question": "Dans quelle ville ont eu lieu les Jeux Olympiques d'été en 2008 ?",
+  "answers": [
+    {
+      "text": "Athènes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8b2"
+      }
+    },
+    {
+      "text": "Londres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8b3"
+      }
+    },
+    {
+      "text": "Pékin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8b4"
+      }
+    },
+    {
+      "text": "Rio de Janeiro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8b5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8ca"
+  },
+  "question": "Quel joueur de football a remporté 7 Ballons d'Or en 2021 ?",
+  "answers": [
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8cb"
+      }
+    },
+    {
+      "text": "Lionel Messi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8cc"
+      }
+    },
+    {
+      "text": "Robert Lewandowski",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8cd"
+      }
+    },
+    {
+      "text": "Neymar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8ce"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8cf"
+  },
+  "question": "Combien de points vaut un essai au rugby ?",
+  "answers": [
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8d0"
+      }
+    },
+    {
+      "text": "5",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8d1"
+      }
+    },
+    {
+      "text": "7",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8d2"
+      }
+    },
+    {
+      "text": "10",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8d3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8d4"
+  },
+  "question": "Quel est le seul pays à avoir participé à toutes les Coupes du Monde de football ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8d5"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8d6"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8d7"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8d8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8d9"
+  },
+  "question": "Dans quel sport utilise-t-on le terme 'birdie' ?",
+  "answers": [
+    {
+      "text": "Badminton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8da"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8db"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8dc"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8dd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8de"
+  },
+  "question": "Quelle est la surface de jeu utilisée pour l’Open d’Australie en tennis ?",
+  "answers": [
+    {
+      "text": "Gazon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8df"
+      }
+    },
+    {
+      "text": "Terre battue",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8e0"
+      }
+    },
+    {
+      "text": "Dur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8e1"
+      }
+    },
+    {
+      "text": "Synthétique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8e2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f898"
+  },
+  "question": "Dans quel pays se déroule le Grand Prix de Monaco en Formule 1 ?",
+  "answers": [
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f899"
+      }
+    },
+    {
+      "text": "Monaco",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f89a"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f89b"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f89c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8a2"
+  },
+  "question": "Quel est le nom du tournoi de golf le plus prestigieux ?",
+  "answers": [
+    {
+      "text": "The Open Championship",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8a3"
+      }
+    },
+    {
+      "text": "PGA Championship",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8a4"
+      }
+    },
+    {
+      "text": "The Masters",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8a5"
+      }
+    },
+    {
+      "text": "US Open",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8a6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8ac"
+  },
+  "question": "Quel coureur cycliste a remporté le plus grand nombre de Tours de France ?",
+  "answers": [
+    {
+      "text": "Eddy Merckx",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8ad"
+      }
+    },
+    {
+      "text": "Bernard Hinault",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8ae"
+      }
+    },
+    {
+      "text": "Miguel Indurain",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8af"
+      }
+    },
+    {
+      "text": "Lance Armstrong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8b0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8b6"
+  },
+  "question": "Quel est le nom du stade où se joue la finale de la Ligue des Champions lorsque l’UEFA le choisit ?",
+  "answers": [
+    {
+      "text": "Wembley",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8b7"
+      }
+    },
+    {
+      "text": "San Siro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8b8"
+      }
+    },
+    {
+      "text": "Camp Nou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8b9"
+      }
+    },
+    {
+      "text": "Parc des Princes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8ba"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8bb"
+  },
+  "question": "Quelle est la particularité du Super Bowl ?",
+  "answers": [
+    {
+      "text": "Il dure 5 heures",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8bc"
+      }
+    },
+    {
+      "text": "Il se joue en été",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8bd"
+      }
+    },
+    {
+      "text": "Il est la finale du championnat de football américain",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8be"
+      }
+    },
+    {
+      "text": "Il oppose des équipes internationales",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8bf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8c0"
+  },
+  "question": "Quel est le sport de combat où l'on peut utiliser les poings, les pieds, les genoux et les coudes ?",
+  "answers": [
+    {
+      "text": "Boxe anglaise",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8c1"
+      }
+    },
+    {
+      "text": "Kickboxing",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8c2"
+      }
+    },
+    {
+      "text": "Muay Thai",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8c3"
+      }
+    },
+    {
+      "text": "Judo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8c4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8c5"
+  },
+  "question": "Quelle est la distance d’un 100 mètres nage libre en piscine olympique ?",
+  "answers": [
+    {
+      "text": "50 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8c6"
+      }
+    },
+    {
+      "text": "100 mètres",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8c7"
+      }
+    },
+    {
+      "text": "150 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8c8"
+      }
+    },
+    {
+      "text": "200 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8c9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a922cf821a680437e9f8e3"
+  },
+  "question": "Quel est le record du monde du saut en hauteur masculin (2023) ?",
+  "answers": [
+    {
+      "text": "2,30 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8e4"
+      }
+    },
+    {
+      "text": "2,45 m",
+      "correct": true,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8e5"
+      }
+    },
+    {
+      "text": "2,50 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8e6"
+      }
+    },
+    {
+      "text": "2,55 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a922cf821a680437e9f8e7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce6064c"
+  },
+  "question": "Quelle nation détient le plus grand nombre de victoires en Coupe du Monde de football ?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6064d"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6064e"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6064f"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60650"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60656"
+  },
+  "question": "Quelle discipline est composée des épreuves de natation, cyclisme et course à pied ?",
+  "answers": [
+    {
+      "text": "Pentathlon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60657"
+      }
+    },
+    {
+      "text": "Triathlon",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60658"
+      }
+    },
+    {
+      "text": "Décathlon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60659"
+      }
+    },
+    {
+      "text": "Biathlon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6065a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce6066f"
+  },
+  "question": "Combien de points vaut un lancer franc réussi au basket-ball ?",
+  "answers": [
+    {
+      "text": "1",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60670"
+      }
+    },
+    {
+      "text": "2",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60671"
+      }
+    },
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60672"
+      }
+    },
+    {
+      "text": "4",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60673"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce606a1"
+  },
+  "question": "Dans quel sport utilise-t-on le terme 'hat-trick' ?",
+  "answers": [
+    {
+      "text": "Football",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606a2"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606a3"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606a4"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606a5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60665"
+  },
+  "question": "Quel joueur de football a marqué plus de 1 000 buts en carrière ?",
+  "answers": [
+    {
+      "text": "Diego Maradona",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60666"
+      }
+    },
+    {
+      "text": "Pelé",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60667"
+      }
+    },
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60668"
+      }
+    },
+    {
+      "text": "Lionel Messi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60669"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce6066a"
+  },
+  "question": "Quelle ville a accueilli les Jeux Olympiques d'été en 2004 ?",
+  "answers": [
+    {
+      "text": "Sydney",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6066b"
+      }
+    },
+    {
+      "text": "Pékin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6066c"
+      }
+    },
+    {
+      "text": "Athènes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6066d"
+      }
+    },
+    {
+      "text": "Londres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6066e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce6067e"
+  },
+  "question": "Quel joueur de tennis a remporté le plus de titres du Grand Chelem en simple masculin en 2023 ?",
+  "answers": [
+    {
+      "text": "Rafael Nadal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6067f"
+      }
+    },
+    {
+      "text": "Novak Djokovic",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60680"
+      }
+    },
+    {
+      "text": "Roger Federer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60681"
+      }
+    },
+    {
+      "text": "Pete Sampras",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60682"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60697"
+  },
+  "question": "Quel est le nombre maximum de rounds dans un combat de boxe professionnelle ?",
+  "answers": [
+    {
+      "text": "10",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60698"
+      }
+    },
+    {
+      "text": "12",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60699"
+      }
+    },
+    {
+      "text": "15",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6069a"
+      }
+    },
+    {
+      "text": "8",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6069b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce6069c"
+  },
+  "question": "Quel club détient le plus grand nombre de titres en Ligue 1 française ?",
+  "answers": [
+    {
+      "text": "Olympique de Marseille",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6069d"
+      }
+    },
+    {
+      "text": "Paris Saint-Germain",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6069e"
+      }
+    },
+    {
+      "text": "AS Saint-Étienne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6069f"
+      }
+    },
+    {
+      "text": "Olympique Lyonnais",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606a0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce606a6"
+  },
+  "question": "Quelle est la hauteur d'un panier de basket officiel en NBA ?",
+  "answers": [
+    {
+      "text": "2,75 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606a7"
+      }
+    },
+    {
+      "text": "3,05 mètres",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606a8"
+      }
+    },
+    {
+      "text": "3,50 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606a9"
+      }
+    },
+    {
+      "text": "2,50 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606aa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce6065b"
+  },
+  "question": "Quelle équipe a remporté la Ligue des Champions de l'UEFA en 2022 ?",
+  "answers": [
+    {
+      "text": "Real Madrid",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6065c"
+      }
+    },
+    {
+      "text": "Manchester City",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6065d"
+      }
+    },
+    {
+      "text": "Bayern Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6065e"
+      }
+    },
+    {
+      "text": "Liverpool",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6065f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60660"
+  },
+  "question": "Quel sport est souvent associé au tournoi du 'Super Bowl' ?",
+  "answers": [
+    {
+      "text": "Football américain",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60661"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60662"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60663"
+      }
+    },
+    {
+      "text": "Hockey sur glace",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60664"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60679"
+  },
+  "question": "Quelle est la distance d'un 400 mètres haies en athlétisme ?",
+  "answers": [
+    {
+      "text": "100 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6067a"
+      }
+    },
+    {
+      "text": "200 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6067b"
+      }
+    },
+    {
+      "text": "400 mètres",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6067c"
+      }
+    },
+    {
+      "text": "800 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6067d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60683"
+  },
+  "question": "Quel est le seul pays africain à avoir atteint une demi-finale de Coupe du Monde de football ?",
+  "answers": [
+    {
+      "text": "Cameroun",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60684"
+      }
+    },
+    {
+      "text": "Maroc",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60685"
+      }
+    },
+    {
+      "text": "Nigeria",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60686"
+      }
+    },
+    {
+      "text": "Sénégal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60687"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60688"
+  },
+  "question": "Quel sport se joue avec un volant ?",
+  "answers": [
+    {
+      "text": "Badminton",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60689"
+      }
+    },
+    {
+      "text": "Squash",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6068a"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6068b"
+      }
+    },
+    {
+      "text": "Ping-pong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6068c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce6068d"
+  },
+  "question": "Quel est le record du monde du 200 mètres masculin en 2023 ?",
+  "answers": [
+    {
+      "text": "19.19 secondes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6068e"
+      }
+    },
+    {
+      "text": "19.50 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce6068f"
+      }
+    },
+    {
+      "text": "20.00 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60690"
+      }
+    },
+    {
+      "text": "18.90 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60691"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60692"
+  },
+  "question": "Quel joueur de football est surnommé 'La Pulga' ?",
+  "answers": [
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60693"
+      }
+    },
+    {
+      "text": "Lionel Messi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60694"
+      }
+    },
+    {
+      "text": "Neymar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60695"
+      }
+    },
+    {
+      "text": "Kylian Mbappé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60696"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60651"
+  },
+  "question": "Combien de joueurs composent une équipe de volley-ball sur le terrain ?",
+  "answers": [
+    {
+      "text": "5",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60652"
+      }
+    },
+    {
+      "text": "6",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60653"
+      }
+    },
+    {
+      "text": "7",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60654"
+      }
+    },
+    {
+      "text": "8",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60655"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce60674"
+  },
+  "question": "Quelle nation a remporté la première Coupe du Monde de football en 1930 ?",
+  "answers": [
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60675"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60676"
+      }
+    },
+    {
+      "text": "Uruguay",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60677"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce60678"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9248a04e1bdcc5ce606ab"
+  },
+  "question": "Quelle est la durée d'un match de handball (hors prolongation) ?",
+  "answers": [
+    {
+      "text": "50 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606ac"
+      }
+    },
+    {
+      "text": "60 minutes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606ad"
+      }
+    },
+    {
+      "text": "70 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606ae"
+      }
+    },
+    {
+      "text": "40 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9248a04e1bdcc5ce606af"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8e5"
+  },
+  "question": "Dans quel sport peut-on réussir un 'grand chelem' ?",
+  "answers": [
+    {
+      "text": "Tennis",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8e6"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8e7"
+      }
+    },
+    {
+      "text": "Football",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8e8"
+      }
+    },
+    {
+      "text": "Hockey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8e9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8f4"
+  },
+  "question": "Quelle ville a accueilli les Jeux Olympiques d'hiver en 2010 ?",
+  "answers": [
+    {
+      "text": "Salt Lake City",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8f5"
+      }
+    },
+    {
+      "text": "Vancouver",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8f6"
+      }
+    },
+    {
+      "text": "Turin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8f7"
+      }
+    },
+    {
+      "text": "Pyeongchang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d926"
+  },
+  "question": "Combien de joueurs sont alignés par équipe dans un match officiel de baseball ?",
+  "answers": [
+    {
+      "text": "7",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d927"
+      }
+    },
+    {
+      "text": "9",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d928"
+      }
+    },
+    {
+      "text": "10",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d929"
+      }
+    },
+    {
+      "text": "11",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d92a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8d6"
+  },
+  "question": "Quel pays a remporté la première Coupe du Monde de rugby en 1987 ?",
+  "answers": [
+    {
+      "text": "Angleterre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8d7"
+      }
+    },
+    {
+      "text": "Nouvelle-Zélande",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8d8"
+      }
+    },
+    {
+      "text": "Afrique du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8d9"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8da"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8e0"
+  },
+  "question": "Quel est le seul Grand Chelem de tennis à se jouer sur terre battue ?",
+  "answers": [
+    {
+      "text": "Wimbledon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8e1"
+      }
+    },
+    {
+      "text": "US Open",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8e2"
+      }
+    },
+    {
+      "text": "Roland-Garros",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8e3"
+      }
+    },
+    {
+      "text": "Open d'Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8e4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8f9"
+  },
+  "question": "Combien de joueurs une équipe de water-polo aligne-t-elle dans l'eau en même temps ?",
+  "answers": [
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8fa"
+      }
+    },
+    {
+      "text": "7",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8fb"
+      }
+    },
+    {
+      "text": "8",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8fc"
+      }
+    },
+    {
+      "text": "9",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8fd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d903"
+  },
+  "question": "Quel club a remporté le plus de titres en Ligue des Champions de l’UEFA ?",
+  "answers": [
+    {
+      "text": "FC Barcelone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d904"
+      }
+    },
+    {
+      "text": "AC Milan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d905"
+      }
+    },
+    {
+      "text": "Real Madrid",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d906"
+      }
+    },
+    {
+      "text": "Bayern Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d907"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d908"
+  },
+  "question": "Quel sport utilise une 'scrum' comme élément de jeu ?",
+  "answers": [
+    {
+      "text": "Football",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d909"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d90a"
+      }
+    },
+    {
+      "text": "Rugby",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d90b"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d90c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d912"
+  },
+  "question": "Dans quel sport pratique-t-on l’épreuve du décathlon ?",
+  "answers": [
+    {
+      "text": "Natation",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d913"
+      }
+    },
+    {
+      "text": "Athlétisme",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d914"
+      }
+    },
+    {
+      "text": "Ski",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d915"
+      }
+    },
+    {
+      "text": "Cyclisme",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d916"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d917"
+  },
+  "question": "Quel joueur a remporté le plus de titres NBA en tant que joueur ?",
+  "answers": [
+    {
+      "text": "Michael Jordan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d918"
+      }
+    },
+    {
+      "text": "LeBron James",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d919"
+      }
+    },
+    {
+      "text": "Bill Russell",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d91a"
+      }
+    },
+    {
+      "text": "Kobe Bryant",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d91b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d91c"
+  },
+  "question": "Quel est le nom du championnat de football américain universitaire aux États-Unis ?",
+  "answers": [
+    {
+      "text": "NFL",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d91d"
+      }
+    },
+    {
+      "text": "NCAA",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d91e"
+      }
+    },
+    {
+      "text": "MLS",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d91f"
+      }
+    },
+    {
+      "text": "CFL",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d920"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d921"
+  },
+  "question": "Quel est le sport de prédilection de Simone Biles ?",
+  "answers": [
+    {
+      "text": "Patinage artistique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d922"
+      }
+    },
+    {
+      "text": "Gymnastique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d923"
+      }
+    },
+    {
+      "text": "Plongeon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d924"
+      }
+    },
+    {
+      "text": "Athlétisme",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d925"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d930"
+  },
+  "question": "Quel pays a remporté la médaille d'or en football masculin aux Jeux Olympiques de 2021 ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d931"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d932"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d933"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d934"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8db"
+  },
+  "question": "Combien de points vaut un touchdown au football américain ?",
+  "answers": [
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8dc"
+      }
+    },
+    {
+      "text": "6",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8dd"
+      }
+    },
+    {
+      "text": "7",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8de"
+      }
+    },
+    {
+      "text": "10",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8df"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8fe"
+  },
+  "question": "Quelle est la durée d'une période en hockey sur glace ?",
+  "answers": [
+    {
+      "text": "15 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8ff"
+      }
+    },
+    {
+      "text": "20 minutes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d900"
+      }
+    },
+    {
+      "text": "25 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d901"
+      }
+    },
+    {
+      "text": "30 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d902"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d90d"
+  },
+  "question": "Dans quel sport peut-on voir une figure appelée 'double axel' ?",
+  "answers": [
+    {
+      "text": "Patinage artistique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d90e"
+      }
+    },
+    {
+      "text": "Gymnastique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d90f"
+      }
+    },
+    {
+      "text": "Ski acrobatique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d910"
+      }
+    },
+    {
+      "text": "Snowboard",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d911"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8d1"
+  },
+  "question": "Quel est le sport dans lequel on peut réaliser un 'strike' ?",
+  "answers": [
+    {
+      "text": "Bowling",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8d2"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8d3"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8d4"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8d5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8ea"
+  },
+  "question": "Quel est le surnom de l'équipe nationale de football du Brésil ?",
+  "answers": [
+    {
+      "text": "Les Bleus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8eb"
+      }
+    },
+    {
+      "text": "La Roja",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8ec"
+      }
+    },
+    {
+      "text": "La Seleção",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8ed"
+      }
+    },
+    {
+      "text": "Les Azzurri",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8ee"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d8ef"
+  },
+  "question": "Quel est le record du monde du saut en longueur masculin ?",
+  "answers": [
+    {
+      "text": "8,50 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8f0"
+      }
+    },
+    {
+      "text": "8,95 m",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8f1"
+      }
+    },
+    {
+      "text": "9,10 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8f2"
+      }
+    },
+    {
+      "text": "8,75 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d8f3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9251d0fbccbc19231d92b"
+  },
+  "question": "Quelle équipe nationale a remporté la Coupe d'Afrique des Nations en 2022 ?",
+  "answers": [
+    {
+      "text": "Égypte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d92c"
+      }
+    },
+    {
+      "text": "Sénégal",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d92d"
+      }
+    },
+    {
+      "text": "Côte d'Ivoire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d92e"
+      }
+    },
+    {
+      "text": "Cameroun",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9251d0fbccbc19231d92f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb27"
+  },
+  "question": "Quel est le nombre de joueurs sur le terrain dans une équipe de rugby à XV ?",
+  "answers": [
+    {
+      "text": "11",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb28"
+      }
+    },
+    {
+      "text": "13",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb29"
+      }
+    },
+    {
+      "text": "15",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb2a"
+      }
+    },
+    {
+      "text": "17",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb2b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb2c"
+  },
+  "question": "Dans quel sport peut-on réaliser un 'home run' ?",
+  "answers": [
+    {
+      "text": "Cricket",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb2d"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb2e"
+      }
+    },
+    {
+      "text": "Softball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb2f"
+      }
+    },
+    {
+      "text": "Hockey sur glace",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb30"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb31"
+  },
+  "question": "Quel pays a accueilli la Coupe du Monde de football 2006 ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb32"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb33"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb34"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb35"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb45"
+  },
+  "question": "Dans quel sport utilise-t-on une planche appelée 'shortboard' ou 'longboard' ?",
+  "answers": [
+    {
+      "text": "Skateboard",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb46"
+      }
+    },
+    {
+      "text": "Surf",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb47"
+      }
+    },
+    {
+      "text": "Snowboard",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb48"
+      }
+    },
+    {
+      "text": "Windsurf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb49"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb59"
+  },
+  "question": "Combien de tours doit parcourir un coureur pour une course de 1500 m en athlétisme sur une piste standard ?",
+  "answers": [
+    {
+      "text": "2",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb5a"
+      }
+    },
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb5b"
+      }
+    },
+    {
+      "text": "3,75",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb5c"
+      }
+    },
+    {
+      "text": "4,5",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb5d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb77"
+  },
+  "question": "Combien de manches faut-il gagner pour remporter un match en simple féminin en Grand Chelem ?",
+  "answers": [
+    {
+      "text": "2",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb78"
+      }
+    },
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb79"
+      }
+    },
+    {
+      "text": "4",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb7a"
+      }
+    },
+    {
+      "text": "5",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb7b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb7c"
+  },
+  "question": "Quel pays a remporté la Coupe du Monde de rugby en 2003 ?",
+  "answers": [
+    {
+      "text": "Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb7d"
+      }
+    },
+    {
+      "text": "Angleterre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb7e"
+      }
+    },
+    {
+      "text": "Afrique du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb7f"
+      }
+    },
+    {
+      "text": "Nouvelle-Zélande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb80"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb81"
+  },
+  "question": "Quel joueur de football a inscrit un célèbre but de la main en Coupe du Monde 1986 ?",
+  "answers": [
+    {
+      "text": "Diego Maradona",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb82"
+      }
+    },
+    {
+      "text": "Pelé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb83"
+      }
+    },
+    {
+      "text": "Michel Platini",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb84"
+      }
+    },
+    {
+      "text": "Zinédine Zidane",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb85"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb54"
+  },
+  "question": "Quel est le sport national du Canada ?",
+  "answers": [
+    {
+      "text": "Football américain",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb55"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb56"
+      }
+    },
+    {
+      "text": "Hockey sur glace",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb57"
+      }
+    },
+    {
+      "text": "Lacrosse",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb58"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb72"
+  },
+  "question": "Quel joueur de basket-ball est surnommé 'King James' ?",
+  "answers": [
+    {
+      "text": "Kobe Bryant",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb73"
+      }
+    },
+    {
+      "text": "LeBron James",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb74"
+      }
+    },
+    {
+      "text": "Michael Jordan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb75"
+      }
+    },
+    {
+      "text": "Stephen Curry",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb76"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb3b"
+  },
+  "question": "Dans quel sport utilise-t-on une 'puck' ?",
+  "answers": [
+    {
+      "text": "Hockey sur glace",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb3c"
+      }
+    },
+    {
+      "text": "Curling",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb3d"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb3e"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb3f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb40"
+  },
+  "question": "Quel pays a remporté le plus de médailles d'or aux Jeux Olympiques d'été ?",
+  "answers": [
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb41"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb42"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb43"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb44"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb5e"
+  },
+  "question": "Quel nageur a remporté le plus grand nombre de médailles d'or olympiques ?",
+  "answers": [
+    {
+      "text": "Michael Phelps",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb5f"
+      }
+    },
+    {
+      "text": "Mark Spitz",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb60"
+      }
+    },
+    {
+      "text": "Ian Thorpe",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb61"
+      }
+    },
+    {
+      "text": "Ryan Lochte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb62"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb68"
+  },
+  "question": "Quel est le record du monde du lancer du poids masculin (2023) ?",
+  "answers": [
+    {
+      "text": "22,50 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb69"
+      }
+    },
+    {
+      "text": "23,37 m",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb6a"
+      }
+    },
+    {
+      "text": "21,75 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb6b"
+      }
+    },
+    {
+      "text": "24,12 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb6c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb6d"
+  },
+  "question": "Dans quel sport trouve-t-on les termes 'birdie', 'eagle' et 'bogey' ?",
+  "answers": [
+    {
+      "text": "Golf",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb6e"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb6f"
+      }
+    },
+    {
+      "text": "Badminton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb70"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb71"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb36"
+  },
+  "question": "Quel coureur cycliste a remporté cinq Tours de France consécutifs entre 1991 et 1995 ?",
+  "answers": [
+    {
+      "text": "Miguel Indurain",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb37"
+      }
+    },
+    {
+      "text": "Eddy Merckx",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb38"
+      }
+    },
+    {
+      "text": "Bernard Hinault",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb39"
+      }
+    },
+    {
+      "text": "Chris Froome",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb3a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb4a"
+  },
+  "question": "Combien de joueurs composent une équipe sur le terrain en football américain ?",
+  "answers": [
+    {
+      "text": "9",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb4b"
+      }
+    },
+    {
+      "text": "11",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb4c"
+      }
+    },
+    {
+      "text": "13",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb4d"
+      }
+    },
+    {
+      "text": "15",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb4e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb4f"
+  },
+  "question": "Quel est le nom du tournoi de tennis du Grand Chelem qui se joue à New York ?",
+  "answers": [
+    {
+      "text": "Roland-Garros",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb50"
+      }
+    },
+    {
+      "text": "Wimbledon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb51"
+      }
+    },
+    {
+      "text": "US Open",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb52"
+      }
+    },
+    {
+      "text": "Open d'Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb53"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9254b055886894841eb63"
+  },
+  "question": "Quelle distance doit parcourir un athlète pour terminer un 10 000 mètres en athlétisme ?",
+  "answers": [
+    {
+      "text": "5 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb64"
+      }
+    },
+    {
+      "text": "10 km",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9254b055886894841eb65"
+      }
+    },
+    {
+      "text": "15 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb66"
+      }
+    },
+    {
+      "text": "20 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9254b055886894841eb67"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd7ed"
+  },
+  "question": "Quelle est la course automobile la plus prestigieuse du monde ?",
+  "answers": [
+    {
+      "text": "Le Mans",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7ee"
+      }
+    },
+    {
+      "text": "Indy 500",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7ef"
+      }
+    },
+    {
+      "text": "Grand Prix de Monaco",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7f0"
+      }
+    },
+    {
+      "text": "Daytona 500",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7f1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd801"
+  },
+  "question": "Quel est le nom du plus grand tournoi de cricket au monde ?",
+  "answers": [
+    {
+      "text": "The Ashes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd802"
+      }
+    },
+    {
+      "text": "Cricket World Cup",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd803"
+      }
+    },
+    {
+      "text": "Indian Premier League",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd804"
+      }
+    },
+    {
+      "text": "T20 Blast",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd805"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd7de"
+  },
+  "question": "Quelle est la durée d'un match de football américain en NFL (hors prolongations) ?",
+  "answers": [
+    {
+      "text": "60 minutes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7df"
+      }
+    },
+    {
+      "text": "45 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7e0"
+      }
+    },
+    {
+      "text": "90 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7e1"
+      }
+    },
+    {
+      "text": "75 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7e2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd7f7"
+  },
+  "question": "Quel joueur détient le record du plus grand nombre de buts marqués en Ligue des Champions ?",
+  "answers": [
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7f8"
+      }
+    },
+    {
+      "text": "Lionel Messi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7f9"
+      }
+    },
+    {
+      "text": "Robert Lewandowski",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7fa"
+      }
+    },
+    {
+      "text": "Karim Benzema",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7fb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd824"
+  },
+  "question": "Quelle est la hauteur de la barre en saut à la perche pour un record du monde masculin ?",
+  "answers": [
+    {
+      "text": "5,90 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd825"
+      }
+    },
+    {
+      "text": "6,22 mètres",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd826"
+      }
+    },
+    {
+      "text": "6,10 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd827"
+      }
+    },
+    {
+      "text": "6,05 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd828"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd829"
+  },
+  "question": "Quel joueur de basket est considéré comme le 'GOAT' (Greatest of All Time) ?",
+  "answers": [
+    {
+      "text": "LeBron James",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd82a"
+      }
+    },
+    {
+      "text": "Michael Jordan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd82b"
+      }
+    },
+    {
+      "text": "Kobe Bryant",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd82c"
+      }
+    },
+    {
+      "text": "Shaquille O’Neal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd82d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd7e3"
+  },
+  "question": "Dans quel sport utilise-t-on une 'crosse' ?",
+  "answers": [
+    {
+      "text": "Hockey sur gazon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7e4"
+      }
+    },
+    {
+      "text": "Lacrosse",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7e5"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7e6"
+      }
+    },
+    {
+      "text": "Cricket",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7e7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd806"
+  },
+  "question": "Combien de sets doit-on gagner pour remporter un match de volley-ball ?",
+  "answers": [
+    {
+      "text": "2",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd807"
+      }
+    },
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd808"
+      }
+    },
+    {
+      "text": "5",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd809"
+      }
+    },
+    {
+      "text": "4",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd80a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd810"
+  },
+  "question": "Quel est le record du monde du 400 mètres masculin (2023) ?",
+  "answers": [
+    {
+      "text": "43,03 secondes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd811"
+      }
+    },
+    {
+      "text": "44,12 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd812"
+      }
+    },
+    {
+      "text": "42,85 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd813"
+      }
+    },
+    {
+      "text": "41,90 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd814"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd81a"
+  },
+  "question": "Quel est le pays d'origine du sumo ?",
+  "answers": [
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd81b"
+      }
+    },
+    {
+      "text": "Corée du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd81c"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd81d"
+      }
+    },
+    {
+      "text": "Thaïlande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd81e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd81f"
+  },
+  "question": "Quel est le sport de prédilection de Rafael Nadal ?",
+  "answers": [
+    {
+      "text": "Tennis",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd820"
+      }
+    },
+    {
+      "text": "Padel",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd821"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd822"
+      }
+    },
+    {
+      "text": "Football",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd823"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd7e8"
+  },
+  "question": "Quel est le nom du stade où évolue le FC Barcelone ?",
+  "answers": [
+    {
+      "text": "Santiago Bernabéu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7e9"
+      }
+    },
+    {
+      "text": "Parc des Princes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7ea"
+      }
+    },
+    {
+      "text": "Camp Nou",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7eb"
+      }
+    },
+    {
+      "text": "San Siro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7ec"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd7f2"
+  },
+  "question": "Quel pays a remporté la Coupe du Monde de football féminin en 2019 ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7f3"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7f4"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7f5"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7f6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd7fc"
+  },
+  "question": "Dans quel sport peut-on réaliser un 'hole-in-one' ?",
+  "answers": [
+    {
+      "text": "Golf",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7fd"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7fe"
+      }
+    },
+    {
+      "text": "Billard",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd7ff"
+      }
+    },
+    {
+      "text": "Bowling",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd800"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd80b"
+  },
+  "question": "Quel footballeur argentin a remporté le Ballon d'Or en 2023 ?",
+  "answers": [
+    {
+      "text": "Lionel Messi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd80c"
+      }
+    },
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd80d"
+      }
+    },
+    {
+      "text": "Erling Haaland",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd80e"
+      }
+    },
+    {
+      "text": "Kylian Mbappé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd80f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd815"
+  },
+  "question": "Dans quel sport trouve-t-on une 'zamboni' ?",
+  "answers": [
+    {
+      "text": "Hockey sur glace",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd816"
+      }
+    },
+    {
+      "text": "Ski alpin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd817"
+      }
+    },
+    {
+      "text": "Patinage artistique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd818"
+      }
+    },
+    {
+      "text": "Curling",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd819"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd82e"
+  },
+  "question": "Combien de coureurs composent une équipe dans le Tour de France (2023) ?",
+  "answers": [
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd82f"
+      }
+    },
+    {
+      "text": "8",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd830"
+      }
+    },
+    {
+      "text": "9",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd831"
+      }
+    },
+    {
+      "text": "10",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd832"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd833"
+  },
+  "question": "Dans quel sport peut-on gagner par 'KO' ?",
+  "answers": [
+    {
+      "text": "Boxe",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd834"
+      }
+    },
+    {
+      "text": "Judo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd835"
+      }
+    },
+    {
+      "text": "Lutte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd836"
+      }
+    },
+    {
+      "text": "Escrime",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd837"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd838"
+  },
+  "question": "Quelle est la couleur du drapeau signalant un arrêt de course en Formule 1 ?",
+  "answers": [
+    {
+      "text": "Jaune",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd839"
+      }
+    },
+    {
+      "text": "Rouge",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd83a"
+      }
+    },
+    {
+      "text": "Vert",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd83b"
+      }
+    },
+    {
+      "text": "Bleu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd83c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925a7a4a83432c7abd83d"
+  },
+  "question": "Quelle équipe de football détient le plus de titres en Coupe du Monde ?",
+  "answers": [
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd83e"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd83f"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd840"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925a7a4a83432c7abd841"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f6074c"
+  },
+  "question": "Quelle est la durée d'un match de futsal (hors prolongations) ?",
+  "answers": [
+    {
+      "text": "30 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6074d"
+      }
+    },
+    {
+      "text": "40 minutes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6074e"
+      }
+    },
+    {
+      "text": "50 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6074f"
+      }
+    },
+    {
+      "text": "60 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60750"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60765"
+  },
+  "question": "Quel est le seul pays à avoir remporté six Coupes du Monde de football ?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60766"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60767"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60768"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60769"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60788"
+  },
+  "question": "Quel est le sport national du Brésil ?",
+  "answers": [
+    {
+      "text": "Football",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60789"
+      }
+    },
+    {
+      "text": "Volley-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6078a"
+      }
+    },
+    {
+      "text": "Jiu-jitsu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6078b"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6078c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f6078d"
+  },
+  "question": "Quel joueur a remporté le plus grand nombre de titres du Grand Chelem en simple féminin ?",
+  "answers": [
+    {
+      "text": "Steffi Graf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6078e"
+      }
+    },
+    {
+      "text": "Margaret Court",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6078f"
+      }
+    },
+    {
+      "text": "Serena Williams",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60790"
+      }
+    },
+    {
+      "text": "Martina Navrátilová",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60791"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60797"
+  },
+  "question": "Quelle équipe a remporté la Ligue des Champions de l'UEFA en 2021 ?",
+  "answers": [
+    {
+      "text": "Real Madrid",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60798"
+      }
+    },
+    {
+      "text": "Manchester City",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60799"
+      }
+    },
+    {
+      "text": "Chelsea",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6079a"
+      }
+    },
+    {
+      "text": "Bayern Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6079b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f6079c"
+  },
+  "question": "Dans quel sport peut-on réussir un 'spare' ?",
+  "answers": [
+    {
+      "text": "Bowling",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6079d"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6079e"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6079f"
+      }
+    },
+    {
+      "text": "Billard",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607a0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60756"
+  },
+  "question": "Quel est le record du monde du saut à la perche masculin en 2023 ?",
+  "answers": [
+    {
+      "text": "6,15 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60757"
+      }
+    },
+    {
+      "text": "6,22 m",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60758"
+      }
+    },
+    {
+      "text": "6,10 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60759"
+      }
+    },
+    {
+      "text": "6,30 m",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6075a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f6076a"
+  },
+  "question": "Quel pays a remporté le premier Tour de France en 1903 ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6076b"
+      }
+    },
+    {
+      "text": "Belgique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6076c"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6076d"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6076e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f6076f"
+  },
+  "question": "Combien de points vaut un essai transformé au rugby ?",
+  "answers": [
+    {
+      "text": "5",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60770"
+      }
+    },
+    {
+      "text": "7",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60771"
+      }
+    },
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60772"
+      }
+    },
+    {
+      "text": "8",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60773"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60783"
+  },
+  "question": "Quel est le record du monde du 800 mètres masculin en 2023 ?",
+  "answers": [
+    {
+      "text": "1 min 40,91 s",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60784"
+      }
+    },
+    {
+      "text": "1 min 41,85 s",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60785"
+      }
+    },
+    {
+      "text": "1 min 42,20 s",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60786"
+      }
+    },
+    {
+      "text": "1 min 39,50 s",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60787"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60751"
+  },
+  "question": "Dans quel sport utilise-t-on une batte pour frapper une balle ?",
+  "answers": [
+    {
+      "text": "Baseball",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60752"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60753"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60754"
+      }
+    },
+    {
+      "text": "Hockey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60755"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60760"
+  },
+  "question": "Quel joueur détient le record du plus grand nombre de points marqués en NBA ?",
+  "answers": [
+    {
+      "text": "Michael Jordan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60761"
+      }
+    },
+    {
+      "text": "LeBron James",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60762"
+      }
+    },
+    {
+      "text": "Kareem Abdul-Jabbar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60763"
+      }
+    },
+    {
+      "text": "Kobe Bryant",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60764"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60774"
+  },
+  "question": "Dans quel sport peut-on voir un 'hat-trick' ?",
+  "answers": [
+    {
+      "text": "Football",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60775"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60776"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60777"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60778"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f6077e"
+  },
+  "question": "Dans quel sport utilise-t-on une planche appelée 'deck' ?",
+  "answers": [
+    {
+      "text": "Snowboard",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6077f"
+      }
+    },
+    {
+      "text": "Skateboard",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60780"
+      }
+    },
+    {
+      "text": "Surf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60781"
+      }
+    },
+    {
+      "text": "Ski",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60782"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60792"
+  },
+  "question": "Quel est le surnom de l'équipe de rugby de Nouvelle-Zélande ?",
+  "answers": [
+    {
+      "text": "Springboks",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60793"
+      }
+    },
+    {
+      "text": "Wallabies",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60794"
+      }
+    },
+    {
+      "text": "All Blacks",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60795"
+      }
+    },
+    {
+      "text": "Pumas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60796"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f607a1"
+  },
+  "question": "Quel est le sport où l'on utilise un 'putter' ?",
+  "answers": [
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607a2"
+      }
+    },
+    {
+      "text": "Golf",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607a3"
+      }
+    },
+    {
+      "text": "Hockey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607a4"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607a5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60747"
+  },
+  "question": "Combien de médailles d'or Usain Bolt a-t-il remportées aux Jeux Olympiques ?",
+  "answers": [
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60748"
+      }
+    },
+    {
+      "text": "8",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f60749"
+      }
+    },
+    {
+      "text": "9",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6074a"
+      }
+    },
+    {
+      "text": "10",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6074b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f6075b"
+  },
+  "question": "Quel est le nom du stade où évolue l'équipe de Manchester United ?",
+  "answers": [
+    {
+      "text": "Anfield",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6075c"
+      }
+    },
+    {
+      "text": "Stamford Bridge",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6075d"
+      }
+    },
+    {
+      "text": "Old Trafford",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6075e"
+      }
+    },
+    {
+      "text": "Etihad Stadium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6075f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f60779"
+  },
+  "question": "Quel pays a accueilli les Jeux Olympiques d'été en 2000 ?",
+  "answers": [
+    {
+      "text": "Sydney",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6077a"
+      }
+    },
+    {
+      "text": "Pékin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6077b"
+      }
+    },
+    {
+      "text": "Athènes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6077c"
+      }
+    },
+    {
+      "text": "Londres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f6077d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a925fea73cc42195f607a6"
+  },
+  "question": "Combien de temps dure une mi-temps en football professionnel ?",
+  "answers": [
+    {
+      "text": "40 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607a7"
+      }
+    },
+    {
+      "text": "45 minutes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607a8"
+      }
+    },
+    {
+      "text": "50 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607a9"
+      }
+    },
+    {
+      "text": "30 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a925fea73cc42195f607aa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe72201793510214b"
+  },
+  "question": "Dans quel sport peut-on entendre parler d’un 'grand slam' ?",
+  "answers": [
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510214c"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe72201793510214d"
+      }
+    },
+    {
+      "text": "Rugby",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510214e"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510214f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102150"
+  },
+  "question": "Combien de temps dure une prolongation en football professionnel ?",
+  "answers": [
+    {
+      "text": "10 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102151"
+      }
+    },
+    {
+      "text": "15 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102152"
+      }
+    },
+    {
+      "text": "30 minutes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102153"
+      }
+    },
+    {
+      "text": "20 minutes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102154"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe72201793510215a"
+  },
+  "question": "Quel joueur de football a remporté six Ligues des Champions avec le Real Madrid ?",
+  "answers": [
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510215b"
+      }
+    },
+    {
+      "text": "Karim Benzema",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510215c"
+      }
+    },
+    {
+      "text": "Paco Gento",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe72201793510215d"
+      }
+    },
+    {
+      "text": "Raúl",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510215e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102178"
+  },
+  "question": "Quel joueur de football a été élu meilleur joueur du 20e siècle par la FIFA ?",
+  "answers": [
+    {
+      "text": "Diego Maradona",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102179"
+      }
+    },
+    {
+      "text": "Pelé",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe72201793510217a"
+      }
+    },
+    {
+      "text": "Johan Cruyff",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510217b"
+      }
+    },
+    {
+      "text": "Michel Platini",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510217c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe72201793510217d"
+  },
+  "question": "Quel est le tournoi de tennis joué sur gazon ?",
+  "answers": [
+    {
+      "text": "US Open",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510217e"
+      }
+    },
+    {
+      "text": "Roland-Garros",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510217f"
+      }
+    },
+    {
+      "text": "Wimbledon",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102180"
+      }
+    },
+    {
+      "text": "Open d'Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102181"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe72201793510218c"
+  },
+  "question": "Quel club détient le plus de titres en Premier League anglaise ?",
+  "answers": [
+    {
+      "text": "Liverpool",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510218d"
+      }
+    },
+    {
+      "text": "Manchester United",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe72201793510218e"
+      }
+    },
+    {
+      "text": "Arsenal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510218f"
+      }
+    },
+    {
+      "text": "Chelsea",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102190"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102196"
+  },
+  "question": "Quel est le record du monde du lancer du javelot masculin en 2023 ?",
+  "answers": [
+    {
+      "text": "95,66 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102197"
+      }
+    },
+    {
+      "text": "98,48 mètres",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102198"
+      }
+    },
+    {
+      "text": "96,72 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102199"
+      }
+    },
+    {
+      "text": "92,35 mètres",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510219a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe72201793510219b"
+  },
+  "question": "Combien de coureurs participent à un relais 4x100 mètres en athlétisme ?",
+  "answers": [
+    {
+      "text": "2",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510219c"
+      }
+    },
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510219d"
+      }
+    },
+    {
+      "text": "4",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe72201793510219e"
+      }
+    },
+    {
+      "text": "5",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510219f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe7220179351021a0"
+  },
+  "question": "Quel joueur de basket détient le record du plus grand nombre de tirs à 3 points réussis en NBA ?",
+  "answers": [
+    {
+      "text": "Michael Jordan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe7220179351021a1"
+      }
+    },
+    {
+      "text": "LeBron James",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe7220179351021a2"
+      }
+    },
+    {
+      "text": "Stephen Curry",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe7220179351021a3"
+      }
+    },
+    {
+      "text": "Kobe Bryant",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe7220179351021a4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102155"
+  },
+  "question": "Quel est le sport pratiqué par Lewis Hamilton ?",
+  "answers": [
+    {
+      "text": "MotoGP",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102156"
+      }
+    },
+    {
+      "text": "Formule 1",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102157"
+      }
+    },
+    {
+      "text": "Rallye",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102158"
+      }
+    },
+    {
+      "text": "Nascar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102159"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe7220179351021a5"
+  },
+  "question": "Dans quel sport peut-on marquer un 'try' ?",
+  "answers": [
+    {
+      "text": "Football américain",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe7220179351021a6"
+      }
+    },
+    {
+      "text": "Rugby",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe7220179351021a7"
+      }
+    },
+    {
+      "text": "Hockey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe7220179351021a8"
+      }
+    },
+    {
+      "text": "Cricket",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe7220179351021a9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102146"
+  },
+  "question": "Quelle équipe a remporté la Coupe du Monde de football 2010 ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102147"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102148"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102149"
+      }
+    },
+    {
+      "text": "Pays-Bas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510214a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe72201793510215f"
+  },
+  "question": "Combien de joueurs composent une équipe de handball sur le terrain ?",
+  "answers": [
+    {
+      "text": "5",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102160"
+      }
+    },
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102161"
+      }
+    },
+    {
+      "text": "7",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102162"
+      }
+    },
+    {
+      "text": "8",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102163"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102164"
+  },
+  "question": "Dans quel sport le ballon doit-il obligatoirement rebondir avant d’être frappé ?",
+  "answers": [
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102165"
+      }
+    },
+    {
+      "text": "Squash",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102166"
+      }
+    },
+    {
+      "text": "Ping-pong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102167"
+      }
+    },
+    {
+      "text": "Badminton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102168"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102187"
+  },
+  "question": "Quel est le record du monde du 100 mètres nage libre masculin (2023) ?",
+  "answers": [
+    {
+      "text": "46,91 secondes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102188"
+      }
+    },
+    {
+      "text": "47,10 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102189"
+      }
+    },
+    {
+      "text": "45,99 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510218a"
+      }
+    },
+    {
+      "text": "48,15 secondes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510218b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102169"
+  },
+  "question": "Quel club de football est surnommé 'Les Reds' ?",
+  "answers": [
+    {
+      "text": "Arsenal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510216a"
+      }
+    },
+    {
+      "text": "Liverpool",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe72201793510216b"
+      }
+    },
+    {
+      "text": "Manchester United",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510216c"
+      }
+    },
+    {
+      "text": "Bayern Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510216d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe72201793510216e"
+  },
+  "question": "Quel pays a remporté la médaille d'or en basket-ball masculin aux JO de 2021 ?",
+  "answers": [
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe72201793510216f"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102170"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102171"
+      }
+    },
+    {
+      "text": "Serbie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102172"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102173"
+  },
+  "question": "Quel est le sport dans lequel on trouve des 'flip turns' ?",
+  "answers": [
+    {
+      "text": "Gymnastique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102174"
+      }
+    },
+    {
+      "text": "Natation",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102175"
+      }
+    },
+    {
+      "text": "Plongeon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102176"
+      }
+    },
+    {
+      "text": "Patinage artistique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102177"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102182"
+  },
+  "question": "Quel pays a accueilli la Coupe du Monde de rugby en 2023 ?",
+  "answers": [
+    {
+      "text": "Nouvelle-Zélande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102183"
+      }
+    },
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102184"
+      }
+    },
+    {
+      "text": "Angleterre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102185"
+      }
+    },
+    {
+      "text": "Afrique du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102186"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9263fe722017935102191"
+  },
+  "question": "Dans quel sport peut-on gagner un 'Maillot Jaune' ?",
+  "answers": [
+    {
+      "text": "Ski",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102192"
+      }
+    },
+    {
+      "text": "Cyclisme",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9263fe722017935102193"
+      }
+    },
+    {
+      "text": "Athlétisme",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102194"
+      }
+    },
+    {
+      "text": "MotoGP",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9263fe722017935102195"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c114"
+  },
+  "question": "Dans quel sport peut-on faire un 'ace' ?",
+  "answers": [
+    {
+      "text": "Golf",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c115"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c116"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c117"
+      }
+    },
+    {
+      "text": "Rugby",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c118"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c128"
+  },
+  "question": "Dans quel sport utilise-t-on un 'putter' ?",
+  "answers": [
+    {
+      "text": "Golf",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c129"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c12a"
+      }
+    },
+    {
+      "text": "Hockey sur glace",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c12b"
+      }
+    },
+    {
+      "text": "Baseball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c12c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c169"
+  },
+  "question": "Dans quel sport trouve-t-on le terme 'balle de break' ?",
+  "answers": [
+    {
+      "text": "Tennis",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c16a"
+      }
+    },
+    {
+      "text": "Badminton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c16b"
+      }
+    },
+    {
+      "text": "Squash",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c16c"
+      }
+    },
+    {
+      "text": "Ping-pong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c16d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c11e"
+  },
+  "question": "Quel est le nom du trophée remis au vainqueur du championnat NBA ?",
+  "answers": [
+    {
+      "text": "Larry O'Brien Trophy",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c11f"
+      }
+    },
+    {
+      "text": "Bill Russell Trophy",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c120"
+      }
+    },
+    {
+      "text": "MVP Trophy",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c121"
+      }
+    },
+    {
+      "text": "Golden Cup",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c122"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c123"
+  },
+  "question": "Combien de périodes y a-t-il dans un match de hockey sur glace ?",
+  "answers": [
+    {
+      "text": "2",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c124"
+      }
+    },
+    {
+      "text": "3",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c125"
+      }
+    },
+    {
+      "text": "4",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c126"
+      }
+    },
+    {
+      "text": "5",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c127"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c132"
+  },
+  "question": "Quelle équipe détient le record du plus grand nombre de titres en Serie A italienne ?",
+  "answers": [
+    {
+      "text": "AC Milan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c133"
+      }
+    },
+    {
+      "text": "Juventus",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c134"
+      }
+    },
+    {
+      "text": "Inter Milan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c135"
+      }
+    },
+    {
+      "text": "Naples",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c136"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c16e"
+  },
+  "question": "Quel pays a remporté la médaille d'or en football masculin aux JO de 2021 ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c16f"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c170"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c171"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c172"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c12d"
+  },
+  "question": "Quel pays a remporté la première Coupe du Monde de football en 1930 ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c12e"
+      }
+    },
+    {
+      "text": "Uruguay",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c12f"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c130"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c131"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c13c"
+  },
+  "question": "Quel est le sport de prédilection de Tony Parker ?",
+  "answers": [
+    {
+      "text": "Football",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c13d"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c13e"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c13f"
+      }
+    },
+    {
+      "text": "Handball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c140"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c141"
+  },
+  "question": "Quel joueur de football a marqué plus de 800 buts en carrière ?",
+  "answers": [
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c142"
+      }
+    },
+    {
+      "text": "Lionel Messi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c143"
+      }
+    },
+    {
+      "text": "Pelé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c144"
+      }
+    },
+    {
+      "text": "Zlatan Ibrahimović",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c145"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c146"
+  },
+  "question": "Quel joueur a remporté le plus de Ballons d’Or ?",
+  "answers": [
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c147"
+      }
+    },
+    {
+      "text": "Lionel Messi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c148"
+      }
+    },
+    {
+      "text": "Johan Cruyff",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c149"
+      }
+    },
+    {
+      "text": "Michel Platini",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c14a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c14b"
+  },
+  "question": "Combien de joueurs composent une équipe de beach-volley ?",
+  "answers": [
+    {
+      "text": "2",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c14c"
+      }
+    },
+    {
+      "text": "4",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c14d"
+      }
+    },
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c14e"
+      }
+    },
+    {
+      "text": "3",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c14f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c150"
+  },
+  "question": "Dans quel pays se déroule chaque année le tournoi de Wimbledon ?",
+  "answers": [
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c151"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c152"
+      }
+    },
+    {
+      "text": "Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c153"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c154"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c155"
+  },
+  "question": "Quel est le sport de combat où l'on peut utiliser les poings et les pieds ?",
+  "answers": [
+    {
+      "text": "Boxe anglaise",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c156"
+      }
+    },
+    {
+      "text": "Kickboxing",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c157"
+      }
+    },
+    {
+      "text": "Judo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c158"
+      }
+    },
+    {
+      "text": "Lutte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c159"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c164"
+  },
+  "question": "Quel est le sport où l'on effectue une mêlée ?",
+  "answers": [
+    {
+      "text": "Football",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c165"
+      }
+    },
+    {
+      "text": "Rugby",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c166"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c167"
+      }
+    },
+    {
+      "text": "Hockey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c168"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c10f"
+  },
+  "question": "Quel pays a remporté la Coupe du Monde de football en 1998 ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c110"
+      }
+    },
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c111"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c112"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c113"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c119"
+  },
+  "question": "Quel pays a accueilli les Jeux Olympiques d'été en 2012 ?",
+  "answers": [
+    {
+      "text": "Pékin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c11a"
+      }
+    },
+    {
+      "text": "Londres",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c11b"
+      }
+    },
+    {
+      "text": "Rio de Janeiro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c11c"
+      }
+    },
+    {
+      "text": "Tokyo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c11d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c137"
+  },
+  "question": "Quel joueur de football est surnommé 'El Pibe de Oro' ?",
+  "answers": [
+    {
+      "text": "Lionel Messi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c138"
+      }
+    },
+    {
+      "text": "Diego Maradona",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c139"
+      }
+    },
+    {
+      "text": "Cristiano Ronaldo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c13a"
+      }
+    },
+    {
+      "text": "Pelé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c13b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c15a"
+  },
+  "question": "Quel est le seul club français à avoir remporté la Ligue des Champions de l'UEFA ?",
+  "answers": [
+    {
+      "text": "Paris Saint-Germain",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c15b"
+      }
+    },
+    {
+      "text": "Olympique de Marseille",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c15c"
+      }
+    },
+    {
+      "text": "AS Monaco",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c15d"
+      }
+    },
+    {
+      "text": "Lyon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c15e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92677a8cf69002050c15f"
+  },
+  "question": "Quel est le sport où l'on pratique l'épreuve du 110 mètres haies ?",
+  "answers": [
+    {
+      "text": "Natation",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c160"
+      }
+    },
+    {
+      "text": "Athlétisme",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c161"
+      }
+    },
+    {
+      "text": "Ski alpin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c162"
+      }
+    },
+    {
+      "text": "Cyclisme",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92677a8cf69002050c163"
+      }
+    }
+  ],
+  "__v": 0
+}]

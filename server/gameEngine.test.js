@@ -20,13 +20,22 @@ function join(room, token, name, team) {
   return result.player;
 }
 
+const TEST_TEAM_BANK = {
+  classique: [{ id: 't-classique', type: 'classique', prompt: "Quelle est la capitale de l'Australie ?", answer: 'Canberra' }],
+  visuelle: [{ id: 't-visuelle', type: 'visuelle', prompt: 'Quel animal ?', visual: '🦒', answer: 'Une girafe' }],
+  audio: [{ id: 't-audio', type: 'audio', prompt: 'Quel air ?', melody: 'C4 D4', answer: 'Frère Jacques' }],
+  qcm: [{ id: 't-qcm', type: 'qcm', prompt: 'Quelle planète ?', options: ['Vénus', 'Mercure', 'Mars', 'Terre'], answerIndex: 1 }],
+  chronologie: [{ id: 't-chrono', type: 'chronologie', prompt: 'Ordre ?', items: ['A', 'B'], answer: ['B', 'A'] }],
+  lettres: [{ id: 't-lettres', type: 'lettres', prompt: 'Quel mot ?', letters: ['T', 'A', 'C', 'H', 'A', 'T'], answer: 'CHAT' }],
+};
+
 function makeTeamGame(id = 'MATCH1', teamNames = { A: 'Rouges', B: 'Bleus' }) {
   const hostToken = 'host-token-123';
   const created = engine.createRoom({ id, mode: 'team', hostToken, teamConfig: { teamNames } });
   assert.equal(created.error, undefined, created.error);
   const room = created.room;
   join(room, hostToken, undefined, undefined);
-  assert.equal(engine.startMatch(room).ok, true);
+  assert.equal(engine.startMatch(room, { questionBank: TEST_TEAM_BANK }).ok, true);
   return { room, hostToken };
 }
 
@@ -270,6 +279,33 @@ test('déconnexion, transfert d\'hôte et reconnexion par jeton (solo)', () => {
   assert.equal(lastLeave.isEmpty, true);
 });
 
+test('mode 2 équipes : utilise la banque de questions fournie', () => {
+  const hostToken = 'host-token-123';
+  const { room } = engine.createRoom({
+    id: 'BANK',
+    mode: 'team',
+    hostToken,
+    teamConfig: { teamNames: { A: 'Rouges', B: 'Bleus' } },
+  });
+  join(room, hostToken, undefined, undefined);
+  const questionBank = {
+    classique: [{ id: 'db-1', type: 'classique', prompt: 'Question MongoDB', answer: 'Réponse MongoDB' }],
+    qcm: [{ id: 'db-2', type: 'qcm', prompt: 'QCM MongoDB', options: ['A', 'B'], answerIndex: 1 }],
+  };
+  assert.equal(engine.startMatch(room, { questionBank }).ok, true);
+  assert.equal(engine.chooseQuestionType(room, 'classique').ok, true);
+  assert.equal(room.currentQuestion.prompt, 'Question MongoDB');
+  assert.equal(engine.getState(room, null).answer, null);
+  engine.revealQuestion(room);
+  assert.equal(engine.getState(room, null).answer, 'Réponse MongoDB');
+  engine.validateAnswer(room, true);
+  engine.advanceFromResult(room);
+  assert.equal(engine.chooseQuestionType(room, 'qcm').ok, true);
+  assert.equal(room.currentQuestion.prompt, 'QCM MongoDB');
+  engine.revealQuestion(room);
+  assert.equal(engine.getState(room, null).answer, 'B');
+});
+
 test('mode 2 équipes : un seul téléphone animateur, pas besoin de joueurs dans les équipes', () => {
   const hostToken = 'host-token-123';
   const { room } = engine.createRoom({
@@ -281,8 +317,18 @@ test('mode 2 équipes : un seul téléphone animateur, pas besoin de joueurs dan
   join(room, hostToken, undefined, undefined);
   assert.equal(room.players.length, 1);
   assert.equal(room.players[0].team, null);
-  assert.equal(engine.startMatch(room).ok, true);
+  assert.equal(engine.startMatch(room, { questionBank: TEST_TEAM_BANK }).ok, true);
   assert.equal(room.phase, 'choose');
+  // Sans questions chargées depuis la base, impossible de choisir un type.
+  const emptyRoom = engine.createRoom({
+    id: 'EMPTY_BANK',
+    mode: 'team',
+    hostToken,
+    teamConfig: { teamNames: { A: 'A', B: 'B' } },
+  }).room;
+  join(emptyRoom, hostToken, undefined, undefined);
+  engine.startMatch(emptyRoom, { questionBank: {} });
+  assert.match(engine.chooseQuestionType(emptyRoom, 'classique').error, /Aucune question/);
 });
 
 test('validation de la configuration des équipes', () => {

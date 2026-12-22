@@ -3,8 +3,6 @@
 // Moteur de jeu pur : aucun accès réseau, base de données ou timer.
 // L'état d'une room est modifié ici, app.js gère les timers et Socket.IO.
 
-const TEAM_QUESTIONS = require('./teamQuestions');
-
 const SOLO_CONFIG = { questionTime: 10, revealTime: 5, winningScore: 5 };
 const SOLO_LIMITS = {
   minQuestionTime: 5,
@@ -68,7 +66,8 @@ function questionAnswer(question) {
 }
 
 function pickQuestion(room, type) {
-  const pool = TEAM_QUESTIONS[type];
+  const pool = room.questionBank?.[type];
+  if (!Array.isArray(pool) || !pool.length) return null;
   const index = (room.questionCounters[type] || 0) % pool.length;
   room.questionCounters[type] = index + 1;
   return pool[index];
@@ -114,6 +113,7 @@ function createRoom({ id, mode, hostToken, category, teamConfig } = {}) {
     duelPointType: null,
     questionCounters: {},
     duelCounter: 0,
+    questionBank: null,
   };
 
   if (mode === 'team') {
@@ -239,7 +239,8 @@ function getTeamWinner(room, teamId) {
   return { type: 'team', teamId: team.id, name: team.name };
 }
 
-function startTeamMatch(room) {
+function startTeamMatch(room, questionBank = null) {
+  room.questionBank = questionBank && typeof questionBank === 'object' ? questionBank : null;
   room.teams = room.teams.map(team => ({ ...team, points: [], score: 0 }));
   room.cycleStarter = 'A';
   room.activeTeam = 'A';
@@ -264,7 +265,8 @@ function startMatch(room, roundsData = [], now = Date.now()) {
   if (!room.players.length) return { error: 'Aucun joueur dans la partie.' };
 
   if (room.mode === 'team') {
-    startTeamMatch(room);
+    const questionBank = roundsData && !Array.isArray(roundsData) ? roundsData.questionBank : null;
+    startTeamMatch(room, questionBank);
     return { ok: true };
   }
 
@@ -297,6 +299,10 @@ function chooseQuestionType(room, type) {
   if (!team) return { error: 'Équipe active introuvable.' };
   if (hasTeamPoint(team, type)) {
     return { error: 'Cette équipe possède déjà ce point.' };
+  }
+  const pool = room.questionBank?.[type];
+  if (!Array.isArray(pool) || !pool.length) {
+    return { error: 'Aucune question disponible pour ce type.' };
   }
 
   room.currentPointType = type;

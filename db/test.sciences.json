@@ -1,0 +1,7400 @@
+[{
+  "_id": {
+    "$oid": "679e2d7e1c84581fff96b53a"
+  },
+  "question": "Quelle est l'unité de mesure de la force ?",
+  "answers": [
+    {
+      "text": "Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2d7e1c84581fff96b53b"
+      }
+    },
+    {
+      "text": "Newton",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2d7e1c84581fff96b53c"
+      }
+    },
+    {
+      "text": "Watt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2d7e1c84581fff96b53d"
+      }
+    },
+    {
+      "text": "Pascal",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2d7e1c84581fff96b53e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2dbb1c84581fff96b540"
+  },
+  "question": "Quelle particule subatomique a une charge négative ?",
+  "answers": [
+    {
+      "text": "Proton",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2dbb1c84581fff96b541"
+      }
+    },
+    {
+      "text": "Neutron",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2dbb1c84581fff96b542"
+      }
+    },
+    {
+      "text": "Électron",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2dbb1c84581fff96b543"
+      }
+    },
+    {
+      "text": "Neutrino",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2dbb1c84581fff96b544"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2dd11c84581fff96b546"
+  },
+  "question": "Quelle est la vitesse de la lumière dans le vide ?",
+  "answers": [
+    {
+      "text": "150 000 km/s",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2dd11c84581fff96b547"
+      }
+    },
+    {
+      "text": "300 000 km/s",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2dd11c84581fff96b548"
+      }
+    },
+    {
+      "text": "1 000 000 km/s",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2dd11c84581fff96b549"
+      }
+    },
+    {
+      "text": "100 000 km/s",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2dd11c84581fff96b54a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2de71c84581fff96b54c"
+  },
+  "question": "Quel phénomène explique pourquoi un bateau flotte sur l’eau ?",
+  "answers": [
+    {
+      "text": "L’effet Doppler",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2de71c84581fff96b54d"
+      }
+    },
+    {
+      "text": "La poussée d'Archimède",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2de71c84581fff96b54e"
+      }
+    },
+    {
+      "text": "La gravité",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2de71c84581fff96b54f"
+      }
+    },
+    {
+      "text": "L’induction électromagnétique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2de71c84581fff96b550"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2e0c1c84581fff96b552"
+  },
+  "question": "Quel gaz est le principal constituant du Soleil ?",
+  "answers": [
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e0c1c84581fff96b553"
+      }
+    },
+    {
+      "text": "Hélium",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e0c1c84581fff96b554"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2e0c1c84581fff96b555"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e0c1c84581fff96b556"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2e2b1c84581fff96b558"
+  },
+  "question": "Quel est le numéro atomique de l’oxygène ?",
+  "answers": [
+    {
+      "text": "8",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2e2b1c84581fff96b559"
+      }
+    },
+    {
+      "text": "16",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e2b1c84581fff96b55a"
+      }
+    },
+    {
+      "text": "12",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e2b1c84581fff96b55b"
+      }
+    },
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e2b1c84581fff96b55c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2e511c84581fff96b55e"
+  },
+  "question": "Quel est le pH de l'eau pure ?",
+  "answers": [
+    {
+      "text": "5",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e511c84581fff96b55f"
+      }
+    },
+    {
+      "text": "7",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2e511c84581fff96b560"
+      }
+    },
+    {
+      "text": "9",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e511c84581fff96b561"
+      }
+    },
+    {
+      "text": "12",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e511c84581fff96b562"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2e691c84581fff96b564"
+  },
+  "question": "Quelle est la formule chimique du sel de table ?",
+  "answers": [
+    {
+      "text": "NaCl",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2e691c84581fff96b565"
+      }
+    },
+    {
+      "text": "KCl",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e691c84581fff96b566"
+      }
+    },
+    {
+      "text": "CaCO₃",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e691c84581fff96b567"
+      }
+    },
+    {
+      "text": "H₂SO₄",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e691c84581fff96b568"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2e811c84581fff96b56a"
+  },
+  "question": "Quel métal est liquide à température ambiante ?",
+  "answers": [
+    {
+      "text": "Mercure",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2e811c84581fff96b56b"
+      }
+    },
+    {
+      "text": "Aluminium",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e811c84581fff96b56c"
+      }
+    },
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e811c84581fff96b56d"
+      }
+    },
+    {
+      "text": "Plomb",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e811c84581fff96b56e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2e991c84581fff96b570"
+  },
+  "question": "Quel gaz est responsable de l'effet de serre en grande partie ?",
+  "answers": [
+    {
+      "text": "O₂",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e991c84581fff96b571"
+      }
+    },
+    {
+      "text": "CO₂",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2e991c84581fff96b572"
+      }
+    },
+    {
+      "text": "CH₄",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e991c84581fff96b573"
+      }
+    },
+    {
+      "text": "N₂",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2e991c84581fff96b574"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2eb01c84581fff96b576"
+  },
+  "question": "Quelle est l’unité de base du vivant ?",
+  "answers": [
+    {
+      "text": "L'atome",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2eb01c84581fff96b577"
+      }
+    },
+    {
+      "text": "La molécule",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2eb01c84581fff96b578"
+      }
+    },
+    {
+      "text": "La cellule",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2eb01c84581fff96b579"
+      }
+    },
+    {
+      "text": "Le tissu",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2eb01c84581fff96b57a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2ec41c84581fff96b57c"
+  },
+  "question": "Quel organe est responsable de la production d'insuline ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2ec41c84581fff96b57d"
+      }
+    },
+    {
+      "text": "Le pancréas",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2ec41c84581fff96b57e"
+      }
+    },
+    {
+      "text": "Les reins",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2ec41c84581fff96b57f"
+      }
+    },
+    {
+      "text": "L’estomac",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2ec41c84581fff96b580"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2ed81c84581fff96b582"
+  },
+  "question": "Comment s’appelle la molécule qui transporte l’oxygène dans le sang ?",
+  "answers": [
+    {
+      "text": "L'adrénaline",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2ed81c84581fff96b583"
+      }
+    },
+    {
+      "text": "L'hémoglobine",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2ed81c84581fff96b584"
+      }
+    },
+    {
+      "text": "La myoglobine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2ed81c84581fff96b585"
+      }
+    },
+    {
+      "text": "La chlorophylle",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2ed81c84581fff96b586"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2f241c84581fff96b588"
+  },
+  "question": "Quelle est la durée de gestation moyenne d’un éléphant ?",
+  "answers": [
+    {
+      "text": "9 mois",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f241c84581fff96b589"
+      }
+    },
+    {
+      "text": "15 mois",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f241c84581fff96b58a"
+      }
+    },
+    {
+      "text": "22 mois",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2f241c84581fff96b58b"
+      }
+    },
+    {
+      "text": "30 mois",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f241c84581fff96b58c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2f501c84581fff96b58e"
+  },
+  "question": "Quel est l’organe le plus grand du corps humain ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f501c84581fff96b58f"
+      }
+    },
+    {
+      "text": "La peau",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2f501c84581fff96b590"
+      }
+    },
+    {
+      "text": "Le cerveau",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f501c84581fff96b591"
+      }
+    },
+    {
+      "text": "L’intestin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f501c84581fff96b592"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2f671c84581fff96b594"
+  },
+  "question": "Quelle planète est la plus proche du Soleil ?",
+  "answers": [
+    {
+      "text": "Vénus",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f671c84581fff96b595"
+      }
+    },
+    {
+      "text": "Mars",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f671c84581fff96b596"
+      }
+    },
+    {
+      "text": "Mercure",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2f671c84581fff96b597"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f671c84581fff96b598"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2f8f1c84581fff96b59a"
+  },
+  "question": "Quelle est la plus grande planète du système solaire ?",
+  "answers": [
+    {
+      "text": "Saturne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f8f1c84581fff96b59b"
+      }
+    },
+    {
+      "text": "Uranus",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f8f1c84581fff96b59c"
+      }
+    },
+    {
+      "text": "Neptune",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2f8f1c84581fff96b59d"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2f8f1c84581fff96b59e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2fa41c84581fff96b5a0"
+  },
+  "question": "Quel est le nom de notre galaxie ?",
+  "answers": [
+    {
+      "text": "Andromède",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fa41c84581fff96b5a1"
+      }
+    },
+    {
+      "text": "Voie lactée",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2fa41c84581fff96b5a2"
+      }
+    },
+    {
+      "text": "Galaxie du Sombrero",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fa41c84581fff96b5a3"
+      }
+    },
+    {
+      "text": "Nuage de Magellan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fa41c84581fff96b5a4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2fb51c84581fff96b5a6"
+  },
+  "question": "Quel est l’élément le plus abondant dans la croûte terrestre ?",
+  "answers": [
+    {
+      "text": "Oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2fb51c84581fff96b5a7"
+      }
+    },
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fb51c84581fff96b5a8"
+      }
+    },
+    {
+      "text": "Carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fb51c84581fff96b5a9"
+      }
+    },
+    {
+      "text": "Silicium",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fb51c84581fff96b5aa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e2fe01c84581fff96b5ac"
+  },
+  "question": "Quel scientifique a proposé la théorie de la relativité ?",
+  "answers": [
+    {
+      "text": "Isaac Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fe01c84581fff96b5ad"
+      }
+    },
+    {
+      "text": "Nikola Tesla",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fe01c84581fff96b5ae"
+      }
+    },
+    {
+      "text": "Galilée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e2fe01c84581fff96b5af"
+      }
+    },
+    {
+      "text": "Albert Einstein",
+      "correct": true,
+      "_id": {
+        "$oid": "679e2fe01c84581fff96b5b0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e30fc1c84581fff96b5b2"
+  },
+  "question": "Quelle est l'unité de mesure de l'énergie ?",
+  "answers": [
+    {
+      "text": "Joule",
+      "correct": true,
+      "_id": {
+        "$oid": "679e30fc1c84581fff96b5b3"
+      }
+    },
+    {
+      "text": "Watt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e30fc1c84581fff96b5b4"
+      }
+    },
+    {
+      "text": "Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "679e30fc1c84581fff96b5b5"
+      }
+    },
+    {
+      "text": "Ampère",
+      "correct": false,
+      "_id": {
+        "$oid": "679e30fc1c84581fff96b5b6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e31121c84581fff96b5b8"
+  },
+  "question": "Quelle force maintient les planètes en orbite autour du Soleil ?",
+  "answers": [
+    {
+      "text": "La force magnétique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31121c84581fff96b5b9"
+      }
+    },
+    {
+      "text": "La gravité",
+      "correct": true,
+      "_id": {
+        "$oid": "679e31121c84581fff96b5ba"
+      }
+    },
+    {
+      "text": "La poussée d'Archimède",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31121c84581fff96b5bb"
+      }
+    },
+    {
+      "text": "La force nucléaire",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31121c84581fff96b5bc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e312e1c84581fff96b5be"
+  },
+  "question": "Quel type d’onde est la lumière ?",
+  "answers": [
+    {
+      "text": "Longitudinale",
+      "correct": false,
+      "_id": {
+        "$oid": "679e312e1c84581fff96b5bf"
+      }
+    },
+    {
+      "text": "Mécanique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e312e1c84581fff96b5c0"
+      }
+    },
+    {
+      "text": "Électromagnétique",
+      "correct": true,
+      "_id": {
+        "$oid": "679e312e1c84581fff96b5c1"
+      }
+    },
+    {
+      "text": "Sonore",
+      "correct": false,
+      "_id": {
+        "$oid": "679e312e1c84581fff96b5c2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e314b1c84581fff96b5c4"
+  },
+  "question": "Quelle est l’unité de mesure de la résistance électrique ?",
+  "answers": [
+    {
+      "text": "Volt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e314b1c84581fff96b5c5"
+      }
+    },
+    {
+      "text": "Ohm",
+      "correct": true,
+      "_id": {
+        "$oid": "679e314b1c84581fff96b5c6"
+      }
+    },
+    {
+      "text": "Ampère",
+      "correct": false,
+      "_id": {
+        "$oid": "679e314b1c84581fff96b5c7"
+      }
+    },
+    {
+      "text": "Watt",
+      "correct": false,
+      "_id": {
+        "$oid": "679e314b1c84581fff96b5c8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e31621c84581fff96b5ca"
+  },
+  "question": "Que mesure un thermomètre ?",
+  "answers": [
+    {
+      "text": "La pression",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31621c84581fff96b5cb"
+      }
+    },
+    {
+      "text": "La température",
+      "correct": true,
+      "_id": {
+        "$oid": "679e31621c84581fff96b5cc"
+      }
+    },
+    {
+      "text": "La masse",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31621c84581fff96b5cd"
+      }
+    },
+    {
+      "text": "L’énergie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31621c84581fff96b5ce"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e31761c84581fff96b5d0"
+  },
+  "question": "Quelle est la formule chimique de l’eau ?",
+  "answers": [
+    {
+      "text": "H₂O",
+      "correct": true,
+      "_id": {
+        "$oid": "679e31761c84581fff96b5d1"
+      }
+    },
+    {
+      "text": "CO₂",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31761c84581fff96b5d2"
+      }
+    },
+    {
+      "text": "CH₄",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31761c84581fff96b5d3"
+      }
+    },
+    {
+      "text": "O₂",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31761c84581fff96b5d4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e318b1c84581fff96b5d6"
+  },
+  "question": "Quel est le gaz le plus abondant dans l’atmosphère terrestre ?",
+  "answers": [
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "679e318b1c84581fff96b5d7"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": true,
+      "_id": {
+        "$oid": "679e318b1c84581fff96b5d8"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "679e318b1c84581fff96b5d9"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "679e318b1c84581fff96b5da"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e31a21c84581fff96b5dc"
+  },
+  "question": "Quel élément chimique a pour symbole « Fe » ?",
+  "answers": [
+    {
+      "text": "Phosphore",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31a21c84581fff96b5dd"
+      }
+    },
+    {
+      "text": "Francium",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31a21c84581fff96b5de"
+      }
+    },
+    {
+      "text": "Fluor",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31a21c84581fff96b5df"
+      }
+    },
+    {
+      "text": "Fer",
+      "correct": true,
+      "_id": {
+        "$oid": "679e31a21c84581fff96b5e0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e31ba1c84581fff96b5e2"
+  },
+  "question": "Quel acide est présent dans l’estomac humain ?",
+  "answers": [
+    {
+      "text": "Acide sulfurique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31ba1c84581fff96b5e3"
+      }
+    },
+    {
+      "text": "Acide chlorhydrique",
+      "correct": true,
+      "_id": {
+        "$oid": "679e31ba1c84581fff96b5e4"
+      }
+    },
+    {
+      "text": "Acide citrique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31ba1c84581fff96b5e5"
+      }
+    },
+    {
+      "text": "Acide acétique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31ba1c84581fff96b5e6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e31cc1c84581fff96b5e8"
+  },
+  "question": "Quelle est la formule chimique du dioxyde de carbone ?",
+  "answers": [
+    {
+      "text": "CO",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31cc1c84581fff96b5e9"
+      }
+    },
+    {
+      "text": "CO₂",
+      "correct": true,
+      "_id": {
+        "$oid": "679e31cc1c84581fff96b5ea"
+      }
+    },
+    {
+      "text": "CH₄",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31cc1c84581fff96b5eb"
+      }
+    },
+    {
+      "text": "O₂",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31cc1c84581fff96b5ec"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e31de1c84581fff96b5ee"
+  },
+  "question": "Quel est le plus grand mammifère du monde ?",
+  "answers": [
+    {
+      "text": "Éléphant",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31de1c84581fff96b5ef"
+      }
+    },
+    {
+      "text": "Baleine bleue",
+      "correct": true,
+      "_id": {
+        "$oid": "679e31de1c84581fff96b5f0"
+      }
+    },
+    {
+      "text": "Girafe",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31de1c84581fff96b5f1"
+      }
+    },
+    {
+      "text": "Ours polaire",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31de1c84581fff96b5f2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e31f21c84581fff96b5f4"
+  },
+  "question": "Où se situe l’ADN dans une cellule ?",
+  "answers": [
+    {
+      "text": "Dans la membrane",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31f21c84581fff96b5f5"
+      }
+    },
+    {
+      "text": "Dans le cytoplasme",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31f21c84581fff96b5f6"
+      }
+    },
+    {
+      "text": "Dans les mitochondries",
+      "correct": false,
+      "_id": {
+        "$oid": "679e31f21c84581fff96b5f7"
+      }
+    },
+    {
+      "text": "Dans le noyau",
+      "correct": true,
+      "_id": {
+        "$oid": "679e31f21c84581fff96b5f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e32061c84581fff96b5fa"
+  },
+  "question": "Quel est le rôle principal des globules rouges ?",
+  "answers": [
+    {
+      "text": "Transporter l’oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "679e32061c84581fff96b5fb"
+      }
+    },
+    {
+      "text": "Produire des anticorps",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32061c84581fff96b5fc"
+      }
+    },
+    {
+      "text": "Digérer les aliments",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32061c84581fff96b5fd"
+      }
+    },
+    {
+      "text": "Fabriquer des hormones",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32061c84581fff96b5fe"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e321a1c84581fff96b600"
+  },
+  "question": "Quel type de sang est considéré comme donneur universel ?",
+  "answers": [
+    {
+      "text": "A+",
+      "correct": false,
+      "_id": {
+        "$oid": "679e321a1c84581fff96b601"
+      }
+    },
+    {
+      "text": "B-",
+      "correct": false,
+      "_id": {
+        "$oid": "679e321a1c84581fff96b602"
+      }
+    },
+    {
+      "text": "O-",
+      "correct": true,
+      "_id": {
+        "$oid": "679e321a1c84581fff96b603"
+      }
+    },
+    {
+      "text": "AB+",
+      "correct": false,
+      "_id": {
+        "$oid": "679e321a1c84581fff96b604"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e32301c84581fff96b606"
+  },
+  "question": "Quel est le nom scientifique de l’homme moderne ?",
+  "answers": [
+    {
+      "text": "Homo habilis",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32301c84581fff96b607"
+      }
+    },
+    {
+      "text": "Homo erectus",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32301c84581fff96b608"
+      }
+    },
+    {
+      "text": "Homo neanderthalensis",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32301c84581fff96b609"
+      }
+    },
+    {
+      "text": "Homo sapiens",
+      "correct": true,
+      "_id": {
+        "$oid": "679e32301c84581fff96b60a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e32441c84581fff96b60c"
+  },
+  "question": "Quelle est la planète la plus chaude du système solaire ?",
+  "answers": [
+    {
+      "text": "Mercure",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32441c84581fff96b60d"
+      }
+    },
+    {
+      "text": "Vénus",
+      "correct": true,
+      "_id": {
+        "$oid": "679e32441c84581fff96b60e"
+      }
+    },
+    {
+      "text": "Mars",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32441c84581fff96b60f"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32441c84581fff96b610"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e325e1c84581fff96b612"
+  },
+  "question": "Quel corps céleste est responsable des marées sur Terre ?",
+  "answers": [
+    {
+      "text": "Le Soleil",
+      "correct": false,
+      "_id": {
+        "$oid": "679e325e1c84581fff96b613"
+      }
+    },
+    {
+      "text": "La Lune",
+      "correct": true,
+      "_id": {
+        "$oid": "679e325e1c84581fff96b614"
+      }
+    },
+    {
+      "text": "Mars",
+      "correct": false,
+      "_id": {
+        "$oid": "679e325e1c84581fff96b615"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "679e325e1c84581fff96b616"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e32721c84581fff96b618"
+  },
+  "question": "Combien de continents existe-t-il sur Terre ?",
+  "answers": [
+    {
+      "text": "5",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32721c84581fff96b619"
+      }
+    },
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32721c84581fff96b61a"
+      }
+    },
+    {
+      "text": "7",
+      "correct": true,
+      "_id": {
+        "$oid": "679e32721c84581fff96b61b"
+      }
+    },
+    {
+      "text": "8",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32721c84581fff96b61c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e32861c84581fff96b61e"
+  },
+  "question": "Comment s’appelle la couche externe de la Terre ?",
+  "answers": [
+    {
+      "text": "Le manteau",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32861c84581fff96b61f"
+      }
+    },
+    {
+      "text": "Le noyau",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32861c84581fff96b620"
+      }
+    },
+    {
+      "text": "La croûte terrestre",
+      "correct": true,
+      "_id": {
+        "$oid": "679e32861c84581fff96b621"
+      }
+    },
+    {
+      "text": "La lithosphère",
+      "correct": false,
+      "_id": {
+        "$oid": "679e32861c84581fff96b622"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e329a1c84581fff96b624"
+  },
+  "question": "Quel élément chimique est essentiel à la respiration des êtres vivants ?",
+  "answers": [
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "679e329a1c84581fff96b625"
+      }
+    },
+    {
+      "text": "Hélium",
+      "correct": false,
+      "_id": {
+        "$oid": "679e329a1c84581fff96b626"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "679e329a1c84581fff96b627"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "679e329a1c84581fff96b628"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09865"
+  },
+  "question": "Qui a découvert la pénicilline ?",
+  "answers": [
+    {
+      "text": "Louis Pasteur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09866"
+      }
+    },
+    {
+      "text": "Alexander Fleming",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09867"
+      }
+    },
+    {
+      "text": "Marie Curie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09868"
+      }
+    },
+    {
+      "text": "Joseph Lister",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09869"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09879"
+  },
+  "question": "Quelle est la principale fonction des reins ?",
+  "answers": [
+    {
+      "text": "Filtrer le sang",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0987a"
+      }
+    },
+    {
+      "text": "Produire des hormones",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0987b"
+      }
+    },
+    {
+      "text": "Réguler la température",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0987c"
+      }
+    },
+    {
+      "text": "Pomper le sang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0987d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f098a1"
+  },
+  "question": "Quel est l'effet produit lorsqu'une source sonore se rapproche d'un observateur ?",
+  "answers": [
+    {
+      "text": "Effet Doppler",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098a2"
+      }
+    },
+    {
+      "text": "Effet Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098a3"
+      }
+    },
+    {
+      "text": "Effet Hall",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098a4"
+      }
+    },
+    {
+      "text": "Effet Venturi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098a5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f098b0"
+  },
+  "question": "Quelle planète est surnommée la 'planète rouge' ?",
+  "answers": [
+    {
+      "text": "Mars",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098b1"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098b2"
+      }
+    },
+    {
+      "text": "Vénus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098b3"
+      }
+    },
+    {
+      "text": "Saturne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098b4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09856"
+  },
+  "question": "Quel est l'élément chimique dont le symbole est 'K' ?",
+  "answers": [
+    {
+      "text": "Krypton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09857"
+      }
+    },
+    {
+      "text": "Potassium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09858"
+      }
+    },
+    {
+      "text": "Calcium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09859"
+      }
+    },
+    {
+      "text": "Kératine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0985a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f0986a"
+  },
+  "question": "Quelle est l’unité de mesure de la fréquence ?",
+  "answers": [
+    {
+      "text": "Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0986b"
+      }
+    },
+    {
+      "text": "Watt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0986c"
+      }
+    },
+    {
+      "text": "Hertz",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0986d"
+      }
+    },
+    {
+      "text": "Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0986e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09874"
+  },
+  "question": "Comment appelle-t-on une réaction chimique qui libère de la chaleur ?",
+  "answers": [
+    {
+      "text": "Endothermique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09875"
+      }
+    },
+    {
+      "text": "Exothermique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09876"
+      }
+    },
+    {
+      "text": "Isothermique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09877"
+      }
+    },
+    {
+      "text": "Catalytique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09878"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f0989c"
+  },
+  "question": "Quel est le plus grand satellite naturel de la Terre ?",
+  "answers": [
+    {
+      "text": "Titan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0989d"
+      }
+    },
+    {
+      "text": "Io",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0989e"
+      }
+    },
+    {
+      "text": "Lune",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0989f"
+      }
+    },
+    {
+      "text": "Ganymède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098a0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f098a6"
+  },
+  "question": "Quelle est l'unité de mesure de la charge électrique ?",
+  "answers": [
+    {
+      "text": "Coulomb",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098a7"
+      }
+    },
+    {
+      "text": "Ampère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098a8"
+      }
+    },
+    {
+      "text": "Volt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098a9"
+      }
+    },
+    {
+      "text": "Ohm",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098aa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f0987e"
+  },
+  "question": "Quel physicien a découvert les lois du mouvement ?",
+  "answers": [
+    {
+      "text": "Galilée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0987f"
+      }
+    },
+    {
+      "text": "Isaac Newton",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09880"
+      }
+    },
+    {
+      "text": "Albert Einstein",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09881"
+      }
+    },
+    {
+      "text": "Nikola Tesla",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09882"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09883"
+  },
+  "question": "Quelle particule est responsable de la charge positive d'un atome ?",
+  "answers": [
+    {
+      "text": "Électron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09884"
+      }
+    },
+    {
+      "text": "Proton",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09885"
+      }
+    },
+    {
+      "text": "Neutron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09886"
+      }
+    },
+    {
+      "text": "Quark",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09887"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09888"
+  },
+  "question": "Quel phénomène est responsable de la couleur bleue du ciel ?",
+  "answers": [
+    {
+      "text": "Réfraction",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09889"
+      }
+    },
+    {
+      "text": "Diffusion de Rayleigh",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0988a"
+      }
+    },
+    {
+      "text": "Polarisation",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0988b"
+      }
+    },
+    {
+      "text": "Interférence",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0988c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09892"
+  },
+  "question": "Quelle est la distance moyenne entre la Terre et la Lune ?",
+  "answers": [
+    {
+      "text": "150 000 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09893"
+      }
+    },
+    {
+      "text": "384 400 km",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09894"
+      }
+    },
+    {
+      "text": "1 000 000 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09895"
+      }
+    },
+    {
+      "text": "50 000 km",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09896"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09897"
+  },
+  "question": "Quel est le principal constituant de l'air ?",
+  "answers": [
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09898"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09899"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0989a"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0989b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09851"
+  },
+  "question": "Quel est l'organe qui pompe le sang dans le corps humain ?",
+  "answers": [
+    {
+      "text": "Poumon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09852"
+      }
+    },
+    {
+      "text": "Cerveau",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09853"
+      }
+    },
+    {
+      "text": "Cœur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09854"
+      }
+    },
+    {
+      "text": "Foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09855"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f0985b"
+  },
+  "question": "Quel est le plus petit os du corps humain ?",
+  "answers": [
+    {
+      "text": "Fémur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0985c"
+      }
+    },
+    {
+      "text": "Péroné",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0985d"
+      }
+    },
+    {
+      "text": "Étrier",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0985e"
+      }
+    },
+    {
+      "text": "Tibia",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0985f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f09860"
+  },
+  "question": "Quelle est la planète qui possède le plus grand volcan du système solaire ?",
+  "answers": [
+    {
+      "text": "Terre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09861"
+      }
+    },
+    {
+      "text": "Vénus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09862"
+      }
+    },
+    {
+      "text": "Mars",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09863"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09864"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f0986f"
+  },
+  "question": "Quel est le plus grand organe interne du corps humain ?",
+  "answers": [
+    {
+      "text": "Poumon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09870"
+      }
+    },
+    {
+      "text": "Foie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09871"
+      }
+    },
+    {
+      "text": "Cerveau",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09872"
+      }
+    },
+    {
+      "text": "Cœur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09873"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f0988d"
+  },
+  "question": "Quel métal est utilisé dans les fils électriques en raison de sa conductivité ?",
+  "answers": [
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0988e"
+      }
+    },
+    {
+      "text": "Cuivre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f0988f"
+      }
+    },
+    {
+      "text": "Aluminium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09890"
+      }
+    },
+    {
+      "text": "Or",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f09891"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a620a4c65947c2e8f098ab"
+  },
+  "question": "Quel est le nom du premier satellite artificiel lancé dans l’espace ?",
+  "answers": [
+    {
+      "text": "Apollo 11",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098ac"
+      }
+    },
+    {
+      "text": "Spoutnik 1",
+      "correct": true,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098ad"
+      }
+    },
+    {
+      "text": "Explorer 1",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098ae"
+      }
+    },
+    {
+      "text": "Voyager 1",
+      "correct": false,
+      "_id": {
+        "$oid": "67a620a4c65947c2e8f098af"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c40130135e0"
+  },
+  "question": "Quelle est l'étoile la plus proche de la Terre ?",
+  "answers": [
+    {
+      "text": "Proxima du Centaure",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135e1"
+      }
+    },
+    {
+      "text": "Sirius",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135e2"
+      }
+    },
+    {
+      "text": "Soleil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c40130135e3"
+      }
+    },
+    {
+      "text": "Bételgeuse",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135e4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c4013013603"
+  },
+  "question": "Quelle est l’unité de mesure de la pression ?",
+  "answers": [
+    {
+      "text": "Watt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013604"
+      }
+    },
+    {
+      "text": "Pascal",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013605"
+      }
+    },
+    {
+      "text": "Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013606"
+      }
+    },
+    {
+      "text": "Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013607"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c401301363a"
+  },
+  "question": "Quel phénomène naturel est mesuré à l'aide de l'échelle de Richter ?",
+  "answers": [
+    {
+      "text": "Tornades",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301363b"
+      }
+    },
+    {
+      "text": "Séismes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c401301363c"
+      }
+    },
+    {
+      "text": "Ouragans",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301363d"
+      }
+    },
+    {
+      "text": "Éruptions volcaniques",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301363e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c40130135e5"
+  },
+  "question": "Quel scientifique a formulé la loi de la gravitation universelle ?",
+  "answers": [
+    {
+      "text": "Galilée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135e6"
+      }
+    },
+    {
+      "text": "Isaac Newton",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c40130135e7"
+      }
+    },
+    {
+      "text": "Albert Einstein",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135e8"
+      }
+    },
+    {
+      "text": "Niels Bohr",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135e9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c40130135fe"
+  },
+  "question": "Quel gaz les plantes absorbent-elles pour réaliser la photosynthèse ?",
+  "answers": [
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135ff"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013600"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013601"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013602"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c4013013608"
+  },
+  "question": "Quel organe contrôle la coordination des mouvements du corps humain ?",
+  "answers": [
+    {
+      "text": "Moelle épinière",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013609"
+      }
+    },
+    {
+      "text": "Cervelet",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c401301360a"
+      }
+    },
+    {
+      "text": "Cortex cérébral",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301360b"
+      }
+    },
+    {
+      "text": "Tronc cérébral",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301360c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c401301360d"
+  },
+  "question": "Quelle couche de l’atmosphère protège la Terre des rayons UV ?",
+  "answers": [
+    {
+      "text": "Troposphère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301360e"
+      }
+    },
+    {
+      "text": "Stratosphère",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c401301360f"
+      }
+    },
+    {
+      "text": "Mésosphère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013610"
+      }
+    },
+    {
+      "text": "Thermosphère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013611"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c4013013612"
+  },
+  "question": "Quel est le nom de la première femme à être allée dans l’espace ?",
+  "answers": [
+    {
+      "text": "Sally Ride",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013613"
+      }
+    },
+    {
+      "text": "Valentina Terechkova",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013614"
+      }
+    },
+    {
+      "text": "Mae Jemison",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013615"
+      }
+    },
+    {
+      "text": "Christina Koch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013616"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c4013013621"
+  },
+  "question": "Quel est l’élément chimique principal des os humains ?",
+  "answers": [
+    {
+      "text": "Calcium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013622"
+      }
+    },
+    {
+      "text": "Phosphore",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013623"
+      }
+    },
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013624"
+      }
+    },
+    {
+      "text": "Magnésium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013625"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c401301362b"
+  },
+  "question": "Quel est l'organe qui filtre les déchets du sang ?",
+  "answers": [
+    {
+      "text": "Foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301362c"
+      }
+    },
+    {
+      "text": "Reins",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c401301362d"
+      }
+    },
+    {
+      "text": "Cœur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301362e"
+      }
+    },
+    {
+      "text": "Poumons",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301362f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c4013013635"
+  },
+  "question": "Quelle est la température de fusion de l’eau ?",
+  "answers": [
+    {
+      "text": "0°C",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013636"
+      }
+    },
+    {
+      "text": "100°C",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013637"
+      }
+    },
+    {
+      "text": "-10°C",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013638"
+      }
+    },
+    {
+      "text": "10°C",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013639"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c401301363f"
+  },
+  "question": "Quel est le plus grand satellite naturel du système solaire ?",
+  "answers": [
+    {
+      "text": "Titan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013640"
+      }
+    },
+    {
+      "text": "Ganymède",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013641"
+      }
+    },
+    {
+      "text": "Io",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013642"
+      }
+    },
+    {
+      "text": "Callisto",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013643"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c40130135ef"
+  },
+  "question": "Quel est l’organe responsable de la production de globules rouges ?",
+  "answers": [
+    {
+      "text": "Cœur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135f0"
+      }
+    },
+    {
+      "text": "Foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135f1"
+      }
+    },
+    {
+      "text": "Moelle osseuse",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c40130135f2"
+      }
+    },
+    {
+      "text": "Rate",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135f3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c40130135f4"
+  },
+  "question": "Quel est le métal le plus abondant dans la croûte terrestre ?",
+  "answers": [
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135f5"
+      }
+    },
+    {
+      "text": "Aluminium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c40130135f6"
+      }
+    },
+    {
+      "text": "Cuivre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135f7"
+      }
+    },
+    {
+      "text": "Zinc",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c40130135f9"
+  },
+  "question": "Quel scientifique a découvert les lois de l’électricité et du magnétisme ?",
+  "answers": [
+    {
+      "text": "Michael Faraday",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c40130135fa"
+      }
+    },
+    {
+      "text": "James Clerk Maxwell",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135fb"
+      }
+    },
+    {
+      "text": "André-Marie Ampère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135fc"
+      }
+    },
+    {
+      "text": "Nikola Tesla",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135fd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c4013013617"
+  },
+  "question": "Quelle est la principale fonction des mitochondries dans une cellule ?",
+  "answers": [
+    {
+      "text": "Produire des protéines",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013618"
+      }
+    },
+    {
+      "text": "Fournir de l'énergie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013619"
+      }
+    },
+    {
+      "text": "Stocker l’ADN",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301361a"
+      }
+    },
+    {
+      "text": "Transporter l’oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301361b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c401301361c"
+  },
+  "question": "Quelle est la charge électrique d'un neutron ?",
+  "answers": [
+    {
+      "text": "Positive",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301361d"
+      }
+    },
+    {
+      "text": "Négative",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301361e"
+      }
+    },
+    {
+      "text": "Neutre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c401301361f"
+      }
+    },
+    {
+      "text": "Variable",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013620"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c4013013626"
+  },
+  "question": "Quel type de roche est formé par le refroidissement du magma ?",
+  "answers": [
+    {
+      "text": "Métamorphique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013627"
+      }
+    },
+    {
+      "text": "Sédimentaire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013628"
+      }
+    },
+    {
+      "text": "Ignée",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013629"
+      }
+    },
+    {
+      "text": "Calcaire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c401301362a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c40130135ea"
+  },
+  "question": "Quel est le groupe sanguin receveur universel ?",
+  "answers": [
+    {
+      "text": "A+",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135eb"
+      }
+    },
+    {
+      "text": "O-",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135ec"
+      }
+    },
+    {
+      "text": "AB+",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c40130135ed"
+      }
+    },
+    {
+      "text": "B-",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c40130135ee"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6218152647c4013013630"
+  },
+  "question": "Quelle planète a une rotation rétrograde par rapport aux autres ?",
+  "answers": [
+    {
+      "text": "Mars",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013631"
+      }
+    },
+    {
+      "text": "Vénus",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6218152647c4013013632"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013633"
+      }
+    },
+    {
+      "text": "Uranus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6218152647c4013013634"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c34"
+  },
+  "question": "Quelle est la plus petite unité fonctionnelle du vivant ?",
+  "answers": [
+    {
+      "text": "Molécule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c35"
+      }
+    },
+    {
+      "text": "Atome",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c36"
+      }
+    },
+    {
+      "text": "Cellule",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c37"
+      }
+    },
+    {
+      "text": "Organe",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c38"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c3e"
+  },
+  "question": "Quelle est la planète avec le plus grand nombre de lunes ?",
+  "answers": [
+    {
+      "text": "Saturne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c3f"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c40"
+      }
+    },
+    {
+      "text": "Neptune",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c41"
+      }
+    },
+    {
+      "text": "Uranus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c42"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c48"
+  },
+  "question": "Quel instrument est utilisé pour mesurer la pression atmosphérique ?",
+  "answers": [
+    {
+      "text": "Hygromètre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c49"
+      }
+    },
+    {
+      "text": "Anémomètre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c4a"
+      }
+    },
+    {
+      "text": "Baromètre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c4b"
+      }
+    },
+    {
+      "text": "Thermomètre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c4c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c5c"
+  },
+  "question": "Quel est l’élément chimique présent en grande quantité dans les os ?",
+  "answers": [
+    {
+      "text": "Potassium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c5d"
+      }
+    },
+    {
+      "text": "Magnésium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c5e"
+      }
+    },
+    {
+      "text": "Calcium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c5f"
+      }
+    },
+    {
+      "text": "Sodium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c60"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c7f"
+  },
+  "question": "Quel métal est utilisé dans les thermomètres à mercure ?",
+  "answers": [
+    {
+      "text": "Plomb",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c80"
+      }
+    },
+    {
+      "text": "Argent",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c81"
+      }
+    },
+    {
+      "text": "Mercure",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c82"
+      }
+    },
+    {
+      "text": "Aluminium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c83"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c93"
+  },
+  "question": "Quel est le principal composant du sable ?",
+  "answers": [
+    {
+      "text": "Calcium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c94"
+      }
+    },
+    {
+      "text": "Quartz",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c95"
+      }
+    },
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c96"
+      }
+    },
+    {
+      "text": "Argile",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c97"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c39"
+  },
+  "question": "Quel gaz est indispensable à la respiration des êtres humains ?",
+  "answers": [
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c3a"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c3b"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c3c"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c3d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c52"
+  },
+  "question": "Quel est le plus grand animal vivant sur Terre ?",
+  "answers": [
+    {
+      "text": "Éléphant d'Afrique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c53"
+      }
+    },
+    {
+      "text": "Requin-baleine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c54"
+      }
+    },
+    {
+      "text": "Baleine bleue",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c55"
+      }
+    },
+    {
+      "text": "Orque",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c56"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c61"
+  },
+  "question": "Quel est le plus grand océan du monde ?",
+  "answers": [
+    {
+      "text": "Océan Atlantique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c62"
+      }
+    },
+    {
+      "text": "Océan Pacifique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c63"
+      }
+    },
+    {
+      "text": "Océan Indien",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c64"
+      }
+    },
+    {
+      "text": "Océan Arctique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c65"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c6b"
+  },
+  "question": "Quel organe est principalement responsable du métabolisme des sucres ?",
+  "answers": [
+    {
+      "text": "Reins",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c6c"
+      }
+    },
+    {
+      "text": "Pancréas",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c6d"
+      }
+    },
+    {
+      "text": "Estomac",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c6e"
+      }
+    },
+    {
+      "text": "Cœur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c6f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c70"
+  },
+  "question": "Comment appelle-t-on le changement de l'eau liquide en vapeur ?",
+  "answers": [
+    {
+      "text": "Sublimation",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c71"
+      }
+    },
+    {
+      "text": "Évaporation",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c72"
+      }
+    },
+    {
+      "text": "Condensation",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c73"
+      }
+    },
+    {
+      "text": "Fusion",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c74"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c75"
+  },
+  "question": "Quel gaz est libéré par les plantes lors de la photosynthèse ?",
+  "answers": [
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c76"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c77"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c78"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c79"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c7a"
+  },
+  "question": "Quel est le phénomène qui permet aux avions de voler ?",
+  "answers": [
+    {
+      "text": "La gravité",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c7b"
+      }
+    },
+    {
+      "text": "La portance",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c7c"
+      }
+    },
+    {
+      "text": "La poussée d'Archimède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c7d"
+      }
+    },
+    {
+      "text": "L'inertie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c7e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c84"
+  },
+  "question": "Quelle force agit sur un objet immergé dans l'eau ?",
+  "answers": [
+    {
+      "text": "La gravité",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c85"
+      }
+    },
+    {
+      "text": "La poussée d’Archimède",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c86"
+      }
+    },
+    {
+      "text": "La pression atmosphérique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c87"
+      }
+    },
+    {
+      "text": "La force de friction",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c88"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c57"
+  },
+  "question": "Quelle est la principale fonction des globules blancs ?",
+  "answers": [
+    {
+      "text": "Transporter l’oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c58"
+      }
+    },
+    {
+      "text": "Lutter contre les infections",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c59"
+      }
+    },
+    {
+      "text": "Aider à la digestion",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c5a"
+      }
+    },
+    {
+      "text": "Réguler la température corporelle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c5b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c89"
+  },
+  "question": "Quelle est l'unité de mesure de la puissance ?",
+  "answers": [
+    {
+      "text": "Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c8a"
+      }
+    },
+    {
+      "text": "Watt",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c8b"
+      }
+    },
+    {
+      "text": "Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c8c"
+      }
+    },
+    {
+      "text": "Ampère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c8d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c8e"
+  },
+  "question": "Quel est le plus grand désert du monde ?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c8f"
+      }
+    },
+    {
+      "text": "Antarctique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c90"
+      }
+    },
+    {
+      "text": "Gobi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c91"
+      }
+    },
+    {
+      "text": "Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c92"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c43"
+  },
+  "question": "Quel est le principal constituant des protéines ?",
+  "answers": [
+    {
+      "text": "Glucides",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c44"
+      }
+    },
+    {
+      "text": "Lipides",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c45"
+      }
+    },
+    {
+      "text": "Acides aminés",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c46"
+      }
+    },
+    {
+      "text": "Vitamines",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c47"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c4d"
+  },
+  "question": "Quelle est la couche externe du Soleil visible lors d'une éclipse totale ?",
+  "answers": [
+    {
+      "text": "Noyau",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c4e"
+      }
+    },
+    {
+      "text": "Chromosphère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c4f"
+      }
+    },
+    {
+      "text": "Couronne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c50"
+      }
+    },
+    {
+      "text": "Photosphère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c51"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a6221c4500e2a4c6621c66"
+  },
+  "question": "Quel physicien a découvert l’électromagnétisme ?",
+  "answers": [
+    {
+      "text": "James Clerk Maxwell",
+      "correct": true,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c67"
+      }
+    },
+    {
+      "text": "Michael Faraday",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c68"
+      }
+    },
+    {
+      "text": "Isaac Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c69"
+      }
+    },
+    {
+      "text": "Galilée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a6221c4500e2a4c6621c6a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdb89"
+  },
+  "question": "Quelle est la charge électrique d’un proton ?",
+  "answers": [
+    {
+      "text": "Négative",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb8a"
+      }
+    },
+    {
+      "text": "Positive",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb8b"
+      }
+    },
+    {
+      "text": "Neutre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb8c"
+      }
+    },
+    {
+      "text": "Variable",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb8d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdb93"
+  },
+  "question": "Quel est le principal gaz responsable de la couche d’ozone ?",
+  "answers": [
+    {
+      "text": "Dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb94"
+      }
+    },
+    {
+      "text": "Ozone",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb95"
+      }
+    },
+    {
+      "text": "Méthane",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb96"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb97"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbac"
+  },
+  "question": "Quelle unité est utilisée pour mesurer l’intensité du son ?",
+  "answers": [
+    {
+      "text": "Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbad"
+      }
+    },
+    {
+      "text": "Décibel",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbae"
+      }
+    },
+    {
+      "text": "Hertz",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbaf"
+      }
+    },
+    {
+      "text": "Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbb0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbb6"
+  },
+  "question": "Quel est le premier élément du tableau périodique ?",
+  "answers": [
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbb7"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbb8"
+      }
+    },
+    {
+      "text": "Carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbb9"
+      }
+    },
+    {
+      "text": "Hélium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbba"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbc5"
+  },
+  "question": "Quelle est la principale fonction du cerveau ?",
+  "answers": [
+    {
+      "text": "Pomper le sang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbc6"
+      }
+    },
+    {
+      "text": "Produire des hormones",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbc7"
+      }
+    },
+    {
+      "text": "Contrôler le corps et les pensées",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbc8"
+      }
+    },
+    {
+      "text": "Filtrer les toxines",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbc9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdb8e"
+  },
+  "question": "Quel est le nom de la plus grande structure de l’univers connue ?",
+  "answers": [
+    {
+      "text": "Voie lactée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb8f"
+      }
+    },
+    {
+      "text": "Superamas de galaxies",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb90"
+      }
+    },
+    {
+      "text": "Grand Mur de Sloan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb91"
+      }
+    },
+    {
+      "text": "Amas de Persée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb92"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdb98"
+  },
+  "question": "Quel est le nom du premier homme à avoir marché sur la Lune ?",
+  "answers": [
+    {
+      "text": "Buzz Aldrin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb99"
+      }
+    },
+    {
+      "text": "Neil Armstrong",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb9a"
+      }
+    },
+    {
+      "text": "Yuri Gagarine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb9b"
+      }
+    },
+    {
+      "text": "Michael Collins",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb9c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdb9d"
+  },
+  "question": "Quel type de roche est formé par la pression et la chaleur ?",
+  "answers": [
+    {
+      "text": "Sédimentaire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb9e"
+      }
+    },
+    {
+      "text": "Métamorphique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdb9f"
+      }
+    },
+    {
+      "text": "Magmatique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdba0"
+      }
+    },
+    {
+      "text": "Volcanique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdba1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdba2"
+  },
+  "question": "Quel est le nom du plus grand récif corallien du monde ?",
+  "answers": [
+    {
+      "text": "Barrière de corail des Philippines",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdba3"
+      }
+    },
+    {
+      "text": "Grande Barrière de corail",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdba4"
+      }
+    },
+    {
+      "text": "Récif de Belize",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdba5"
+      }
+    },
+    {
+      "text": "Récif de Floride",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdba6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdba7"
+  },
+  "question": "Quel élément chimique est responsable de la couleur rouge du sang ?",
+  "answers": [
+    {
+      "text": "Calcium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdba8"
+      }
+    },
+    {
+      "text": "Fer",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdba9"
+      }
+    },
+    {
+      "text": "Cuivre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbaa"
+      }
+    },
+    {
+      "text": "Magnésium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbab"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbb1"
+  },
+  "question": "Quelle est la planète la plus éloignée du Soleil dans notre système solaire ?",
+  "answers": [
+    {
+      "text": "Saturne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbb2"
+      }
+    },
+    {
+      "text": "Uranus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbb3"
+      }
+    },
+    {
+      "text": "Neptune",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbb4"
+      }
+    },
+    {
+      "text": "Pluton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbb5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbbb"
+  },
+  "question": "Quelle est la principale cause du réchauffement climatique ?",
+  "answers": [
+    {
+      "text": "L’augmentation du méthane",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbbc"
+      }
+    },
+    {
+      "text": "L’effet de serre dû au CO₂",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbbd"
+      }
+    },
+    {
+      "text": "L’appauvrissement de la couche d’ozone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbbe"
+      }
+    },
+    {
+      "text": "L’éruption des volcans",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbbf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbca"
+  },
+  "question": "Quel est le plus grand organe du corps humain ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbcb"
+      }
+    },
+    {
+      "text": "Le cerveau",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbcc"
+      }
+    },
+    {
+      "text": "La peau",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbcd"
+      }
+    },
+    {
+      "text": "Le cœur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbce"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbd4"
+  },
+  "question": "Quel est l’élément chimique responsable de la combustion du bois ?",
+  "answers": [
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbd5"
+      }
+    },
+    {
+      "text": "Carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbd6"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbd7"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbd8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbd9"
+  },
+  "question": "Comment appelle-t-on une étoile en fin de vie qui s'effondre sur elle-même ?",
+  "answers": [
+    {
+      "text": "Une naine blanche",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbda"
+      }
+    },
+    {
+      "text": "Une étoile à neutrons",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbdb"
+      }
+    },
+    {
+      "text": "Un trou noir",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbdc"
+      }
+    },
+    {
+      "text": "Une supernova",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbdd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbe3"
+  },
+  "question": "Quel est l’état physique du plasma ?",
+  "answers": [
+    {
+      "text": "Solide",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbe4"
+      }
+    },
+    {
+      "text": "Liquide",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbe5"
+      }
+    },
+    {
+      "text": "Gazeux",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbe6"
+      }
+    },
+    {
+      "text": "Ionisé",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbe7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbe8"
+  },
+  "question": "Quel est l’organe qui stocke la bile ?",
+  "answers": [
+    {
+      "text": "Le pancréas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbe9"
+      }
+    },
+    {
+      "text": "L’intestin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbea"
+      }
+    },
+    {
+      "text": "La vésicule biliaire",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbeb"
+      }
+    },
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbec"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbc0"
+  },
+  "question": "Quel est le plus grand satellite naturel du système solaire ?",
+  "answers": [
+    {
+      "text": "Titan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbc1"
+      }
+    },
+    {
+      "text": "Ganymède",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbc2"
+      }
+    },
+    {
+      "text": "Io",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbc3"
+      }
+    },
+    {
+      "text": "Lune",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbc4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbcf"
+  },
+  "question": "Quel est l’élément chimique le plus abondant dans l’univers ?",
+  "answers": [
+    {
+      "text": "Carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbd0"
+      }
+    },
+    {
+      "text": "Hélium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbd1"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbd2"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbd3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a622d9089e1bc5cecbdbde"
+  },
+  "question": "Quelle planète du système solaire a les anneaux les plus visibles ?",
+  "answers": [
+    {
+      "text": "Uranus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbdf"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbe0"
+      }
+    },
+    {
+      "text": "Saturne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbe1"
+      }
+    },
+    {
+      "text": "Neptune",
+      "correct": false,
+      "_id": {
+        "$oid": "67a622d9089e1bc5cecbdbe2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da98875c"
+  },
+  "question": "Quel est l’élément chimique le plus abondant dans la croûte terrestre ?",
+  "answers": [
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98875d"
+      }
+    },
+    {
+      "text": "Silicium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98875e"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da98875f"
+      }
+    },
+    {
+      "text": "Carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988760"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988775"
+  },
+  "question": "Quel scientifique est connu pour sa théorie de l'évolution ?",
+  "answers": [
+    {
+      "text": "Gregor Mendel",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988776"
+      }
+    },
+    {
+      "text": "Charles Darwin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988777"
+      }
+    },
+    {
+      "text": "Louis Pasteur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988778"
+      }
+    },
+    {
+      "text": "Isaac Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988779"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da98877a"
+  },
+  "question": "Quel est le nom du processus par lequel les plantes fabriquent leur nourriture ?",
+  "answers": [
+    {
+      "text": "Respiration cellulaire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98877b"
+      }
+    },
+    {
+      "text": "Photosynthèse",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da98877c"
+      }
+    },
+    {
+      "text": "Fermentation",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98877d"
+      }
+    },
+    {
+      "text": "Osmose",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98877e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988793"
+  },
+  "question": "Quel est l’organe qui permet de purifier le sang ?",
+  "answers": [
+    {
+      "text": "Foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988794"
+      }
+    },
+    {
+      "text": "Reins",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988795"
+      }
+    },
+    {
+      "text": "Poumons",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988796"
+      }
+    },
+    {
+      "text": "Rate",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988797"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988784"
+  },
+  "question": "Quel gaz est utilisé pour remplir la majorité des ballons dirigeables modernes ?",
+  "answers": [
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988785"
+      }
+    },
+    {
+      "text": "Hélium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988786"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988787"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988788"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da9887a7"
+  },
+  "question": "Quel métal est utilisé dans la fabrication des câbles électriques pour sa conductivité ?",
+  "answers": [
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887a8"
+      }
+    },
+    {
+      "text": "Cuivre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887a9"
+      }
+    },
+    {
+      "text": "Aluminium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887aa"
+      }
+    },
+    {
+      "text": "Plomb",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887ab"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988766"
+  },
+  "question": "Quel est l’acide présent dans l’estomac humain ?",
+  "answers": [
+    {
+      "text": "Acide sulfurique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988767"
+      }
+    },
+    {
+      "text": "Acide acétique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988768"
+      }
+    },
+    {
+      "text": "Acide chlorhydrique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988769"
+      }
+    },
+    {
+      "text": "Acide citrique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98876a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da9887a2"
+  },
+  "question": "Comment appelle-t-on un animal qui se nourrit uniquement de plantes ?",
+  "answers": [
+    {
+      "text": "Carnivore",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887a3"
+      }
+    },
+    {
+      "text": "Omnivore",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887a4"
+      }
+    },
+    {
+      "text": "Herbivore",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887a5"
+      }
+    },
+    {
+      "text": "Insectivore",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887a6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da9887ac"
+  },
+  "question": "Quel organe du corps humain est principalement responsable de la digestion ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887ad"
+      }
+    },
+    {
+      "text": "L’intestin grêle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887ae"
+      }
+    },
+    {
+      "text": "L’estomac",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887af"
+      }
+    },
+    {
+      "text": "Le pancréas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887b0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da9887b1"
+  },
+  "question": "Quelle est la vitesse du son dans l’air à température ambiante ?",
+  "answers": [
+    {
+      "text": "120 km/h",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887b2"
+      }
+    },
+    {
+      "text": "340 m/s",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887b3"
+      }
+    },
+    {
+      "text": "500 m/s",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887b4"
+      }
+    },
+    {
+      "text": "1000 km/h",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887b5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988757"
+  },
+  "question": "Quel est l'organe principal du système nerveux central ?",
+  "answers": [
+    {
+      "text": "Le cœur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988758"
+      }
+    },
+    {
+      "text": "Le cerveau",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988759"
+      }
+    },
+    {
+      "text": "Les poumons",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98875a"
+      }
+    },
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98875b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988761"
+  },
+  "question": "Quelle est la principale fonction de l’ADN ?",
+  "answers": [
+    {
+      "text": "Produire de l'énergie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988762"
+      }
+    },
+    {
+      "text": "Transporter l'oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988763"
+      }
+    },
+    {
+      "text": "Stocker l'information génétique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988764"
+      }
+    },
+    {
+      "text": "Combattre les infections",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988765"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da98876b"
+  },
+  "question": "Quelle planète du système solaire possède une grande tache rouge ?",
+  "answers": [
+    {
+      "text": "Saturne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98876c"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da98876d"
+      }
+    },
+    {
+      "text": "Mars",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98876e"
+      }
+    },
+    {
+      "text": "Neptune",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98876f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988770"
+  },
+  "question": "Quel est le plus grand satellite artificiel en orbite autour de la Terre ?",
+  "answers": [
+    {
+      "text": "Hubble",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988771"
+      }
+    },
+    {
+      "text": "ISS (Station Spatiale Internationale)",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988772"
+      }
+    },
+    {
+      "text": "Spoutnik",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988773"
+      }
+    },
+    {
+      "text": "Voyager 1",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988774"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da98877f"
+  },
+  "question": "Quel est le plus long os du corps humain ?",
+  "answers": [
+    {
+      "text": "Humérus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988780"
+      }
+    },
+    {
+      "text": "Fémur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988781"
+      }
+    },
+    {
+      "text": "Tibia",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988782"
+      }
+    },
+    {
+      "text": "Péroné",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988783"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988789"
+  },
+  "question": "Comment s’appelle l’énergie contenue dans les objets en mouvement ?",
+  "answers": [
+    {
+      "text": "Énergie potentielle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98878a"
+      }
+    },
+    {
+      "text": "Énergie thermique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98878b"
+      }
+    },
+    {
+      "text": "Énergie cinétique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da98878c"
+      }
+    },
+    {
+      "text": "Énergie chimique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98878d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da98878e"
+  },
+  "question": "Quelle est la couleur d’une étoile très chaude ?",
+  "answers": [
+    {
+      "text": "Rouge",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98878f"
+      }
+    },
+    {
+      "text": "Bleue",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da988790"
+      }
+    },
+    {
+      "text": "Jaune",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988791"
+      }
+    },
+    {
+      "text": "Blanche",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988792"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da988798"
+  },
+  "question": "Quel phénomène naturel est à l’origine des tsunamis ?",
+  "answers": [
+    {
+      "text": "Les ouragans",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da988799"
+      }
+    },
+    {
+      "text": "Les séismes sous-marins",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da98879a"
+      }
+    },
+    {
+      "text": "Les marées",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98879b"
+      }
+    },
+    {
+      "text": "Les éruptions volcaniques",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98879c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da98879d"
+  },
+  "question": "Quel scientifique a découvert le vaccin contre la rage ?",
+  "answers": [
+    {
+      "text": "Robert Koch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da98879e"
+      }
+    },
+    {
+      "text": "Louis Pasteur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da98879f"
+      }
+    },
+    {
+      "text": "Edward Jenner",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887a0"
+      }
+    },
+    {
+      "text": "Marie Curie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887a1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a623bb67c88525da9887b6"
+  },
+  "question": "Quel type de rayonnement est utilisé pour la radiographie médicale ?",
+  "answers": [
+    {
+      "text": "Rayons ultraviolets",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887b7"
+      }
+    },
+    {
+      "text": "Rayons X",
+      "correct": true,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887b8"
+      }
+    },
+    {
+      "text": "Rayons infrarouges",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887b9"
+      }
+    },
+    {
+      "text": "Rayons gamma",
+      "correct": false,
+      "_id": {
+        "$oid": "67a623bb67c88525da9887ba"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9bd"
+  },
+  "question": "Quel est le nom du plus grand dinosaure connu ?",
+  "answers": [
+    {
+      "text": "Tyrannosaure",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9be"
+      }
+    },
+    {
+      "text": "Tricératops",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9bf"
+      }
+    },
+    {
+      "text": "Argentinosaurus",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9c0"
+      }
+    },
+    {
+      "text": "Brachiosaure",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9c1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9fe"
+  },
+  "question": "Quel est le métal liquide à température ambiante ?",
+  "answers": [
+    {
+      "text": "Aluminium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9ff"
+      }
+    },
+    {
+      "text": "Mercure",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa00"
+      }
+    },
+    {
+      "text": "Plomb",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa01"
+      }
+    },
+    {
+      "text": "Fer",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa02"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9b3"
+  },
+  "question": "Quel est le plus grand organe interne du corps humain ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9b4"
+      }
+    },
+    {
+      "text": "Le cœur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9b5"
+      }
+    },
+    {
+      "text": "Les poumons",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9b6"
+      }
+    },
+    {
+      "text": "L’intestin grêle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9b7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9d1"
+  },
+  "question": "Quel est le plus grand océan du monde ?",
+  "answers": [
+    {
+      "text": "Océan Atlantique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9d2"
+      }
+    },
+    {
+      "text": "Océan Indien",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9d3"
+      }
+    },
+    {
+      "text": "Océan Pacifique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9d4"
+      }
+    },
+    {
+      "text": "Océan Arctique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9d5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9ea"
+  },
+  "question": "Comment s’appelle la phase liquide de l’eau à l’état de vapeur ?",
+  "answers": [
+    {
+      "text": "Sublimation",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9eb"
+      }
+    },
+    {
+      "text": "Condensation",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9ec"
+      }
+    },
+    {
+      "text": "Fusion",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9ed"
+      }
+    },
+    {
+      "text": "Évaporation",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9ee"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9ef"
+  },
+  "question": "Quel est le principal métal utilisé dans les batteries lithium-ion ?",
+  "answers": [
+    {
+      "text": "Nickel",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9f0"
+      }
+    },
+    {
+      "text": "Cobalt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9f1"
+      }
+    },
+    {
+      "text": "Lithium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9f2"
+      }
+    },
+    {
+      "text": "Aluminium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9f3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9f4"
+  },
+  "question": "Quel est le nom du plus grand satellite naturel de Saturne ?",
+  "answers": [
+    {
+      "text": "Titan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9f5"
+      }
+    },
+    {
+      "text": "Ganymède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9f6"
+      }
+    },
+    {
+      "text": "Io",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9f7"
+      }
+    },
+    {
+      "text": "Callisto",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5aa08"
+  },
+  "question": "Quel est l’organe responsable de la production de l’insuline ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa09"
+      }
+    },
+    {
+      "text": "Le pancréas",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa0a"
+      }
+    },
+    {
+      "text": "Les reins",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa0b"
+      }
+    },
+    {
+      "text": "L’intestin grêle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa0c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9ae"
+  },
+  "question": "Quel est l'élément chimique dont le symbole est 'Pb' ?",
+  "answers": [
+    {
+      "text": "Platine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9af"
+      }
+    },
+    {
+      "text": "Plomb",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9b0"
+      }
+    },
+    {
+      "text": "Phosphore",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9b1"
+      }
+    },
+    {
+      "text": "Palladium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9b2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9c2"
+  },
+  "question": "Quelle est l’unité de mesure de la radioactivité ?",
+  "answers": [
+    {
+      "text": "Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9c3"
+      }
+    },
+    {
+      "text": "Becquerel",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9c4"
+      }
+    },
+    {
+      "text": "Watt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9c5"
+      }
+    },
+    {
+      "text": "Tesla",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9c6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9c7"
+  },
+  "question": "Quel phénomène est responsable des aurores boréales ?",
+  "answers": [
+    {
+      "text": "Les éruptions volcaniques",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9c8"
+      }
+    },
+    {
+      "text": "Les vents solaires",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9c9"
+      }
+    },
+    {
+      "text": "Les courants marins",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9ca"
+      }
+    },
+    {
+      "text": "Les séismes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9cb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9cc"
+  },
+  "question": "Quel gaz est le plus léger de l’univers ?",
+  "answers": [
+    {
+      "text": "Hélium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9cd"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9ce"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9cf"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9d0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9d6"
+  },
+  "question": "Quelle loi physique explique pourquoi nous restons au sol ?",
+  "answers": [
+    {
+      "text": "Loi de la relativité",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9d7"
+      }
+    },
+    {
+      "text": "Loi de la gravitation universelle",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9d8"
+      }
+    },
+    {
+      "text": "Loi de l’électromagnétisme",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9d9"
+      }
+    },
+    {
+      "text": "Loi des gaz parfaits",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9da"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9e5"
+  },
+  "question": "Quel type d’onde est utilisé par les téléphones portables ?",
+  "answers": [
+    {
+      "text": "Ondes radio",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9e6"
+      }
+    },
+    {
+      "text": "Rayons X",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9e7"
+      }
+    },
+    {
+      "text": "Ultraviolets",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9e8"
+      }
+    },
+    {
+      "text": "Rayons gamma",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9e9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9b8"
+  },
+  "question": "Quelle planète est surnommée la 'planète bleue' ?",
+  "answers": [
+    {
+      "text": "Mars",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9b9"
+      }
+    },
+    {
+      "text": "Vénus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9ba"
+      }
+    },
+    {
+      "text": "Terre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9bb"
+      }
+    },
+    {
+      "text": "Neptune",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9bc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9db"
+  },
+  "question": "Quel scientifique a découvert la radioactivité ?",
+  "answers": [
+    {
+      "text": "Marie Curie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9dc"
+      }
+    },
+    {
+      "text": "Henri Becquerel",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9dd"
+      }
+    },
+    {
+      "text": "Albert Einstein",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9de"
+      }
+    },
+    {
+      "text": "Isaac Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9df"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9e0"
+  },
+  "question": "Quel est l’organe sensoriel principal du toucher ?",
+  "answers": [
+    {
+      "text": "Les yeux",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9e1"
+      }
+    },
+    {
+      "text": "Les oreilles",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9e2"
+      }
+    },
+    {
+      "text": "La peau",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9e3"
+      }
+    },
+    {
+      "text": "Le nez",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9e4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5a9f9"
+  },
+  "question": "Quelle est la fonction principale du diaphragme dans la respiration ?",
+  "answers": [
+    {
+      "text": "Pomper le sang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9fa"
+      }
+    },
+    {
+      "text": "Filtrer l’air",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9fb"
+      }
+    },
+    {
+      "text": "Contrôler la pression de l'air dans les poumons",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9fc"
+      }
+    },
+    {
+      "text": "Produire des hormones",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5a9fd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5aa03"
+  },
+  "question": "Quel est le principal gaz contenu dans l’air que nous respirons ?",
+  "answers": [
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa04"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa05"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa06"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa07"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a626824ad4e1d1a9f5aa0d"
+  },
+  "question": "Quelle est la durée approximative de la rotation de la Terre sur elle-même ?",
+  "answers": [
+    {
+      "text": "12 heures",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa0e"
+      }
+    },
+    {
+      "text": "24 heures",
+      "correct": true,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa0f"
+      }
+    },
+    {
+      "text": "365 jours",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa10"
+      }
+    },
+    {
+      "text": "7 jours",
+      "correct": false,
+      "_id": {
+        "$oid": "67a626824ad4e1d1a9f5aa11"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c29"
+  },
+  "question": "Quel scientifique est à l’origine de la loi de la chute des corps ?",
+  "answers": [
+    {
+      "text": "Albert Einstein",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c2a"
+      }
+    },
+    {
+      "text": "Galilée",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c2b"
+      }
+    },
+    {
+      "text": "Isaac Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c2c"
+      }
+    },
+    {
+      "text": "Niels Bohr",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c2d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c42"
+  },
+  "question": "Quelle est la principale fonction de l’ozone dans l’atmosphère ?",
+  "answers": [
+    {
+      "text": "Filtrer les rayons ultraviolets",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c43"
+      }
+    },
+    {
+      "text": "Produire de l’oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c44"
+      }
+    },
+    {
+      "text": "Protéger contre les météorites",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c45"
+      }
+    },
+    {
+      "text": "Absorber le dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c46"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c47"
+  },
+  "question": "Quelle unité est utilisée pour mesurer la quantité de lumière ?",
+  "answers": [
+    {
+      "text": "Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c48"
+      }
+    },
+    {
+      "text": "Lumen",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c49"
+      }
+    },
+    {
+      "text": "Pascal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c4a"
+      }
+    },
+    {
+      "text": "Hertz",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c4b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c51"
+  },
+  "question": "Quel est l’autre nom du dioxyde de carbone sous forme solide ?",
+  "answers": [
+    {
+      "text": "Glace sèche",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c52"
+      }
+    },
+    {
+      "text": "Neige carbonique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c53"
+      }
+    },
+    {
+      "text": "Cristal de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c54"
+      }
+    },
+    {
+      "text": "Hydrate de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c55"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c3d"
+  },
+  "question": "Quel est le nom du phénomène qui permet aux avions de voler ?",
+  "answers": [
+    {
+      "text": "L’effet Doppler",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c3e"
+      }
+    },
+    {
+      "text": "La portance",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c3f"
+      }
+    },
+    {
+      "text": "L’attraction gravitationnelle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c40"
+      }
+    },
+    {
+      "text": "La poussée d’Archimède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c41"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c79"
+  },
+  "question": "Quel est le phénomène qui explique pourquoi une balle rebondit ?",
+  "answers": [
+    {
+      "text": "L’inertie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c7a"
+      }
+    },
+    {
+      "text": "La force élastique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c7b"
+      }
+    },
+    {
+      "text": "La poussée d’Archimède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c7c"
+      }
+    },
+    {
+      "text": "L’effet Doppler",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c7d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c38"
+  },
+  "question": "Comment appelle-t-on une étoile en fin de vie qui explose ?",
+  "answers": [
+    {
+      "text": "Supernova",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c39"
+      }
+    },
+    {
+      "text": "Trou noir",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c3a"
+      }
+    },
+    {
+      "text": "Étoile à neutrons",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c3b"
+      }
+    },
+    {
+      "text": "Naine blanche",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c3c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c56"
+  },
+  "question": "Quel est l’élément chimique le plus réactif ?",
+  "answers": [
+    {
+      "text": "Fluor",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c57"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c58"
+      }
+    },
+    {
+      "text": "Sodium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c59"
+      }
+    },
+    {
+      "text": "Potassium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c5a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c5b"
+  },
+  "question": "Quel gaz est essentiel pour la combustion ?",
+  "answers": [
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c5c"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c5d"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c5e"
+      }
+    },
+    {
+      "text": "Hélium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c5f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c60"
+  },
+  "question": "Quelle particule subatomique est responsable de l’électricité ?",
+  "answers": [
+    {
+      "text": "Proton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c61"
+      }
+    },
+    {
+      "text": "Neutron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c62"
+      }
+    },
+    {
+      "text": "Électron",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c63"
+      }
+    },
+    {
+      "text": "Quark",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c64"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c6a"
+  },
+  "question": "Quelle est l’unité de mesure de la capacité électrique ?",
+  "answers": [
+    {
+      "text": "Ohm",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c6b"
+      }
+    },
+    {
+      "text": "Farad",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c6c"
+      }
+    },
+    {
+      "text": "Volt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c6d"
+      }
+    },
+    {
+      "text": "Ampère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c6e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c74"
+  },
+  "question": "Quel est le métal le plus précieux au monde en valeur marchande ?",
+  "answers": [
+    {
+      "text": "Or",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c75"
+      }
+    },
+    {
+      "text": "Platine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c76"
+      }
+    },
+    {
+      "text": "Rhodium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c77"
+      }
+    },
+    {
+      "text": "Argent",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c78"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c1a"
+  },
+  "question": "Quel est le plus petit élément constitutif de la matière ?",
+  "answers": [
+    {
+      "text": "Molécule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c1b"
+      }
+    },
+    {
+      "text": "Atome",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c1c"
+      }
+    },
+    {
+      "text": "Neutron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c1d"
+      }
+    },
+    {
+      "text": "Électron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c1e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c1f"
+  },
+  "question": "Quel est l’organe qui produit les globules rouges ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c20"
+      }
+    },
+    {
+      "text": "Les reins",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c21"
+      }
+    },
+    {
+      "text": "La moelle osseuse",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c22"
+      }
+    },
+    {
+      "text": "La rate",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c23"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c24"
+  },
+  "question": "Quelle est la planète la plus froide du système solaire ?",
+  "answers": [
+    {
+      "text": "Neptune",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c25"
+      }
+    },
+    {
+      "text": "Uranus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c26"
+      }
+    },
+    {
+      "text": "Pluton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c27"
+      }
+    },
+    {
+      "text": "Mars",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c28"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c2e"
+  },
+  "question": "Quel est le nom de la molécule responsable de la couleur de la peau ?",
+  "answers": [
+    {
+      "text": "Hémoglobine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c2f"
+      }
+    },
+    {
+      "text": "Mélanine",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c30"
+      }
+    },
+    {
+      "text": "Chlorophylle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c31"
+      }
+    },
+    {
+      "text": "Kératine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c32"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c33"
+  },
+  "question": "Quel est l’organe chargé du stockage des nutriments ?",
+  "answers": [
+    {
+      "text": "Le pancréas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c34"
+      }
+    },
+    {
+      "text": "Le foie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c35"
+      }
+    },
+    {
+      "text": "Les reins",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c36"
+      }
+    },
+    {
+      "text": "L’estomac",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c37"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c4c"
+  },
+  "question": "Quel métal est utilisé dans les fils électriques en raison de sa conductivité ?",
+  "answers": [
+    {
+      "text": "Aluminium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c4d"
+      }
+    },
+    {
+      "text": "Cuivre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c4e"
+      }
+    },
+    {
+      "text": "Or",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c4f"
+      }
+    },
+    {
+      "text": "Plomb",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c50"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c65"
+  },
+  "question": "Quel est le nom du plus haut sommet du monde ?",
+  "answers": [
+    {
+      "text": "Mont Blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c66"
+      }
+    },
+    {
+      "text": "Kilimandjaro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c67"
+      }
+    },
+    {
+      "text": "Everest",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c68"
+      }
+    },
+    {
+      "text": "Mont McKinley",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c69"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a627a28126eaba54a26c6f"
+  },
+  "question": "Quel phénomène naturel se produit lors d’un tremblement de terre sous l’eau ?",
+  "answers": [
+    {
+      "text": "Éruption volcanique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c70"
+      }
+    },
+    {
+      "text": "Tsunami",
+      "correct": true,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c71"
+      }
+    },
+    {
+      "text": "Cyclone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c72"
+      }
+    },
+    {
+      "text": "Marée haute",
+      "correct": false,
+      "_id": {
+        "$oid": "67a627a28126eaba54a26c73"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a15"
+  },
+  "question": "Quel scientifique est à l’origine de la loi de la chute des corps ?",
+  "answers": [
+    {
+      "text": "Albert Einstein",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a16"
+      }
+    },
+    {
+      "text": "Galilée",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a17"
+      }
+    },
+    {
+      "text": "Isaac Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a18"
+      }
+    },
+    {
+      "text": "Niels Bohr",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a19"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a29"
+  },
+  "question": "Quel est le nom du phénomène qui permet aux avions de voler ?",
+  "answers": [
+    {
+      "text": "L’effet Doppler",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a2a"
+      }
+    },
+    {
+      "text": "La portance",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a2b"
+      }
+    },
+    {
+      "text": "L’attraction gravitationnelle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a2c"
+      }
+    },
+    {
+      "text": "La poussée d’Archimède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a2d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a2e"
+  },
+  "question": "Quelle est la principale fonction de l’ozone dans l’atmosphère ?",
+  "answers": [
+    {
+      "text": "Filtrer les rayons ultraviolets",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a2f"
+      }
+    },
+    {
+      "text": "Produire de l’oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a30"
+      }
+    },
+    {
+      "text": "Protéger contre les météorites",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a31"
+      }
+    },
+    {
+      "text": "Absorber le dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a32"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a38"
+  },
+  "question": "Quel métal est utilisé dans les fils électriques en raison de sa conductivité ?",
+  "answers": [
+    {
+      "text": "Aluminium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a39"
+      }
+    },
+    {
+      "text": "Cuivre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a3a"
+      }
+    },
+    {
+      "text": "Or",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a3b"
+      }
+    },
+    {
+      "text": "Plomb",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a3c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a4c"
+  },
+  "question": "Quelle particule subatomique est responsable de l’électricité ?",
+  "answers": [
+    {
+      "text": "Proton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a4d"
+      }
+    },
+    {
+      "text": "Neutron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a4e"
+      }
+    },
+    {
+      "text": "Électron",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a4f"
+      }
+    },
+    {
+      "text": "Quark",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a50"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a51"
+  },
+  "question": "Quel est le nom du plus haut sommet du monde ?",
+  "answers": [
+    {
+      "text": "Mont Blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a52"
+      }
+    },
+    {
+      "text": "Kilimandjaro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a53"
+      }
+    },
+    {
+      "text": "Everest",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a54"
+      }
+    },
+    {
+      "text": "Mont McKinley",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a55"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a56"
+  },
+  "question": "Quelle est l’unité de mesure de la capacité électrique ?",
+  "answers": [
+    {
+      "text": "Ohm",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a57"
+      }
+    },
+    {
+      "text": "Farad",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a58"
+      }
+    },
+    {
+      "text": "Volt",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a59"
+      }
+    },
+    {
+      "text": "Ampère",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a5a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a60"
+  },
+  "question": "Quel est le métal le plus précieux au monde en valeur marchande ?",
+  "answers": [
+    {
+      "text": "Or",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a61"
+      }
+    },
+    {
+      "text": "Platine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a62"
+      }
+    },
+    {
+      "text": "Rhodium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a63"
+      }
+    },
+    {
+      "text": "Argent",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a64"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a65"
+  },
+  "question": "Quel est le phénomène qui explique pourquoi une balle rebondit ?",
+  "answers": [
+    {
+      "text": "L’inertie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a66"
+      }
+    },
+    {
+      "text": "La force élastique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a67"
+      }
+    },
+    {
+      "text": "La poussée d’Archimède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a68"
+      }
+    },
+    {
+      "text": "L’effet Doppler",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a69"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a06"
+  },
+  "question": "Quel est le plus petit élément constitutif de la matière ?",
+  "answers": [
+    {
+      "text": "Molécule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a07"
+      }
+    },
+    {
+      "text": "Atome",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a08"
+      }
+    },
+    {
+      "text": "Neutron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a09"
+      }
+    },
+    {
+      "text": "Électron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a0a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a10"
+  },
+  "question": "Quelle est la planète la plus froide du système solaire ?",
+  "answers": [
+    {
+      "text": "Neptune",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a11"
+      }
+    },
+    {
+      "text": "Uranus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a12"
+      }
+    },
+    {
+      "text": "Pluton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a13"
+      }
+    },
+    {
+      "text": "Mars",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a14"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a1f"
+  },
+  "question": "Quel est l’organe chargé du stockage des nutriments ?",
+  "answers": [
+    {
+      "text": "Le pancréas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a20"
+      }
+    },
+    {
+      "text": "Le foie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a21"
+      }
+    },
+    {
+      "text": "Les reins",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a22"
+      }
+    },
+    {
+      "text": "L’estomac",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a23"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a47"
+  },
+  "question": "Quel gaz est essentiel pour la combustion ?",
+  "answers": [
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a48"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a49"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a4a"
+      }
+    },
+    {
+      "text": "Hélium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a4b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a5b"
+  },
+  "question": "Quel phénomène naturel se produit lors d’un tremblement de terre sous l’eau ?",
+  "answers": [
+    {
+      "text": "Éruption volcanique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a5c"
+      }
+    },
+    {
+      "text": "Tsunami",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a5d"
+      }
+    },
+    {
+      "text": "Cyclone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a5e"
+      }
+    },
+    {
+      "text": "Marée haute",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a5f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a0b"
+  },
+  "question": "Quel est l’organe qui produit les globules rouges ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a0c"
+      }
+    },
+    {
+      "text": "Les reins",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a0d"
+      }
+    },
+    {
+      "text": "La moelle osseuse",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a0e"
+      }
+    },
+    {
+      "text": "La rate",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a0f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a1a"
+  },
+  "question": "Quel est le nom de la molécule responsable de la couleur de la peau ?",
+  "answers": [
+    {
+      "text": "Hémoglobine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a1b"
+      }
+    },
+    {
+      "text": "Mélanine",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a1c"
+      }
+    },
+    {
+      "text": "Chlorophylle",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a1d"
+      }
+    },
+    {
+      "text": "Kératine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a1e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a3d"
+  },
+  "question": "Quel est l’autre nom du dioxyde de carbone sous forme solide ?",
+  "answers": [
+    {
+      "text": "Glace sèche",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a3e"
+      }
+    },
+    {
+      "text": "Neige carbonique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a3f"
+      }
+    },
+    {
+      "text": "Cristal de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a40"
+      }
+    },
+    {
+      "text": "Hydrate de carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a41"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a42"
+  },
+  "question": "Quel est l’élément chimique le plus réactif ?",
+  "answers": [
+    {
+      "text": "Fluor",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a43"
+      }
+    },
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a44"
+      }
+    },
+    {
+      "text": "Sodium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a45"
+      }
+    },
+    {
+      "text": "Potassium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a46"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a24"
+  },
+  "question": "Comment appelle-t-on une étoile en fin de vie qui explose ?",
+  "answers": [
+    {
+      "text": "Supernova",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a25"
+      }
+    },
+    {
+      "text": "Trou noir",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a26"
+      }
+    },
+    {
+      "text": "Étoile à neutrons",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a27"
+      }
+    },
+    {
+      "text": "Naine blanche",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a28"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a62898c07643c51b9a8a33"
+  },
+  "question": "Quelle unité est utilisée pour mesurer la quantité de lumière ?",
+  "answers": [
+    {
+      "text": "Joule",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a34"
+      }
+    },
+    {
+      "text": "Lumen",
+      "correct": true,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a35"
+      }
+    },
+    {
+      "text": "Pascal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a36"
+      }
+    },
+    {
+      "text": "Hertz",
+      "correct": false,
+      "_id": {
+        "$oid": "67a62898c07643c51b9a8a37"
+      }
+    }
+  ],
+  "__v": 0
+}]

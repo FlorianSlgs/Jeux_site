@@ -1,0 +1,7918 @@
+[{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dca2"
+  },
+  "question": "Quelle est la plus grande île du monde ?",
+  "answers": [
+    {
+      "text": "Groenland",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dca3"
+      }
+    },
+    {
+      "text": "Madagascar",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dca4"
+      }
+    },
+    {
+      "text": "Bornéo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dca5"
+      }
+    },
+    {
+      "text": "Nouvelle-Guinée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dca6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dcb1"
+  },
+  "question": "Quelle est la montagne la plus haute du monde ?",
+  "answers": [
+    {
+      "text": "Mont Everest",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcb2"
+      }
+    },
+    {
+      "text": "K2",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcb3"
+      }
+    },
+    {
+      "text": "Kangchenjunga",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcb4"
+      }
+    },
+    {
+      "text": "Lhotse",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcb5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dcc5"
+  },
+  "question": "Quel est le plus petit pays du monde ?",
+  "answers": [
+    {
+      "text": "Vatican",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcc6"
+      }
+    },
+    {
+      "text": "Monaco",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcc7"
+      }
+    },
+    {
+      "text": "Nauru",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcc8"
+      }
+    },
+    {
+      "text": "San Marin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcc9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de09d0900e9a8b0dc93"
+  },
+  "question": "Quelle est la capitale de l'Australie ?",
+  "answers": [
+    {
+      "text": "Canberra",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de09d0900e9a8b0dc94"
+      }
+    },
+    {
+      "text": "Sydney",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de09d0900e9a8b0dc95"
+      }
+    },
+    {
+      "text": "Melbourne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de09d0900e9a8b0dc96"
+      }
+    },
+    {
+      "text": "Brisbane",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de09d0900e9a8b0dc97"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de09d0900e9a8b0dc98"
+  },
+  "question": "Quel est le plus long fleuve du monde ?",
+  "answers": [
+    {
+      "text": "Nil",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de09d0900e9a8b0dc99"
+      }
+    },
+    {
+      "text": "Amazon",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de09d0900e9a8b0dc9a"
+      }
+    },
+    {
+      "text": "Yangtsé",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de09d0900e9a8b0dc9b"
+      }
+    },
+    {
+      "text": "Mississippi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de09d0900e9a8b0dc9c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dca7"
+  },
+  "question": "Quel est le pays le plus peuplé du monde ?",
+  "answers": [
+    {
+      "text": "Chine",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dca8"
+      }
+    },
+    {
+      "text": "Inde",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dca9"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcaa"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcab"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dcbb"
+  },
+  "question": "Quel est le plus grand lac d'eau douce du monde par superficie ?",
+  "answers": [
+    {
+      "text": "Lac Supérieur",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcbc"
+      }
+    },
+    {
+      "text": "Lac Victoria",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcbd"
+      }
+    },
+    {
+      "text": "Lac Baïkal",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcbe"
+      }
+    },
+    {
+      "text": "Lac Tanganyika",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcbf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dcc0"
+  },
+  "question": "Quel est le plus grand pays d'Amérique du Sud ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcc1"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcc2"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcc3"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcc4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dccf"
+  },
+  "question": "Quel est le pays le plus grand d'Afrique par superficie ?",
+  "answers": [
+    {
+      "text": "Algérie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcd0"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcd1"
+      }
+    },
+    {
+      "text": "Libye",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcd2"
+      }
+    },
+    {
+      "text": "Égypte",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcd3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dcd4"
+  },
+  "question": "Quelle est la capitale de la Nouvelle-Zélande ?",
+  "answers": [
+    {
+      "text": "Wellington",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcd5"
+      }
+    },
+    {
+      "text": "Auckland",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcd6"
+      }
+    },
+    {
+      "text": "Christchurch",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcd7"
+      }
+    },
+    {
+      "text": "Hamilton",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcd8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dc9d"
+  },
+  "question": "Quel pays a la plus grande superficie ?",
+  "answers": [
+    {
+      "text": "Russie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dc9e"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dc9f"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dca0"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dca1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dcac"
+  },
+  "question": "Quel désert est le plus grand du monde ?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcad"
+      }
+    },
+    {
+      "text": "Gobi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcae"
+      }
+    },
+    {
+      "text": "Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcaf"
+      }
+    },
+    {
+      "text": "Sonora",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcb0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dcb6"
+  },
+  "question": "Quelle mer borde la côte ouest de la France ?",
+  "answers": [
+    {
+      "text": "Océan Atlantique",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcb7"
+      }
+    },
+    {
+      "text": "Mer Méditerranée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcb8"
+      }
+    },
+    {
+      "text": "Mer du Nord",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcb9"
+      }
+    },
+    {
+      "text": "Mer Baltique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcba"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3de19d0900e9a8b0dcca"
+  },
+  "question": "Quel fleuve traverse Paris ?",
+  "answers": [
+    {
+      "text": "Seine",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dccb"
+      }
+    },
+    {
+      "text": "Loire",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dccc"
+      }
+    },
+    {
+      "text": "Rhin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dccd"
+      }
+    },
+    {
+      "text": "Garonne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3de19d0900e9a8b0dcce"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4e75d46c2a5593e05b"
+  },
+  "question": "Quelle est la plus grande île du monde?",
+  "answers": [
+    {
+      "text": "Groenland",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4e75d46c2a5593e05c"
+      }
+    },
+    {
+      "text": "Nouvelle-Guinée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4e75d46c2a5593e05d"
+      }
+    },
+    {
+      "text": "Bornéo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4e75d46c2a5593e05e"
+      }
+    },
+    {
+      "text": "Madagascar",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4e75d46c2a5593e05f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e074"
+  },
+  "question": "Quelle est la capitale de l'Australie?",
+  "answers": [
+    {
+      "text": "Canberra",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e075"
+      }
+    },
+    {
+      "text": "Sydney",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e076"
+      }
+    },
+    {
+      "text": "Melbourne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e077"
+      }
+    },
+    {
+      "text": "Brisbane",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e078"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e079"
+  },
+  "question": "Quel océan est le plus grand?",
+  "answers": [
+    {
+      "text": "Océan Pacifique",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e07a"
+      }
+    },
+    {
+      "text": "Océan Atlantique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e07b"
+      }
+    },
+    {
+      "text": "Océan Indien",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e07c"
+      }
+    },
+    {
+      "text": "Océan Arctique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e07d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e07e"
+  },
+  "question": "Quelle est la plus grande désert du monde?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e07f"
+      }
+    },
+    {
+      "text": "Désert d'Arabie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e080"
+      }
+    },
+    {
+      "text": "Désert de Gobi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e081"
+      }
+    },
+    {
+      "text": "Désert du Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e082"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e0b5"
+  },
+  "question": "Quelle est la capitale de l'Inde?",
+  "answers": [
+    {
+      "text": "New Delhi",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0b6"
+      }
+    },
+    {
+      "text": "Bombay",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0b7"
+      }
+    },
+    {
+      "text": "Calcutta",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0b8"
+      }
+    },
+    {
+      "text": "Bangalore",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0b9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e06a"
+  },
+  "question": "Quel pays est surnommé le 'pays du soleil levant'?",
+  "answers": [
+    {
+      "text": "Japon",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e06b"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e06c"
+      }
+    },
+    {
+      "text": "Thaïlande",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e06d"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e06e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e083"
+  },
+  "question": "Quelle est la capitale du Canada?",
+  "answers": [
+    {
+      "text": "Ottawa",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e084"
+      }
+    },
+    {
+      "text": "Toronto",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e085"
+      }
+    },
+    {
+      "text": "Vancouver",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e086"
+      }
+    },
+    {
+      "text": "Montréal",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e087"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e08d"
+  },
+  "question": "Quelle mer borde l'Italie à l'est?",
+  "answers": [
+    {
+      "text": "Mer Adriatique",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e08e"
+      }
+    },
+    {
+      "text": "Mer Méditerranée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e08f"
+      }
+    },
+    {
+      "text": "Mer Égée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e090"
+      }
+    },
+    {
+      "text": "Mer Noire",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e091"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e060"
+  },
+  "question": "Quelle rivière traverse Paris?",
+  "answers": [
+    {
+      "text": "Seine",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e061"
+      }
+    },
+    {
+      "text": "Loire",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e062"
+      }
+    },
+    {
+      "text": "Rhône",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e063"
+      }
+    },
+    {
+      "text": "Garonne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e064"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e06f"
+  },
+  "question": "Quel est le plus long fleuve du monde?",
+  "answers": [
+    {
+      "text": "Nil",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e070"
+      }
+    },
+    {
+      "text": "Amazone",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e071"
+      }
+    },
+    {
+      "text": "Yangzi Jiang",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e072"
+      }
+    },
+    {
+      "text": "Mississippi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e073"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e088"
+  },
+  "question": "Quel est le pays le plus peuplé du monde?",
+  "answers": [
+    {
+      "text": "Chine",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e089"
+      }
+    },
+    {
+      "text": "Inde",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e08a"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e08b"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e08c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e092"
+  },
+  "question": "Quelle est la capitale du Brésil?",
+  "answers": [
+    {
+      "text": "Brasília",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e093"
+      }
+    },
+    {
+      "text": "Rio de Janeiro",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e094"
+      }
+    },
+    {
+      "text": "São Paulo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e095"
+      }
+    },
+    {
+      "text": "Salvador",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e096"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e09c"
+  },
+  "question": "Quelle chaîne de montagnes sépare l'Europe de l'Asie?",
+  "answers": [
+    {
+      "text": "Les monts Oural",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e09d"
+      }
+    },
+    {
+      "text": "Les Alpes",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e09e"
+      }
+    },
+    {
+      "text": "Les Pyrénées",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e09f"
+      }
+    },
+    {
+      "text": "Les Carpates",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0a0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e0a1"
+  },
+  "question": "Quel est le plus grand lac du monde par superficie?",
+  "answers": [
+    {
+      "text": "Mer Caspienne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0a2"
+      }
+    },
+    {
+      "text": "Lac Supérieur",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0a3"
+      }
+    },
+    {
+      "text": "Lac Victoria",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0a4"
+      }
+    },
+    {
+      "text": "Lac Huron",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0a5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e0a6"
+  },
+  "question": "Quelle est la capitale de l'Espagne?",
+  "answers": [
+    {
+      "text": "Madrid",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0a7"
+      }
+    },
+    {
+      "text": "Barcelone",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0a8"
+      }
+    },
+    {
+      "text": "Valence",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0a9"
+      }
+    },
+    {
+      "text": "Séville",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0aa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e0ab"
+  },
+  "question": "Quelle est la plus grande ville du monde par population?",
+  "answers": [
+    {
+      "text": "Tokyo",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0ac"
+      }
+    },
+    {
+      "text": "Shanghai",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0ad"
+      }
+    },
+    {
+      "text": "Delhi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0ae"
+      }
+    },
+    {
+      "text": "New York",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0af"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e065"
+  },
+  "question": "Quel est le plus haut sommet du monde?",
+  "answers": [
+    {
+      "text": "Mont Everest",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e066"
+      }
+    },
+    {
+      "text": "Mont Kilimandjaro",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e067"
+      }
+    },
+    {
+      "text": "Mont McKinley",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e068"
+      }
+    },
+    {
+      "text": "Mont Elbrouz",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e069"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e097"
+  },
+  "question": "Quel est le plus grand continent par superficie?",
+  "answers": [
+    {
+      "text": "Asie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e098"
+      }
+    },
+    {
+      "text": "Afrique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e099"
+      }
+    },
+    {
+      "text": "Amérique du Nord",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e09a"
+      }
+    },
+    {
+      "text": "Europe",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e09b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e0b0"
+  },
+  "question": "Quel est le plus long fleuve en Afrique?",
+  "answers": [
+    {
+      "text": "Nil",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0b1"
+      }
+    },
+    {
+      "text": "Congo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0b2"
+      }
+    },
+    {
+      "text": "Niger",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0b3"
+      }
+    },
+    {
+      "text": "Zambèze",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0b4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3e4f75d46c2a5593e0ba"
+  },
+  "question": "Quel pays est surnommé le 'pays des mille lacs'?",
+  "answers": [
+    {
+      "text": "Finlande",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0bb"
+      }
+    },
+    {
+      "text": "Suède",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0bc"
+      }
+    },
+    {
+      "text": "Norvège",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0bd"
+      }
+    },
+    {
+      "text": "Danemark",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3e4f75d46c2a5593e0be"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e642"
+  },
+  "question": "Quelle est la capitale de la Grèce?",
+  "answers": [
+    {
+      "text": "Athènes",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e643"
+      }
+    },
+    {
+      "text": "Thessalonique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e644"
+      }
+    },
+    {
+      "text": "Patras",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e645"
+      }
+    },
+    {
+      "text": "Heraklion",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e646"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e647"
+  },
+  "question": "Quel pays est surnommé le 'toit du monde'?",
+  "answers": [
+    {
+      "text": "Tibet",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e648"
+      }
+    },
+    {
+      "text": "Népal",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e649"
+      }
+    },
+    {
+      "text": "Bhoutan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e64a"
+      }
+    },
+    {
+      "text": "Inde",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e64b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e66f"
+  },
+  "question": "Quelle est la capitale de l'Australie?",
+  "answers": [
+    {
+      "text": "Canberra",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e670"
+      }
+    },
+    {
+      "text": "Sydney",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e671"
+      }
+    },
+    {
+      "text": "Melbourne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e672"
+      }
+    },
+    {
+      "text": "Perth",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e673"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e674"
+  },
+  "question": "Quelle est la plus grande ville du Canada par superficie?",
+  "answers": [
+    {
+      "text": "Toronto",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e675"
+      }
+    },
+    {
+      "text": "Vancouver",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e676"
+      }
+    },
+    {
+      "text": "Montréal",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e677"
+      }
+    },
+    {
+      "text": "Calgary",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e678"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e679"
+  },
+  "question": "Quelle est la capitale de la Suède?",
+  "answers": [
+    {
+      "text": "Stockholm",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e67a"
+      }
+    },
+    {
+      "text": "Göteborg",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e67b"
+      }
+    },
+    {
+      "text": "Malmö",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e67c"
+      }
+    },
+    {
+      "text": "Uppsala",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e67d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e683"
+  },
+  "question": "Quel est le plus grand pays d'Amérique du Sud?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e684"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e685"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e686"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e687"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e68d"
+  },
+  "question": "Quel est le pays le plus peuplé d'Afrique?",
+  "answers": [
+    {
+      "text": "Nigeria",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e68e"
+      }
+    },
+    {
+      "text": "Éthiopie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e68f"
+      }
+    },
+    {
+      "text": "Égypte",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e690"
+      }
+    },
+    {
+      "text": "Afrique du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e691"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e692"
+  },
+  "question": "Quelle est la plus longue chaîne de montagnes du monde?",
+  "answers": [
+    {
+      "text": "Andes",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e693"
+      }
+    },
+    {
+      "text": "Himalaya",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e694"
+      }
+    },
+    {
+      "text": "Rocheuses",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e695"
+      }
+    },
+    {
+      "text": "Alpes",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e696"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e63d"
+  },
+  "question": "Quelle est la plus grande mer intérieure du monde?",
+  "answers": [
+    {
+      "text": "Mer Caspienne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e63e"
+      }
+    },
+    {
+      "text": "Mer Morte",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e63f"
+      }
+    },
+    {
+      "text": "Mer d'Aral",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e640"
+      }
+    },
+    {
+      "text": "Mer Baltique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e641"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e651"
+  },
+  "question": "Quel est le point culminant de l'Afrique?",
+  "answers": [
+    {
+      "text": "Mont Kilimandjaro",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e652"
+      }
+    },
+    {
+      "text": "Mont Kenya",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e653"
+      }
+    },
+    {
+      "text": "Mont Meru",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e654"
+      }
+    },
+    {
+      "text": "Mont Simien",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e655"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e656"
+  },
+  "question": "Quelle est la capitale de l'Égypte?",
+  "answers": [
+    {
+      "text": "Le Caire",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e657"
+      }
+    },
+    {
+      "text": "Alexandrie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e658"
+      }
+    },
+    {
+      "text": "Louxor",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e659"
+      }
+    },
+    {
+      "text": "Assouan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e65a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e660"
+  },
+  "question": "Quel est le pays le plus petit du monde?",
+  "answers": [
+    {
+      "text": "Vatican",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e661"
+      }
+    },
+    {
+      "text": "Monaco",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e662"
+      }
+    },
+    {
+      "text": "Nauru",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e663"
+      }
+    },
+    {
+      "text": "San Marino",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e664"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e66a"
+  },
+  "question": "Quel est le pays le plus occidental de l'Europe continentale?",
+  "answers": [
+    {
+      "text": "Portugal",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e66b"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e66c"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e66d"
+      }
+    },
+    {
+      "text": "Irlande",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e66e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e67e"
+  },
+  "question": "Quel pays possède la plus longue côte maritime?",
+  "answers": [
+    {
+      "text": "Canada",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e67f"
+      }
+    },
+    {
+      "text": "Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e680"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e681"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e682"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e638"
+  },
+  "question": "Quel est le plus grand désert chaud du monde?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e639"
+      }
+    },
+    {
+      "text": "Désert de Gobi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e63a"
+      }
+    },
+    {
+      "text": "Désert d'Arabie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e63b"
+      }
+    },
+    {
+      "text": "Désert de Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e63c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e64c"
+  },
+  "question": "Quel est le pays le plus vaste du monde?",
+  "answers": [
+    {
+      "text": "Russie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e64d"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e64e"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e64f"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e650"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e65b"
+  },
+  "question": "Quel est le plus grand lac en Afrique?",
+  "answers": [
+    {
+      "text": "Lac Victoria",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e65c"
+      }
+    },
+    {
+      "text": "Lac Tanganyika",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e65d"
+      }
+    },
+    {
+      "text": "Lac Malawi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e65e"
+      }
+    },
+    {
+      "text": "Lac Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e65f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e665"
+  },
+  "question": "Quel est le fleuve qui traverse le plus de pays?",
+  "answers": [
+    {
+      "text": "Danube",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e666"
+      }
+    },
+    {
+      "text": "Nil",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e667"
+      }
+    },
+    {
+      "text": "Amazone",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e668"
+      }
+    },
+    {
+      "text": "Mississippi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e669"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e633"
+  },
+  "question": "Quelle est la capitale de l'Italie?",
+  "answers": [
+    {
+      "text": "Rome",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e634"
+      }
+    },
+    {
+      "text": "Milan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e635"
+      }
+    },
+    {
+      "text": "Naples",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e636"
+      }
+    },
+    {
+      "text": "Turin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e637"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f042a1f7c2ef115e688"
+  },
+  "question": "Quelle est la capitale de la Turquie?",
+  "answers": [
+    {
+      "text": "Ankara",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e689"
+      }
+    },
+    {
+      "text": "Istanbul",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e68a"
+      }
+    },
+    {
+      "text": "Izmir",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e68b"
+      }
+    },
+    {
+      "text": "Antalya",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f042a1f7c2ef115e68c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9e8d"
+  },
+  "question": "Quelle est la capitale du Portugal?",
+  "answers": [
+    {
+      "text": "Lisbonne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e8e"
+      }
+    },
+    {
+      "text": "Porto",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e8f"
+      }
+    },
+    {
+      "text": "Coimbra",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e90"
+      }
+    },
+    {
+      "text": "Braga",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e91"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9eb5"
+  },
+  "question": "Quel est le pays le plus grand d'Afrique?",
+  "answers": [
+    {
+      "text": "Algérie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eb6"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eb7"
+      }
+    },
+    {
+      "text": "Congo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eb8"
+      }
+    },
+    {
+      "text": "Libye",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eb9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ec9"
+  },
+  "question": "Quelle est la capitale de l'Islande?",
+  "answers": [
+    {
+      "text": "Reykjavik",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eca"
+      }
+    },
+    {
+      "text": "Akureyri",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ecb"
+      }
+    },
+    {
+      "text": "Keflavik",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ecc"
+      }
+    },
+    {
+      "text": "Hafnarfjörður",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ecd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ece"
+  },
+  "question": "Quelle est la plus grande île de la Méditerranée?",
+  "answers": [
+    {
+      "text": "Sicile",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ecf"
+      }
+    },
+    {
+      "text": "Sardaigne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ed0"
+      }
+    },
+    {
+      "text": "Chypre",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ed1"
+      }
+    },
+    {
+      "text": "Crète",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ed2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ed8"
+  },
+  "question": "Quelle est la capitale de la Corée du Sud?",
+  "answers": [
+    {
+      "text": "Séoul",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ed9"
+      }
+    },
+    {
+      "text": "Busan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eda"
+      }
+    },
+    {
+      "text": "Incheon",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9edb"
+      }
+    },
+    {
+      "text": "Daegu",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9edc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ee2"
+  },
+  "question": "Quel est le plus grand pays d'Amérique centrale?",
+  "answers": [
+    {
+      "text": "Nicaragua",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ee3"
+      }
+    },
+    {
+      "text": "Guatemala",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ee4"
+      }
+    },
+    {
+      "text": "Honduras",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ee5"
+      }
+    },
+    {
+      "text": "Costa Rica",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ee6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ea1"
+  },
+  "question": "Quelle est la capitale de l'Irlande?",
+  "answers": [
+    {
+      "text": "Dublin",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ea2"
+      }
+    },
+    {
+      "text": "Cork",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ea3"
+      }
+    },
+    {
+      "text": "Limerick",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ea4"
+      }
+    },
+    {
+      "text": "Galway",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ea5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9eba"
+  },
+  "question": "Quel est le plus grand lac en Amérique du Sud?",
+  "answers": [
+    {
+      "text": "Lac Titicaca",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ebb"
+      }
+    },
+    {
+      "text": "Lac Maracaibo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ebc"
+      }
+    },
+    {
+      "text": "Lac Poopó",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ebd"
+      }
+    },
+    {
+      "text": "Lac Paranoá",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ebe"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ebf"
+  },
+  "question": "Quelle est la capitale du Kenya?",
+  "answers": [
+    {
+      "text": "Nairobi",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ec0"
+      }
+    },
+    {
+      "text": "Mombasa",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ec1"
+      }
+    },
+    {
+      "text": "Kisumu",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ec2"
+      }
+    },
+    {
+      "text": "Nakuru",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ec3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9e92"
+  },
+  "question": "Quel pays a la plus grande superficie forestière?",
+  "answers": [
+    {
+      "text": "Russie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e93"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e94"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e95"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e96"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9e97"
+  },
+  "question": "Quelle est la capitale de la Norvège?",
+  "answers": [
+    {
+      "text": "Oslo",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e98"
+      }
+    },
+    {
+      "text": "Bergen",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e99"
+      }
+    },
+    {
+      "text": "Trondheim",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e9a"
+      }
+    },
+    {
+      "text": "Stavanger",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e9b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9e9c"
+  },
+  "question": "Quel est le plus grand archipel du monde?",
+  "answers": [
+    {
+      "text": "Indonésie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e9d"
+      }
+    },
+    {
+      "text": "Philippines",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e9e"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9e9f"
+      }
+    },
+    {
+      "text": "Malaisie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ea0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ee7"
+  },
+  "question": "Quelle est la capitale de la Pologne?",
+  "answers": [
+    {
+      "text": "Varsovie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ee8"
+      }
+    },
+    {
+      "text": "Cracovie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ee9"
+      }
+    },
+    {
+      "text": "Lodz",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eea"
+      }
+    },
+    {
+      "text": "Gdansk",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eeb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ea6"
+  },
+  "question": "Quel est le plus grand volcan actif du monde?",
+  "answers": [
+    {
+      "text": "Mauna Loa",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ea7"
+      }
+    },
+    {
+      "text": "Mont St. Helens",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ea8"
+      }
+    },
+    {
+      "text": "Krakatoa",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ea9"
+      }
+    },
+    {
+      "text": "Etna",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eaa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9eab"
+  },
+  "question": "Quel pays d'Amérique du Sud est le seul à avoir une côte sur les océans Atlantique et Pacifique?",
+  "answers": [
+    {
+      "text": "Colombie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eac"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ead"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eae"
+      }
+    },
+    {
+      "text": "Chili",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eaf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9eb0"
+  },
+  "question": "Quelle est la capitale de la Turquie?",
+  "answers": [
+    {
+      "text": "Ankara",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eb1"
+      }
+    },
+    {
+      "text": "Istanbul",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eb2"
+      }
+    },
+    {
+      "text": "Izmir",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eb3"
+      }
+    },
+    {
+      "text": "Antalya",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eb4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ec4"
+  },
+  "question": "Quel est le fleuve le plus long d'Asie?",
+  "answers": [
+    {
+      "text": "Yangzi Jiang",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ec5"
+      }
+    },
+    {
+      "text": "Mékong",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ec6"
+      }
+    },
+    {
+      "text": "Gange",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ec7"
+      }
+    },
+    {
+      "text": "Indus",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ec8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9ed3"
+  },
+  "question": "Quel est le point culminant d'Europe?",
+  "answers": [
+    {
+      "text": "Mont Blanc",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ed4"
+      }
+    },
+    {
+      "text": "Mont Elbrouz",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ed5"
+      }
+    },
+    {
+      "text": "Mont Grossglockner",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ed6"
+      }
+    },
+    {
+      "text": "Mont Triglav",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ed7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9edd"
+  },
+  "question": "Quel pays est célèbre pour ses milliers de lacs et ses saunas?",
+  "answers": [
+    {
+      "text": "Finlande",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ede"
+      }
+    },
+    {
+      "text": "Suède",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9edf"
+      }
+    },
+    {
+      "text": "Norvège",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ee0"
+      }
+    },
+    {
+      "text": "Danemark",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ee1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3f5ebe49e56fad8a9eec"
+  },
+  "question": "Quel pays a la plus grande population francophone?",
+  "answers": [
+    {
+      "text": "République Démocratique du Congo",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eed"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eee"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9eef"
+      }
+    },
+    {
+      "text": "Belgique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3f5ebe49e56fad8a9ef0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118223"
+  },
+  "question": "Quel est le plus grand pays du monde par superficie?",
+  "answers": [
+    {
+      "text": "Russie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118224"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118225"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118226"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118227"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118241"
+  },
+  "question": "Quelle est la capitale de la Corée du Nord?",
+  "answers": [
+    {
+      "text": "Pyongyang",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118242"
+      }
+    },
+    {
+      "text": "Séoul",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118243"
+      }
+    },
+    {
+      "text": "Incheon",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118244"
+      }
+    },
+    {
+      "text": "Busan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118245"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed6511824b"
+  },
+  "question": "Quel pays est connu comme le 'pays des tulipes'?",
+  "answers": [
+    {
+      "text": "Pays-Bas",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511824c"
+      }
+    },
+    {
+      "text": "Belgique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511824d"
+      }
+    },
+    {
+      "text": "Danemark",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511824e"
+      }
+    },
+    {
+      "text": "Suisse",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511824f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118264"
+  },
+  "question": "Quel est le plus grand pays d'Europe par population?",
+  "answers": [
+    {
+      "text": "Russie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118265"
+      }
+    },
+    {
+      "text": "Allemagne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118266"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118267"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118268"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118269"
+  },
+  "question": "Quelle chaîne de montagnes se trouve entre l'Espagne et la France?",
+  "answers": [
+    {
+      "text": "Les Pyrénées",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511826a"
+      }
+    },
+    {
+      "text": "Les Alpes",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511826b"
+      }
+    },
+    {
+      "text": "Les Appalaches",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511826c"
+      }
+    },
+    {
+      "text": "Les Andes",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511826d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed6511827d"
+  },
+  "question": "Quel est le plus grand pays de l'Asie du Sud-Est?",
+  "answers": [
+    {
+      "text": "Indonésie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511827e"
+      }
+    },
+    {
+      "text": "Vietnam",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511827f"
+      }
+    },
+    {
+      "text": "Thaïlande",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118280"
+      }
+    },
+    {
+      "text": "Philippines",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118281"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed6511821e"
+  },
+  "question": "Quelle est la capitale de la Suisse?",
+  "answers": [
+    {
+      "text": "Berne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511821f"
+      }
+    },
+    {
+      "text": "Zurich",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118220"
+      }
+    },
+    {
+      "text": "Genève",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118221"
+      }
+    },
+    {
+      "text": "Lausanne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118222"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed6511822d"
+  },
+  "question": "Quelle est la plus grande île des Caraïbes?",
+  "answers": [
+    {
+      "text": "Cuba",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511822e"
+      }
+    },
+    {
+      "text": "Haïti",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511822f"
+      }
+    },
+    {
+      "text": "Jamaïque",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118230"
+      }
+    },
+    {
+      "text": "Porto Rico",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118231"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118237"
+  },
+  "question": "Quel est le plus grand océan du monde?",
+  "answers": [
+    {
+      "text": "Océan Pacifique",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118238"
+      }
+    },
+    {
+      "text": "Océan Atlantique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118239"
+      }
+    },
+    {
+      "text": "Océan Indien",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511823a"
+      }
+    },
+    {
+      "text": "Océan Arctique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511823b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed6511823c"
+  },
+  "question": "Quel est le plus long fleuve d'Amérique du Nord?",
+  "answers": [
+    {
+      "text": "Mississippi",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511823d"
+      }
+    },
+    {
+      "text": "Missouri",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511823e"
+      }
+    },
+    {
+      "text": "Rio Grande",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511823f"
+      }
+    },
+    {
+      "text": "Hudson",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118240"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118246"
+  },
+  "question": "Quelle est la plus grande île de l'océan Indien?",
+  "answers": [
+    {
+      "text": "Madagascar",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118247"
+      }
+    },
+    {
+      "text": "Sri Lanka",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118248"
+      }
+    },
+    {
+      "text": "Sumatra",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118249"
+      }
+    },
+    {
+      "text": "Réunion",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511824a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed6511825f"
+  },
+  "question": "Quelle est la capitale de l'Autriche?",
+  "answers": [
+    {
+      "text": "Vienne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118260"
+      }
+    },
+    {
+      "text": "Salzbourg",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118261"
+      }
+    },
+    {
+      "text": "Innsbruck",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118262"
+      }
+    },
+    {
+      "text": "Graz",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118263"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118228"
+  },
+  "question": "Quelle est la capitale de l'Argentine?",
+  "answers": [
+    {
+      "text": "Buenos Aires",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118229"
+      }
+    },
+    {
+      "text": "Córdoba",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511822a"
+      }
+    },
+    {
+      "text": "Mendoza",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511822b"
+      }
+    },
+    {
+      "text": "Rosario",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511822c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118232"
+  },
+  "question": "Quelle est la capitale de la Finlande?",
+  "answers": [
+    {
+      "text": "Helsinki",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118233"
+      }
+    },
+    {
+      "text": "Espoo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118234"
+      }
+    },
+    {
+      "text": "Tampere",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118235"
+      }
+    },
+    {
+      "text": "Oulu",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118236"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118250"
+  },
+  "question": "Quelle est la capitale de l'Ukraine?",
+  "answers": [
+    {
+      "text": "Kiev",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118251"
+      }
+    },
+    {
+      "text": "Kharkiv",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118252"
+      }
+    },
+    {
+      "text": "Odessa",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118253"
+      }
+    },
+    {
+      "text": "Lviv",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118254"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118255"
+  },
+  "question": "Quel est le plus grand désert froid du monde?",
+  "answers": [
+    {
+      "text": "Antarctique",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118256"
+      }
+    },
+    {
+      "text": "Arctique",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118257"
+      }
+    },
+    {
+      "text": "Gobi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118258"
+      }
+    },
+    {
+      "text": "Atacama",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118259"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed6511825a"
+  },
+  "question": "Quel est le plus grand pays de l'Océanie?",
+  "answers": [
+    {
+      "text": "Australie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511825b"
+      }
+    },
+    {
+      "text": "Papouasie-Nouvelle-Guinée",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511825c"
+      }
+    },
+    {
+      "text": "Nouvelle-Zélande",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511825d"
+      }
+    },
+    {
+      "text": "Fidji",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511825e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed6511826e"
+  },
+  "question": "Quel pays a la plus grande densité de population?",
+  "answers": [
+    {
+      "text": "Monaco",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511826f"
+      }
+    },
+    {
+      "text": "Singapour",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118270"
+      }
+    },
+    {
+      "text": "Bangladesh",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118271"
+      }
+    },
+    {
+      "text": "Inde",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118272"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118273"
+  },
+  "question": "Quel est le plus long fleuve d'Amérique du Sud?",
+  "answers": [
+    {
+      "text": "Amazone",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118274"
+      }
+    },
+    {
+      "text": "Paraná",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118275"
+      }
+    },
+    {
+      "text": "Orénoque",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118276"
+      }
+    },
+    {
+      "text": "Magdalena",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118277"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e3fc1c5d5f1ed65118278"
+  },
+  "question": "Quelle est la capitale de l'Indonésie?",
+  "answers": [
+    {
+      "text": "Jakarta",
+      "correct": true,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed65118279"
+      }
+    },
+    {
+      "text": "Surabaya",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511827a"
+      }
+    },
+    {
+      "text": "Bandung",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511827b"
+      }
+    },
+    {
+      "text": "Denpasar",
+      "correct": false,
+      "_id": {
+        "$oid": "679e3fc1c5d5f1ed6511827c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3055"
+  },
+  "question": "Quel est le plus grand désert d'Afrique?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3056"
+      }
+    },
+    {
+      "text": "Désert du Namib",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3057"
+      }
+    },
+    {
+      "text": "Désert du Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3058"
+      }
+    },
+    {
+      "text": "Désert du Karoo",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3059"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3064"
+  },
+  "question": "Quelle est la capitale de la Malaisie?",
+  "answers": [
+    {
+      "text": "Kuala Lumpur",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3065"
+      }
+    },
+    {
+      "text": "George Town",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3066"
+      }
+    },
+    {
+      "text": "Johor Bahru",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3067"
+      }
+    },
+    {
+      "text": "Kuching",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3068"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3082"
+  },
+  "question": "Quelle est la capitale de la Thaïlande?",
+  "answers": [
+    {
+      "text": "Bangkok",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3083"
+      }
+    },
+    {
+      "text": "Chiang Mai",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3084"
+      }
+    },
+    {
+      "text": "Pattaya",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3085"
+      }
+    },
+    {
+      "text": "Phuket",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3086"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc305f"
+  },
+  "question": "Quel est le plus haut sommet d'Europe?",
+  "answers": [
+    {
+      "text": "Mont Elbrouz",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3060"
+      }
+    },
+    {
+      "text": "Mont Blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3061"
+      }
+    },
+    {
+      "text": "Mont Rose",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3062"
+      }
+    },
+    {
+      "text": "Mont Cervin",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3063"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc306e"
+  },
+  "question": "Quelle est la capitale de l'Arabie Saoudite?",
+  "answers": [
+    {
+      "text": "Riyad",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc306f"
+      }
+    },
+    {
+      "text": "Jeddah",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3070"
+      }
+    },
+    {
+      "text": "La Mecque",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3071"
+      }
+    },
+    {
+      "text": "Médine",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3072"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc307d"
+  },
+  "question": "Quel est le plus grand pays d'Afrique par superficie?",
+  "answers": [
+    {
+      "text": "Algérie",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc307e"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc307f"
+      }
+    },
+    {
+      "text": "Libye",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3080"
+      }
+    },
+    {
+      "text": "Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3081"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3096"
+  },
+  "question": "Quelle est la capitale du Mexique?",
+  "answers": [
+    {
+      "text": "Mexico",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3097"
+      }
+    },
+    {
+      "text": "Guadalajara",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3098"
+      }
+    },
+    {
+      "text": "Monterrey",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3099"
+      }
+    },
+    {
+      "text": "Puebla",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc309a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc309b"
+  },
+  "question": "Quel est le plus grand désert en Asie?",
+  "answers": [
+    {
+      "text": "Désert de Gobi",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc309c"
+      }
+    },
+    {
+      "text": "Désert d'Arabie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc309d"
+      }
+    },
+    {
+      "text": "Désert de Karakoum",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc309e"
+      }
+    },
+    {
+      "text": "Désert de Thar",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc309f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc304b"
+  },
+  "question": "Quelle est la capitale de l'Allemagne?",
+  "answers": [
+    {
+      "text": "Berlin",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc304c"
+      }
+    },
+    {
+      "text": "Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc304d"
+      }
+    },
+    {
+      "text": "Francfort",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc304e"
+      }
+    },
+    {
+      "text": "Hambourg",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc304f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3050"
+  },
+  "question": "Quel est le plus grand lac d'Afrique?",
+  "answers": [
+    {
+      "text": "Lac Victoria",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3051"
+      }
+    },
+    {
+      "text": "Lac Tanganyika",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3052"
+      }
+    },
+    {
+      "text": "Lac Malawi",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3053"
+      }
+    },
+    {
+      "text": "Lac Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3054"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3069"
+  },
+  "question": "Quel est le fleuve le plus long d'Europe?",
+  "answers": [
+    {
+      "text": "Volga",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc306a"
+      }
+    },
+    {
+      "text": "Danube",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc306b"
+      }
+    },
+    {
+      "text": "Dniepr",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc306c"
+      }
+    },
+    {
+      "text": "Oural",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc306d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3073"
+  },
+  "question": "Quelle est la plus grande île du Japon?",
+  "answers": [
+    {
+      "text": "Honshu",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3074"
+      }
+    },
+    {
+      "text": "Hokkaido",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3075"
+      }
+    },
+    {
+      "text": "Kyushu",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3076"
+      }
+    },
+    {
+      "text": "Shikoku",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3077"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3087"
+  },
+  "question": "Quelle est la plus grande île de la Méditerranée?",
+  "answers": [
+    {
+      "text": "Sicile",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3088"
+      }
+    },
+    {
+      "text": "Crète",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3089"
+      }
+    },
+    {
+      "text": "Chypre",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc308a"
+      }
+    },
+    {
+      "text": "Sardaigne",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc308b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc308c"
+  },
+  "question": "Quelle est la capitale du Vietnam?",
+  "answers": [
+    {
+      "text": "Hanoï",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc308d"
+      }
+    },
+    {
+      "text": "Ho Chi Minh Ville",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc308e"
+      }
+    },
+    {
+      "text": "Da Nang",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc308f"
+      }
+    },
+    {
+      "text": "Hai Phong",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3090"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc30a0"
+  },
+  "question": "Quelle est la capitale de la Nouvelle-Zélande?",
+  "answers": [
+    {
+      "text": "Wellington",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc30a1"
+      }
+    },
+    {
+      "text": "Auckland",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30a2"
+      }
+    },
+    {
+      "text": "Christchurch",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30a3"
+      }
+    },
+    {
+      "text": "Hamilton",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30a4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc30a5"
+  },
+  "question": "Quel est le pays le plus peuplé de l'Union européenne?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc30a6"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30a7"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30a8"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30a9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc30aa"
+  },
+  "question": "Quelle est la plus grande ville du Brésil?",
+  "answers": [
+    {
+      "text": "São Paulo",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc30ab"
+      }
+    },
+    {
+      "text": "Rio de Janeiro",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30ac"
+      }
+    },
+    {
+      "text": "Brasília",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30ad"
+      }
+    },
+    {
+      "text": "Salvador",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc30ae"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc305a"
+  },
+  "question": "Quelle est la capitale de l'Afghanistan?",
+  "answers": [
+    {
+      "text": "Kaboul",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc305b"
+      }
+    },
+    {
+      "text": "Kandahar",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc305c"
+      }
+    },
+    {
+      "text": "Herat",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc305d"
+      }
+    },
+    {
+      "text": "Mazar-i-Sharif",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc305e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3078"
+  },
+  "question": "Quelle est la capitale du Chili?",
+  "answers": [
+    {
+      "text": "Santiago",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3079"
+      }
+    },
+    {
+      "text": "Valparaiso",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc307a"
+      }
+    },
+    {
+      "text": "Concepción",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc307b"
+      }
+    },
+    {
+      "text": "La Serena",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc307c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "679e40146794227f64cc3091"
+  },
+  "question": "Quel est le plus grand lac en Amérique du Nord?",
+  "answers": [
+    {
+      "text": "Lac Supérieur",
+      "correct": true,
+      "_id": {
+        "$oid": "679e40146794227f64cc3092"
+      }
+    },
+    {
+      "text": "Lac Michigan",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3093"
+      }
+    },
+    {
+      "text": "Lac Huron",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3094"
+      }
+    },
+    {
+      "text": "Lac Érié",
+      "correct": false,
+      "_id": {
+        "$oid": "679e40146794227f64cc3095"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3adf"
+  },
+  "question": "Quelle île méditerranéenne est divisée entre deux pays ?",
+  "answers": [
+    {
+      "text": "Chypre",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ae0"
+      }
+    },
+    {
+      "text": "Sicile",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ae1"
+      }
+    },
+    {
+      "text": "Crète",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ae2"
+      }
+    },
+    {
+      "text": "Sardaigne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ae3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3af8"
+  },
+  "question": "Quel est le lac le plus profond du monde ?",
+  "answers": [
+    {
+      "text": "Lac Baïkal",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3af9"
+      }
+    },
+    {
+      "text": "Lac Tanganyika",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3afa"
+      }
+    },
+    {
+      "text": "Lac Supérieur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3afb"
+      }
+    },
+    {
+      "text": "Lac Victoria",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3afc"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3b11"
+  },
+  "question": "Quel pays possède la plus grande partie de la forêt amazonienne ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b12"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b13"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b14"
+      }
+    },
+    {
+      "text": "Bolivie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b15"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3ada"
+  },
+  "question": "Quel est le plus grand État des États-Unis par superficie ?",
+  "answers": [
+    {
+      "text": "Alaska",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3adb"
+      }
+    },
+    {
+      "text": "Texas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3adc"
+      }
+    },
+    {
+      "text": "Californie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3add"
+      }
+    },
+    {
+      "text": "Montana",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ade"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3ae4"
+  },
+  "question": "Quelle est la deuxième plus grande barrière de corail du monde ?",
+  "answers": [
+    {
+      "text": "Barrière de corail du Belize",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ae5"
+      }
+    },
+    {
+      "text": "Grande Barrière de Corail",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ae6"
+      }
+    },
+    {
+      "text": "Récif de Nouvelle-Calédonie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ae7"
+      }
+    },
+    {
+      "text": "Atoll de Bikini",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ae8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3b02"
+  },
+  "question": "Quel est le plus long pont du monde ?",
+  "answers": [
+    {
+      "text": "Pont Danyang-Kunshan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b03"
+      }
+    },
+    {
+      "text": "Pont de la baie de Jiaozhou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b04"
+      }
+    },
+    {
+      "text": "Pont du détroit d'Akashi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b05"
+      }
+    },
+    {
+      "text": "Golden Gate Bridge",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b06"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3b07"
+  },
+  "question": "Quelle est la seule ville au monde située sur deux continents ?",
+  "answers": [
+    {
+      "text": "Istanbul",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b08"
+      }
+    },
+    {
+      "text": "Moscou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b09"
+      }
+    },
+    {
+      "text": "Tokyo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b0a"
+      }
+    },
+    {
+      "text": "Le Caire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b0b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3b1b"
+  },
+  "question": "Quel est le pays qui a le plus de lacs au monde ?",
+  "answers": [
+    {
+      "text": "Canada",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b1c"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b1d"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b1e"
+      }
+    },
+    {
+      "text": "Finlande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b1f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3ac6"
+  },
+  "question": "Quelle est la mer la plus profonde du monde ?",
+  "answers": [
+    {
+      "text": "Mer des Philippines",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ac7"
+      }
+    },
+    {
+      "text": "Mer de Chine Méridionale",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ac8"
+      }
+    },
+    {
+      "text": "Mer de Béring",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ac9"
+      }
+    },
+    {
+      "text": "Mer Méditerranée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3aca"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3acb"
+  },
+  "question": "Quelle ville est la capitale la plus haute du monde en altitude ?",
+  "answers": [
+    {
+      "text": "La Paz",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3acc"
+      }
+    },
+    {
+      "text": "Quito",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3acd"
+      }
+    },
+    {
+      "text": "Katmandou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ace"
+      }
+    },
+    {
+      "text": "Bogotá",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3acf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3ad0"
+  },
+  "question": "Quel pays possède le plus grand nombre de fuseaux horaires ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ad1"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ad2"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ad3"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ad4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3ae9"
+  },
+  "question": "Quel est le pays d'Amérique du Sud où l'on parle le néerlandais ?",
+  "answers": [
+    {
+      "text": "Suriname",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3aea"
+      }
+    },
+    {
+      "text": "Guyana",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3aeb"
+      }
+    },
+    {
+      "text": "Venezuela",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3aec"
+      }
+    },
+    {
+      "text": "Équateur",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3aed"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3aee"
+  },
+  "question": "Quel pays africain a été le dernier à obtenir son indépendance ?",
+  "answers": [
+    {
+      "text": "Soudan du Sud",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3aef"
+      }
+    },
+    {
+      "text": "Érythrée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3af0"
+      }
+    },
+    {
+      "text": "Namibie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3af1"
+      }
+    },
+    {
+      "text": "Angola",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3af2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3af3"
+  },
+  "question": "Quelle est la seule île au monde divisée entre trois pays ?",
+  "answers": [
+    {
+      "text": "Bornéo",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3af4"
+      }
+    },
+    {
+      "text": "Nouvelle-Guinée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3af5"
+      }
+    },
+    {
+      "text": "Timor",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3af6"
+      }
+    },
+    {
+      "text": "Sulawesi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3af7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3b20"
+  },
+  "question": "Quel est le plus grand delta fluvial du monde ?",
+  "answers": [
+    {
+      "text": "Delta du Gange",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b21"
+      }
+    },
+    {
+      "text": "Delta du Nil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b22"
+      }
+    },
+    {
+      "text": "Delta du Mississippi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b23"
+      }
+    },
+    {
+      "text": "Delta du Mékong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b24"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3ac1"
+  },
+  "question": "Quel pays d'Afrique est entièrement enclavé et possède la plus grande population ?",
+  "answers": [
+    {
+      "text": "Éthiopie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ac2"
+      }
+    },
+    {
+      "text": "Mali",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ac3"
+      }
+    },
+    {
+      "text": "Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ac4"
+      }
+    },
+    {
+      "text": "Niger",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ac5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3ad5"
+  },
+  "question": "Quelle est la capitale du Bhoutan ?",
+  "answers": [
+    {
+      "text": "Thimphou",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ad6"
+      }
+    },
+    {
+      "text": "Kathmandu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ad7"
+      }
+    },
+    {
+      "text": "Dacca",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ad8"
+      }
+    },
+    {
+      "text": "Lhassa",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3ad9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3afd"
+  },
+  "question": "Quel est le pays le plus montagneux d'Europe ?",
+  "answers": [
+    {
+      "text": "Suisse",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3afe"
+      }
+    },
+    {
+      "text": "Autriche",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3aff"
+      }
+    },
+    {
+      "text": "Norvège",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b00"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b01"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3b0c"
+  },
+  "question": "Dans quel pays trouve-t-on le plus grand nombre de volcans actifs ?",
+  "answers": [
+    {
+      "text": "Indonésie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b0d"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b0e"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b0f"
+      }
+    },
+    {
+      "text": "Islande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b10"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a927b6a00ea24d800a3b16"
+  },
+  "question": "Quelle est la seule rivière au monde qui change de direction deux fois par an ?",
+  "answers": [
+    {
+      "text": "Rivière Amazonas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b17"
+      }
+    },
+    {
+      "text": "Rivière Congo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b18"
+      }
+    },
+    {
+      "text": "Rivière Orénoque",
+      "correct": true,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b19"
+      }
+    },
+    {
+      "text": "Rivière Niger",
+      "correct": false,
+      "_id": {
+        "$oid": "67a927b6a00ea24d800a3b1a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12fc"
+  },
+  "question": "Quel est le plus grand État d’Inde en superficie ?",
+  "answers": [
+    {
+      "text": "Rajasthan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12fd"
+      }
+    },
+    {
+      "text": "Maharashtra",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12fe"
+      }
+    },
+    {
+      "text": "Uttar Pradesh",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12ff"
+      }
+    },
+    {
+      "text": "Madhya Pradesh",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1300"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e1301"
+  },
+  "question": "Quel est le seul pays d’Amérique du Sud à avoir une frontière avec la France ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e1302"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1303"
+      }
+    },
+    {
+      "text": "Venezuela",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1304"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1305"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e1324"
+  },
+  "question": "Quel est le pays le plus au nord de l’Europe ?",
+  "answers": [
+    {
+      "text": "Norvège",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e1325"
+      }
+    },
+    {
+      "text": "Suède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1326"
+      }
+    },
+    {
+      "text": "Islande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1327"
+      }
+    },
+    {
+      "text": "Finlande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1328"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e132e"
+  },
+  "question": "Quel pays possède le plus grand nombre d’îles ?",
+  "answers": [
+    {
+      "text": "Suède",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e132f"
+      }
+    },
+    {
+      "text": "Philippines",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1330"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1331"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1332"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12d4"
+  },
+  "question": "Quelle est la plus grande mer fermée du monde ?",
+  "answers": [
+    {
+      "text": "Mer Caspienne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12d5"
+      }
+    },
+    {
+      "text": "Mer Noire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12d6"
+      }
+    },
+    {
+      "text": "Mer d’Aral",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12d7"
+      }
+    },
+    {
+      "text": "Mer Baltique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12d8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e1315"
+  },
+  "question": "Quel pays d’Afrique a le plus de frontières avec d’autres pays ?",
+  "answers": [
+    {
+      "text": "République Démocratique du Congo",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e1316"
+      }
+    },
+    {
+      "text": "Nigeria",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1317"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1318"
+      }
+    },
+    {
+      "text": "Tanzanie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1319"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e131f"
+  },
+  "question": "Quel est le plus grand lac salé du monde ?",
+  "answers": [
+    {
+      "text": "Mer Caspienne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e1320"
+      }
+    },
+    {
+      "text": "Grand Lac Salé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1321"
+      }
+    },
+    {
+      "text": "Lac Eyre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1322"
+      }
+    },
+    {
+      "text": "Lac Poopó",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1323"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12cf"
+  },
+  "question": "Quel est le plus grand glacier du monde ?",
+  "answers": [
+    {
+      "text": "Glacier Lambert",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12d0"
+      }
+    },
+    {
+      "text": "Glacier Jakobshavn",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12d1"
+      }
+    },
+    {
+      "text": "Glacier Perito Moreno",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12d2"
+      }
+    },
+    {
+      "text": "Glacier de l’Aletsch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12d3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12de"
+  },
+  "question": "Quelle est la capitale la plus septentrionale du monde ?",
+  "answers": [
+    {
+      "text": "Reykjavik",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12df"
+      }
+    },
+    {
+      "text": "Oslo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12e0"
+      }
+    },
+    {
+      "text": "Helsinki",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12e1"
+      }
+    },
+    {
+      "text": "Moscou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12e2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12e3"
+  },
+  "question": "Quelle est la plus grande île d’Afrique ?",
+  "answers": [
+    {
+      "text": "Madagascar",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12e4"
+      }
+    },
+    {
+      "text": "Zanzibar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12e5"
+      }
+    },
+    {
+      "text": "Sao Tomé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12e6"
+      }
+    },
+    {
+      "text": "Île de Bioko",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12e7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12ed"
+  },
+  "question": "Quel est le plus long tunnel ferroviaire du monde ?",
+  "answers": [
+    {
+      "text": "Tunnel du Saint-Gothard",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12ee"
+      }
+    },
+    {
+      "text": "Tunnel sous la Manche",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12ef"
+      }
+    },
+    {
+      "text": "Seikan Tunnel",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12f0"
+      }
+    },
+    {
+      "text": "Tunnel du Simplon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12f1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12f2"
+  },
+  "question": "Quel est le pays qui compte le plus de pyramides au monde ?",
+  "answers": [
+    {
+      "text": "Soudan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12f3"
+      }
+    },
+    {
+      "text": "Égypte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12f4"
+      }
+    },
+    {
+      "text": "Mexique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12f5"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12f6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12f7"
+  },
+  "question": "Quelle est la plus grande péninsule du monde ?",
+  "answers": [
+    {
+      "text": "Péninsule Arabique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12f8"
+      }
+    },
+    {
+      "text": "Péninsule du Labrador",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12f9"
+      }
+    },
+    {
+      "text": "Péninsule de Corée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12fa"
+      }
+    },
+    {
+      "text": "Péninsule de Scandinavie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12fb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e130b"
+  },
+  "question": "Quel est le point le plus bas sur terre en dessous du niveau de la mer ?",
+  "answers": [
+    {
+      "text": "Mer Morte",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e130c"
+      }
+    },
+    {
+      "text": "Vallée de la Mort",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e130d"
+      }
+    },
+    {
+      "text": "Lac Assal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e130e"
+      }
+    },
+    {
+      "text": "Grand Rift",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e130f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e131a"
+  },
+  "question": "Quelle est la seule capitale du monde à toucher deux continents ?",
+  "answers": [
+    {
+      "text": "Ankara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e131b"
+      }
+    },
+    {
+      "text": "Istanbul",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e131c"
+      }
+    },
+    {
+      "text": "Moscou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e131d"
+      }
+    },
+    {
+      "text": "Tbilissi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e131e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e1329"
+  },
+  "question": "Quel est le seul endroit sur Terre où quatre pays se rejoignent à un même point ?",
+  "answers": [
+    {
+      "text": "Point des Quatre Frontières en Afrique (Botswana, Namibie, Zambie, Zimbabwe)",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e132a"
+      }
+    },
+    {
+      "text": "Triple frontière en Amérique du Sud (Brésil, Paraguay, Argentine)",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e132b"
+      }
+    },
+    {
+      "text": "Les Trois Frontières en Europe (Allemagne, France, Luxembourg)",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e132c"
+      }
+    },
+    {
+      "text": "Triangle d’or en Asie (Thaïlande, Laos, Myanmar)",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e132d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12d9"
+  },
+  "question": "Quel pays possède la plus grande réserve d’eau douce au monde ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12da"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12db"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12dc"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12dd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e12e8"
+  },
+  "question": "Quel est le seul pays traversé par l’équateur et le tropique du Capricorne ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e12e9"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12ea"
+      }
+    },
+    {
+      "text": "Congo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12eb"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e12ec"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e1306"
+  },
+  "question": "Quelle est la seule mer qui ne possède pas de côtes ?",
+  "answers": [
+    {
+      "text": "Mer des Sargasses",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e1307"
+      }
+    },
+    {
+      "text": "Mer Rouge",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1308"
+      }
+    },
+    {
+      "text": "Mer Baltique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1309"
+      }
+    },
+    {
+      "text": "Mer de Corail",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e130a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928056a622966c63e1310"
+  },
+  "question": "Quel est le plus grand volcan actif d’Europe ?",
+  "answers": [
+    {
+      "text": "Etna",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928056a622966c63e1311"
+      }
+    },
+    {
+      "text": "Vésuve",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1312"
+      }
+    },
+    {
+      "text": "Stromboli",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1313"
+      }
+    },
+    {
+      "text": "Teide",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928056a622966c63e1314"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f33"
+  },
+  "question": "Quel est le plus grand glacier du monde ?",
+  "answers": [
+    {
+      "text": "Glacier Lambert",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f34"
+      }
+    },
+    {
+      "text": "Glacier Jakobshavn",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f35"
+      }
+    },
+    {
+      "text": "Glacier Perito Moreno",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f36"
+      }
+    },
+    {
+      "text": "Glacier de l’Aletsch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f37"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f38"
+  },
+  "question": "Quelle est la plus grande mer fermée du monde ?",
+  "answers": [
+    {
+      "text": "Mer Caspienne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f39"
+      }
+    },
+    {
+      "text": "Mer Noire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f3a"
+      }
+    },
+    {
+      "text": "Mer d’Aral",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f3b"
+      }
+    },
+    {
+      "text": "Mer Baltique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f3c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f4c"
+  },
+  "question": "Quel est le seul pays traversé par l’équateur et le tropique du Capricorne ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f4d"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f4e"
+      }
+    },
+    {
+      "text": "Congo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f4f"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f50"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f56"
+  },
+  "question": "Quel est le pays qui compte le plus de pyramides au monde ?",
+  "answers": [
+    {
+      "text": "Soudan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f57"
+      }
+    },
+    {
+      "text": "Égypte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f58"
+      }
+    },
+    {
+      "text": "Mexique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f59"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f5a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f88"
+  },
+  "question": "Quel est le pays le plus au nord de l’Europe ?",
+  "answers": [
+    {
+      "text": "Norvège",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f89"
+      }
+    },
+    {
+      "text": "Suède",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f8a"
+      }
+    },
+    {
+      "text": "Islande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f8b"
+      }
+    },
+    {
+      "text": "Finlande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f8c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f47"
+  },
+  "question": "Quelle est la plus grande île d’Afrique ?",
+  "answers": [
+    {
+      "text": "Madagascar",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f48"
+      }
+    },
+    {
+      "text": "Zanzibar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f49"
+      }
+    },
+    {
+      "text": "Sao Tomé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f4a"
+      }
+    },
+    {
+      "text": "Île de Bioko",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f4b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f60"
+  },
+  "question": "Quel est le plus grand État d’Inde en superficie ?",
+  "answers": [
+    {
+      "text": "Rajasthan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f61"
+      }
+    },
+    {
+      "text": "Maharashtra",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f62"
+      }
+    },
+    {
+      "text": "Uttar Pradesh",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f63"
+      }
+    },
+    {
+      "text": "Madhya Pradesh",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f64"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f79"
+  },
+  "question": "Quel pays d’Afrique a le plus de frontières avec d’autres pays ?",
+  "answers": [
+    {
+      "text": "République Démocratique du Congo",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f7a"
+      }
+    },
+    {
+      "text": "Nigeria",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f7b"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f7c"
+      }
+    },
+    {
+      "text": "Tanzanie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f7d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f7e"
+  },
+  "question": "Quelle est la seule capitale du monde à toucher deux continents ?",
+  "answers": [
+    {
+      "text": "Ankara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f7f"
+      }
+    },
+    {
+      "text": "Istanbul",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f80"
+      }
+    },
+    {
+      "text": "Moscou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f81"
+      }
+    },
+    {
+      "text": "Tbilissi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f82"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f8d"
+  },
+  "question": "Quel est le seul endroit sur Terre où quatre pays se rejoignent à un même point ?",
+  "answers": [
+    {
+      "text": "Point des Quatre Frontières en Afrique (Botswana, Namibie, Zambie, Zimbabwe)",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f8e"
+      }
+    },
+    {
+      "text": "Triple frontière en Amérique du Sud (Brésil, Paraguay, Argentine)",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f8f"
+      }
+    },
+    {
+      "text": "Les Trois Frontières en Europe (Allemagne, France, Luxembourg)",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f90"
+      }
+    },
+    {
+      "text": "Triangle d’or en Asie (Thaïlande, Laos, Myanmar)",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f91"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f92"
+  },
+  "question": "Quel pays possède le plus grand nombre d’îles ?",
+  "answers": [
+    {
+      "text": "Suède",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f93"
+      }
+    },
+    {
+      "text": "Philippines",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f94"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f95"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f96"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f3d"
+  },
+  "question": "Quel pays possède la plus grande réserve d’eau douce au monde ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f3e"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f3f"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f40"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f41"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f42"
+  },
+  "question": "Quelle est la capitale la plus septentrionale du monde ?",
+  "answers": [
+    {
+      "text": "Reykjavik",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f43"
+      }
+    },
+    {
+      "text": "Oslo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f44"
+      }
+    },
+    {
+      "text": "Helsinki",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f45"
+      }
+    },
+    {
+      "text": "Moscou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f46"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f5b"
+  },
+  "question": "Quelle est la plus grande péninsule du monde ?",
+  "answers": [
+    {
+      "text": "Péninsule Arabique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f5c"
+      }
+    },
+    {
+      "text": "Péninsule du Labrador",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f5d"
+      }
+    },
+    {
+      "text": "Péninsule de Corée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f5e"
+      }
+    },
+    {
+      "text": "Péninsule de Scandinavie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f5f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f65"
+  },
+  "question": "Quel est le seul pays d’Amérique du Sud à avoir une frontière avec la France ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f66"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f67"
+      }
+    },
+    {
+      "text": "Venezuela",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f68"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f69"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f6a"
+  },
+  "question": "Quelle est la seule mer qui ne possède pas de côtes ?",
+  "answers": [
+    {
+      "text": "Mer des Sargasses",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f6b"
+      }
+    },
+    {
+      "text": "Mer Rouge",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f6c"
+      }
+    },
+    {
+      "text": "Mer Baltique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f6d"
+      }
+    },
+    {
+      "text": "Mer de Corail",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f6e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f74"
+  },
+  "question": "Quel est le plus grand volcan actif d’Europe ?",
+  "answers": [
+    {
+      "text": "Etna",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f75"
+      }
+    },
+    {
+      "text": "Vésuve",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f76"
+      }
+    },
+    {
+      "text": "Stromboli",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f77"
+      }
+    },
+    {
+      "text": "Teide",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f78"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f83"
+  },
+  "question": "Quel est le plus grand lac salé du monde ?",
+  "answers": [
+    {
+      "text": "Mer Caspienne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f84"
+      }
+    },
+    {
+      "text": "Grand Lac Salé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f85"
+      }
+    },
+    {
+      "text": "Lac Eyre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f86"
+      }
+    },
+    {
+      "text": "Lac Poopó",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f87"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f51"
+  },
+  "question": "Quel est le plus long tunnel ferroviaire du monde ?",
+  "answers": [
+    {
+      "text": "Tunnel du Saint-Gothard",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f52"
+      }
+    },
+    {
+      "text": "Tunnel sous la Manche",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f53"
+      }
+    },
+    {
+      "text": "Seikan Tunnel",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f54"
+      }
+    },
+    {
+      "text": "Tunnel du Simplon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f55"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a92851f837506ad7543f6f"
+  },
+  "question": "Quel est le point le plus bas sur terre en dessous du niveau de la mer ?",
+  "answers": [
+    {
+      "text": "Mer Morte",
+      "correct": true,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f70"
+      }
+    },
+    {
+      "text": "Vallée de la Mort",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f71"
+      }
+    },
+    {
+      "text": "Lac Assal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f72"
+      }
+    },
+    {
+      "text": "Grand Rift",
+      "correct": false,
+      "_id": {
+        "$oid": "67a92851f837506ad7543f73"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f163"
+  },
+  "question": "Quel est le plus grand lac d'Amérique du Nord par volume d'eau ?",
+  "answers": [
+    {
+      "text": "Lac Supérieur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f164"
+      }
+    },
+    {
+      "text": "Lac Michigan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f165"
+      }
+    },
+    {
+      "text": "Lac Huron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f166"
+      }
+    },
+    {
+      "text": "Lac Ontario",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f167"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f177"
+  },
+  "question": "Quelle est la capitale de la Mongolie ?",
+  "answers": [
+    {
+      "text": "Oulan-Bator",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f178"
+      }
+    },
+    {
+      "text": "Almaty",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f179"
+      }
+    },
+    {
+      "text": "Astana",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f17a"
+      }
+    },
+    {
+      "text": "Tachkent",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f17b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f190"
+  },
+  "question": "Quel pays possède la ville la plus méridionale du monde ?",
+  "answers": [
+    {
+      "text": "Chili",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f191"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f192"
+      }
+    },
+    {
+      "text": "Nouvelle-Zélande",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f193"
+      }
+    },
+    {
+      "text": "Afrique du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f194"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f154"
+  },
+  "question": "Quel est le seul pays d'Amérique du Sud qui a une côte sur l'océan Pacifique et l'Atlantique ?",
+  "answers": [
+    {
+      "text": "Colombie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f155"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f156"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f157"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f158"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f159"
+  },
+  "question": "Quel pays européen possède le plus grand nombre de volcans actifs ?",
+  "answers": [
+    {
+      "text": "Islande",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f15a"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f15b"
+      }
+    },
+    {
+      "text": "Grèce",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f15c"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f15d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f15e"
+  },
+  "question": "Quel est le seul continent sans fleuve permanent ?",
+  "answers": [
+    {
+      "text": "Antarctique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f15f"
+      }
+    },
+    {
+      "text": "Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f160"
+      }
+    },
+    {
+      "text": "Europe",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f161"
+      }
+    },
+    {
+      "text": "Amérique du Nord",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f162"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f168"
+  },
+  "question": "Quel est le plus long fleuve de France ?",
+  "answers": [
+    {
+      "text": "Loire",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f169"
+      }
+    },
+    {
+      "text": "Seine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f16a"
+      }
+    },
+    {
+      "text": "Rhône",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f16b"
+      }
+    },
+    {
+      "text": "Garonne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f16c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f181"
+  },
+  "question": "Quel pays a le plus de fuseaux horaires en tenant compte de ses territoires d’outre-mer ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f182"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f183"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f184"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f185"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f18b"
+  },
+  "question": "Quel est le seul pays au monde dont le nom commence par 'O' ?",
+  "answers": [
+    {
+      "text": "Oman",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f18c"
+      }
+    },
+    {
+      "text": "Ouganda",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f18d"
+      }
+    },
+    {
+      "text": "Ouzbékistan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f18e"
+      }
+    },
+    {
+      "text": "Océanie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f18f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f19a"
+  },
+  "question": "Quel pays africain est surnommé 'le berceau de l'humanité' ?",
+  "answers": [
+    {
+      "text": "Éthiopie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f19b"
+      }
+    },
+    {
+      "text": "Kenya",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f19c"
+      }
+    },
+    {
+      "text": "Afrique du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f19d"
+      }
+    },
+    {
+      "text": "Tanzanie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f19e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f19f"
+  },
+  "question": "Quel est le plus grand lac d'Amérique du Sud ?",
+  "answers": [
+    {
+      "text": "Lac Titicaca",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1a0"
+      }
+    },
+    {
+      "text": "Lac Maracaibo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1a1"
+      }
+    },
+    {
+      "text": "Lac Poopó",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1a2"
+      }
+    },
+    {
+      "text": "Lac Argentino",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1a3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f1b3"
+  },
+  "question": "Quelle ville a été construite sur sept collines, comme Rome ?",
+  "answers": [
+    {
+      "text": "Lisbonne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1b4"
+      }
+    },
+    {
+      "text": "Athènes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1b5"
+      }
+    },
+    {
+      "text": "Istanbul",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1b6"
+      }
+    },
+    {
+      "text": "Paris",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1b7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f172"
+  },
+  "question": "Quel est le plus grand État du Canada par superficie ?",
+  "answers": [
+    {
+      "text": "Nunavut",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f173"
+      }
+    },
+    {
+      "text": "Québec",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f174"
+      }
+    },
+    {
+      "text": "Ontario",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f175"
+      }
+    },
+    {
+      "text": "Colombie-Britannique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f176"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f17c"
+  },
+  "question": "Quel pays possède la plus grande barrière de corail ?",
+  "answers": [
+    {
+      "text": "Australie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f17d"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f17e"
+      }
+    },
+    {
+      "text": "Mexique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f17f"
+      }
+    },
+    {
+      "text": "Philippines",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f180"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f186"
+  },
+  "question": "Quelle est la seule capitale au monde qui commence par la lettre 'Z' ?",
+  "answers": [
+    {
+      "text": "Zagreb",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f187"
+      }
+    },
+    {
+      "text": "Zurich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f188"
+      }
+    },
+    {
+      "text": "Zanzibar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f189"
+      }
+    },
+    {
+      "text": "Zamboanga",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f18a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f195"
+  },
+  "question": "Quel est le point le plus profond de l'océan ?",
+  "answers": [
+    {
+      "text": "Fosse des Mariannes",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f196"
+      }
+    },
+    {
+      "text": "Fosse des Kermadec",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f197"
+      }
+    },
+    {
+      "text": "Fosse de Porto Rico",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f198"
+      }
+    },
+    {
+      "text": "Fosse de Java",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f199"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f1a9"
+  },
+  "question": "Quelle est la plus grande ville d’Afrique en population ?",
+  "answers": [
+    {
+      "text": "Lagos",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1aa"
+      }
+    },
+    {
+      "text": "Le Caire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1ab"
+      }
+    },
+    {
+      "text": "Kinshasa",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1ac"
+      }
+    },
+    {
+      "text": "Johannesburg",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1ad"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f16d"
+  },
+  "question": "Quel est le pays le plus densément peuplé au monde ?",
+  "answers": [
+    {
+      "text": "Monaco",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f16e"
+      }
+    },
+    {
+      "text": "Singapour",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f16f"
+      }
+    },
+    {
+      "text": "Bangladesh",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f170"
+      }
+    },
+    {
+      "text": "Malte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f171"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f1a4"
+  },
+  "question": "Quel est le seul pays d'Asie à posséder des côtes sur trois océans ?",
+  "answers": [
+    {
+      "text": "Russie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1a5"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1a6"
+      }
+    },
+    {
+      "text": "Inde",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1a7"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1a8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a9288f51042d03f182f1ae"
+  },
+  "question": "Quel pays possède la plus longue ligne de métro du monde ?",
+  "answers": [
+    {
+      "text": "Chine",
+      "correct": true,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1af"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1b0"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1b1"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a9288f51042d03f182f1b2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3dc7"
+  },
+  "question": "Quelle ville est la plus méridionale du monde ?",
+  "answers": [
+    {
+      "text": "Puerto Toro",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dc8"
+      }
+    },
+    {
+      "text": "Ushuaïa",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dc9"
+      }
+    },
+    {
+      "text": "Punta Arenas",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dca"
+      }
+    },
+    {
+      "text": "Stanley",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dcb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3ddb"
+  },
+  "question": "Quelle est la plus grande île du Japon ?",
+  "answers": [
+    {
+      "text": "Honshū",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3ddc"
+      }
+    },
+    {
+      "text": "Hokkaidō",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3ddd"
+      }
+    },
+    {
+      "text": "Shikoku",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dde"
+      }
+    },
+    {
+      "text": "Kyūshū",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3ddf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3dea"
+  },
+  "question": "Quel pays possède la plus longue barrière côtière ?",
+  "answers": [
+    {
+      "text": "Canada",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3deb"
+      }
+    },
+    {
+      "text": "Australie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dec"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3ded"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dee"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3df4"
+  },
+  "question": "Quel est le plus grand désert d’Amérique du Sud ?",
+  "answers": [
+    {
+      "text": "Désert de Patagonie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3df5"
+      }
+    },
+    {
+      "text": "Désert d’Atacama",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3df6"
+      }
+    },
+    {
+      "text": "Désert du Sechura",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3df7"
+      }
+    },
+    {
+      "text": "Désert de Monte",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3df8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3dbd"
+  },
+  "question": "Quel pays est traversé par le plus grand nombre de rivières ?",
+  "answers": [
+    {
+      "text": "Russie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dbe"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dbf"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dc0"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dc1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3dcc"
+  },
+  "question": "Quel est le plus grand lac de l’Afrique de l’Ouest ?",
+  "answers": [
+    {
+      "text": "Lac Volta",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dcd"
+      }
+    },
+    {
+      "text": "Lac Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dce"
+      }
+    },
+    {
+      "text": "Lac Tanganyika",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dcf"
+      }
+    },
+    {
+      "text": "Lac Victoria",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dd0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3dd1"
+  },
+  "question": "Quelle est la seule mer du monde dont le niveau monte naturellement ?",
+  "answers": [
+    {
+      "text": "Mer Morte",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dd2"
+      }
+    },
+    {
+      "text": "Mer Noire",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dd3"
+      }
+    },
+    {
+      "text": "Mer de Chine méridionale",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dd4"
+      }
+    },
+    {
+      "text": "Mer Adriatique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dd5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3dd6"
+  },
+  "question": "Quel est le plus long fleuve du Canada ?",
+  "answers": [
+    {
+      "text": "Fleuve Mackenzie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dd7"
+      }
+    },
+    {
+      "text": "Fleuve Saint-Laurent",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dd8"
+      }
+    },
+    {
+      "text": "Rivière Saskatchewan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dd9"
+      }
+    },
+    {
+      "text": "Rivière Yukon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dda"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3def"
+  },
+  "question": "Quelle est la capitale la plus à l’est d’Europe ?",
+  "answers": [
+    {
+      "text": "Moscou",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3df0"
+      }
+    },
+    {
+      "text": "Kiev",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3df1"
+      }
+    },
+    {
+      "text": "Varsovie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3df2"
+      }
+    },
+    {
+      "text": "Bucarest",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3df3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3e17"
+  },
+  "question": "Quel pays possède le plus grand nombre de montagnes ?",
+  "answers": [
+    {
+      "text": "Bhoutan",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e18"
+      }
+    },
+    {
+      "text": "Népal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e19"
+      }
+    },
+    {
+      "text": "Suisse",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e1a"
+      }
+    },
+    {
+      "text": "Tadjikistan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e1b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3dc2"
+  },
+  "question": "Quel pays est entièrement situé dans l’hémisphère sud ?",
+  "answers": [
+    {
+      "text": "Nouvelle-Zélande",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dc3"
+      }
+    },
+    {
+      "text": "Mexique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dc4"
+      }
+    },
+    {
+      "text": "Malaisie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dc5"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dc6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3de0"
+  },
+  "question": "Quel est le pays européen avec le plus de frontières terrestres ?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3de1"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3de2"
+      }
+    },
+    {
+      "text": "Russie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3de3"
+      }
+    },
+    {
+      "text": "Suisse",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3de4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3df9"
+  },
+  "question": "Quel est le plus haut sommet de l’Europe de l’Ouest ?",
+  "answers": [
+    {
+      "text": "Mont Blanc",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dfa"
+      }
+    },
+    {
+      "text": "Mont Elbrouz",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dfb"
+      }
+    },
+    {
+      "text": "Pico Aneto",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dfc"
+      }
+    },
+    {
+      "text": "Matterhorn",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dfd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3e03"
+  },
+  "question": "Quel pays possède le plus d’îles au monde ?",
+  "answers": [
+    {
+      "text": "Suède",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e04"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e05"
+      }
+    },
+    {
+      "text": "Norvège",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e06"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e07"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3e08"
+  },
+  "question": "Quel est le plus haut sommet d’Amérique centrale ?",
+  "answers": [
+    {
+      "text": "Tajumulco",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e09"
+      }
+    },
+    {
+      "text": "Volcan Arenal",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e0a"
+      }
+    },
+    {
+      "text": "Mont Chirripó",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e0b"
+      }
+    },
+    {
+      "text": "Volcan Concepción",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e0c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3e1c"
+  },
+  "question": "Quelle rivière est surnommée le 'Fleuve Jaune' ?",
+  "answers": [
+    {
+      "text": "Huang He",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e1d"
+      }
+    },
+    {
+      "text": "Yangtsé",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e1e"
+      }
+    },
+    {
+      "text": "Mékong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e1f"
+      }
+    },
+    {
+      "text": "Indus",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e20"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3de5"
+  },
+  "question": "Quelle ville est considérée comme la plus ancienne ville habitée en continu ?",
+  "answers": [
+    {
+      "text": "Damas",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3de6"
+      }
+    },
+    {
+      "text": "Athènes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3de7"
+      }
+    },
+    {
+      "text": "Jéricho",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3de8"
+      }
+    },
+    {
+      "text": "Byblos",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3de9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3dfe"
+  },
+  "question": "Quel pays est le plus grand producteur de café au monde ?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3dff"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e00"
+      }
+    },
+    {
+      "text": "Vietnam",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e01"
+      }
+    },
+    {
+      "text": "Éthiopie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e02"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3e0d"
+  },
+  "question": "Quel pays a la plus grande population urbaine en pourcentage ?",
+  "answers": [
+    {
+      "text": "Singapour",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e0e"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e0f"
+      }
+    },
+    {
+      "text": "Belgique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e10"
+      }
+    },
+    {
+      "text": "Émirats Arabes Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e11"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a928c6ea6ae52f24ed3e12"
+  },
+  "question": "Quelle ville est surnommée 'la ville éternelle' ?",
+  "answers": [
+    {
+      "text": "Rome",
+      "correct": true,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e13"
+      }
+    },
+    {
+      "text": "Athènes",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e14"
+      }
+    },
+    {
+      "text": "Istanbul",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e15"
+      }
+    },
+    {
+      "text": "Paris",
+      "correct": false,
+      "_id": {
+        "$oid": "67a928c6ea6ae52f24ed3e16"
+      }
+    }
+  ],
+  "__v": 0
+}]

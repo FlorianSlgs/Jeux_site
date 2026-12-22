@@ -1,0 +1,7844 @@
+[{
+  "_id": {
+    "$oid": "676d9421612d36044c17fcfa"
+  },
+  "question": "Quelle est la capitale de la France ?",
+  "answers": [
+    {
+      "text": "Paris",
+      "correct": true,
+      "_id": {
+        "$oid": "676d9421612d36044c17fcfb"
+      }
+    },
+    {
+      "text": "Marseille",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9421612d36044c17fcfc"
+      }
+    },
+    {
+      "text": "Lyon",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9421612d36044c17fcfd"
+      }
+    },
+    {
+      "text": "Bordeaux",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9421612d36044c17fcfe"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d9450612d36044c17fd00"
+  },
+  "question": "Quel pays est le plus grand du monde par sa superficie ?",
+  "answers": [
+    {
+      "text": "Russie",
+      "correct": true,
+      "_id": {
+        "$oid": "676d9450612d36044c17fd01"
+      }
+    },
+    {
+      "text": "Canada",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9450612d36044c17fd02"
+      }
+    },
+    {
+      "text": "États-Unis",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9450612d36044c17fd03"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9450612d36044c17fd04"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d947d612d36044c17fd06"
+  },
+  "question": "Dans quel océan se trouve Madagascar ?",
+  "answers": [
+    {
+      "text": "Océan Arctique",
+      "correct": false,
+      "_id": {
+        "$oid": "676d947d612d36044c17fd07"
+      }
+    },
+    {
+      "text": "Océan Atlantique",
+      "correct": false,
+      "_id": {
+        "$oid": "676d947d612d36044c17fd08"
+      }
+    },
+    {
+      "text": "Océan Pacifique",
+      "correct": false,
+      "_id": {
+        "$oid": "676d947d612d36044c17fd09"
+      }
+    },
+    {
+      "text": "Océan Indien",
+      "correct": true,
+      "_id": {
+        "$oid": "676d947d612d36044c17fd0a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d954c612d36044c17fd0c"
+  },
+  "question": "Quelle montagne est la plus haute du monde ?",
+  "answers": [
+    {
+      "text": "Mont Everest",
+      "correct": true,
+      "_id": {
+        "$oid": "676d954c612d36044c17fd0d"
+      }
+    },
+    {
+      "text": "Mont Kilimandjaro",
+      "correct": false,
+      "_id": {
+        "$oid": "676d954c612d36044c17fd0e"
+      }
+    },
+    {
+      "text": "Mont Blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "676d954c612d36044c17fd0f"
+      }
+    },
+    {
+      "text": "Mont Fuji",
+      "correct": false,
+      "_id": {
+        "$oid": "676d954c612d36044c17fd10"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d95c0612d36044c17fd12"
+  },
+  "question": "Dans quel pays se trouve la ville de Tokyo ?",
+  "answers": [
+    {
+      "text": "Corée du Sud",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95c0612d36044c17fd13"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95c0612d36044c17fd14"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": true,
+      "_id": {
+        "$oid": "676d95c0612d36044c17fd15"
+      }
+    },
+    {
+      "text": "Thaïlande",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95c0612d36044c17fd16"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d95e2612d36044c17fd18"
+  },
+  "question": "Qui a été le premier président des États-Unis ?",
+  "answers": [
+    {
+      "text": "Abraham Lincoln",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95e2612d36044c17fd19"
+      }
+    },
+    {
+      "text": "George Washington",
+      "correct": true,
+      "_id": {
+        "$oid": "676d95e2612d36044c17fd1a"
+      }
+    },
+    {
+      "text": "Thomas Jefferson",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95e2612d36044c17fd1b"
+      }
+    },
+    {
+      "text": "John Adams",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95e2612d36044c17fd1c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d95fe612d36044c17fd1e"
+  },
+  "question": "En quelle année la Révolution française a-t-elle commencé ?",
+  "answers": [
+    {
+      "text": "1804",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95fe612d36044c17fd1f"
+      }
+    },
+    {
+      "text": "1776",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95fe612d36044c17fd20"
+      }
+    },
+    {
+      "text": "1799",
+      "correct": false,
+      "_id": {
+        "$oid": "676d95fe612d36044c17fd21"
+      }
+    },
+    {
+      "text": "1789",
+      "correct": true,
+      "_id": {
+        "$oid": "676d95fe612d36044c17fd22"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d961e612d36044c17fd24"
+  },
+  "question": "Quel empereur français a été exilé sur l'île de Sainte-Hélène ?",
+  "answers": [
+    {
+      "text": "Napoléon Ier",
+      "correct": true,
+      "_id": {
+        "$oid": "676d961e612d36044c17fd25"
+      }
+    },
+    {
+      "text": "Louis XIV",
+      "correct": false,
+      "_id": {
+        "$oid": "676d961e612d36044c17fd26"
+      }
+    },
+    {
+      "text": "Charles de Gaulle",
+      "correct": false,
+      "_id": {
+        "$oid": "676d961e612d36044c17fd27"
+      }
+    },
+    {
+      "text": "Philippe Auguste",
+      "correct": false,
+      "_id": {
+        "$oid": "676d961e612d36044c17fd28"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d9662612d36044c17fd2a"
+  },
+  "question": "Quelle civilisation a construit les pyramides de Gizeh ?",
+  "answers": [
+    {
+      "text": "Les Mayas",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9662612d36044c17fd2b"
+      }
+    },
+    {
+      "text": "Les Égyptiens",
+      "correct": true,
+      "_id": {
+        "$oid": "676d9662612d36044c17fd2c"
+      }
+    },
+    {
+      "text": "Les Romains",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9662612d36044c17fd2d"
+      }
+    },
+    {
+      "text": "Les Grecs",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9662612d36044c17fd2e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d9690612d36044c17fd30"
+  },
+  "question": "Qui était le roi de France durant la Révolution française ?",
+  "answers": [
+    {
+      "text": "Louis XIII",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9690612d36044c17fd31"
+      }
+    },
+    {
+      "text": "Louis XIV",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9690612d36044c17fd32"
+      }
+    },
+    {
+      "text": "Louis XV",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9690612d36044c17fd33"
+      }
+    },
+    {
+      "text": "Louis XVI",
+      "correct": true,
+      "_id": {
+        "$oid": "676d9690612d36044c17fd34"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d96a9612d36044c17fd36"
+  },
+  "question": "Quel est le plus grand organe du corps humain ?",
+  "answers": [
+    {
+      "text": "Le foie",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96a9612d36044c17fd37"
+      }
+    },
+    {
+      "text": "La peau",
+      "correct": true,
+      "_id": {
+        "$oid": "676d96a9612d36044c17fd38"
+      }
+    },
+    {
+      "text": "Le cœur",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96a9612d36044c17fd39"
+      }
+    },
+    {
+      "text": "Le cerveau",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96a9612d36044c17fd3a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d96c3612d36044c17fd3c"
+  },
+  "question": "Combien de planètes composent notre système solaire ?",
+  "answers": [
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96c3612d36044c17fd3d"
+      }
+    },
+    {
+      "text": "7",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96c3612d36044c17fd3e"
+      }
+    },
+    {
+      "text": "8",
+      "correct": true,
+      "_id": {
+        "$oid": "676d96c3612d36044c17fd3f"
+      }
+    },
+    {
+      "text": "10",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96c3612d36044c17fd40"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d96db612d36044c17fd42"
+  },
+  "question": "Quel est l’animal terrestre le plus rapide ?",
+  "answers": [
+    {
+      "text": "Lion",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96db612d36044c17fd43"
+      }
+    },
+    {
+      "text": "Léopard",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96db612d36044c17fd44"
+      }
+    },
+    {
+      "text": "Cheval",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96db612d36044c17fd45"
+      }
+    },
+    {
+      "text": "Guépard",
+      "correct": true,
+      "_id": {
+        "$oid": "676d96db612d36044c17fd46"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d96fb612d36044c17fd48"
+  },
+  "question": "Quel gaz les plantes absorbent-elles pour réaliser la photosynthèse ?",
+  "answers": [
+    {
+      "text": "Oxygène",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96fb612d36044c17fd49"
+      }
+    },
+    {
+      "text": "Dioxyde de carbone",
+      "correct": true,
+      "_id": {
+        "$oid": "676d96fb612d36044c17fd4a"
+      }
+    },
+    {
+      "text": "Azote",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96fb612d36044c17fd4b"
+      }
+    },
+    {
+      "text": "Hydrogène",
+      "correct": false,
+      "_id": {
+        "$oid": "676d96fb612d36044c17fd4c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d9717612d36044c17fd4e"
+  },
+  "question": "Lequel de ces éléments est un métal ?",
+  "answers": [
+    {
+      "text": "L’azote",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9717612d36044c17fd4f"
+      }
+    },
+    {
+      "text": "L’argent",
+      "correct": true,
+      "_id": {
+        "$oid": "676d9717612d36044c17fd50"
+      }
+    },
+    {
+      "text": "Le chlorure",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9717612d36044c17fd51"
+      }
+    },
+    {
+      "text": "Le carbone",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9717612d36044c17fd52"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d9740612d36044c17fd54"
+  },
+  "question": "Quel est le plus grand désert du monde ?",
+  "answers": [
+    {
+      "text": "Le désert du Sahara",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9740612d36044c17fd55"
+      }
+    },
+    {
+      "text": "Le désert de Gobi",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9740612d36044c17fd56"
+      }
+    },
+    {
+      "text": "Le désert de Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9740612d36044c17fd57"
+      }
+    },
+    {
+      "text": "L'Antarctique",
+      "correct": true,
+      "_id": {
+        "$oid": "676d9740612d36044c17fd58"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d975e612d36044c17fd5a"
+  },
+  "question": "Quel est le plus grand mammifère terrestre ?",
+  "answers": [
+    {
+      "text": "Le rhinocéros blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "676d975e612d36044c17fd5b"
+      }
+    },
+    {
+      "text": "L'éléphant d'Afrique",
+      "correct": true,
+      "_id": {
+        "$oid": "676d975e612d36044c17fd5c"
+      }
+    },
+    {
+      "text": "La girafe",
+      "correct": false,
+      "_id": {
+        "$oid": "676d975e612d36044c17fd5d"
+      }
+    },
+    {
+      "text": "L'hippopotame",
+      "correct": false,
+      "_id": {
+        "$oid": "676d975e612d36044c17fd5e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d9775612d36044c17fd60"
+  },
+  "question": "En quelle année le premier iPhone a-t-il été lancé ?",
+  "answers": [
+    {
+      "text": "2005",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9775612d36044c17fd61"
+      }
+    },
+    {
+      "text": "2007",
+      "correct": true,
+      "_id": {
+        "$oid": "676d9775612d36044c17fd62"
+      }
+    },
+    {
+      "text": "2009",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9775612d36044c17fd63"
+      }
+    },
+    {
+      "text": "2010",
+      "correct": false,
+      "_id": {
+        "$oid": "676d9775612d36044c17fd64"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d97e0612d36044c17fd66"
+  },
+  "question": "Quelle planète est connue sous le nom de planète rouge ?",
+  "answers": [
+    {
+      "text": "Mars",
+      "correct": true,
+      "_id": {
+        "$oid": "676d97e0612d36044c17fd67"
+      }
+    },
+    {
+      "text": "Vénus",
+      "correct": false,
+      "_id": {
+        "$oid": "676d97e0612d36044c17fd68"
+      }
+    },
+    {
+      "text": "Jupiter",
+      "correct": false,
+      "_id": {
+        "$oid": "676d97e0612d36044c17fd69"
+      }
+    },
+    {
+      "text": "Saturne",
+      "correct": false,
+      "_id": {
+        "$oid": "676d97e0612d36044c17fd6a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676d980e612d36044c17fd6c"
+  },
+  "question": "Quel est le plus petit pays du monde en termes de superficie ?",
+  "answers": [
+    {
+      "text": "Vatican",
+      "correct": true,
+      "_id": {
+        "$oid": "676d980e612d36044c17fd6d"
+      }
+    },
+    {
+      "text": "Monaco",
+      "correct": false,
+      "_id": {
+        "$oid": "676d980e612d36044c17fd6e"
+      }
+    },
+    {
+      "text": "Saint-Marin",
+      "correct": false,
+      "_id": {
+        "$oid": "676d980e612d36044c17fd6f"
+      }
+    },
+    {
+      "text": "Liechtenstein",
+      "correct": false,
+      "_id": {
+        "$oid": "676d980e612d36044c17fd70"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676fedcf061685113e78d9d7"
+  },
+  "question": "Quelle est la capitale de l'Australie ?",
+  "answers": [
+    {
+      "text": "Sydney",
+      "correct": false,
+      "_id": {
+        "$oid": "676fedcf061685113e78d9d8"
+      }
+    },
+    {
+      "text": "Melbourne",
+      "correct": false,
+      "_id": {
+        "$oid": "676fedcf061685113e78d9d9"
+      }
+    },
+    {
+      "text": "Canberra",
+      "correct": true,
+      "_id": {
+        "$oid": "676fedcf061685113e78d9da"
+      }
+    },
+    {
+      "text": "Melbourne",
+      "correct": false,
+      "_id": {
+        "$oid": "676fedcf061685113e78d9db"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676feea0061685113e78d9dd"
+  },
+  "question": "Quelle est la formule chimique de l'eau ?",
+  "answers": [
+    {
+      "text": "H2O",
+      "correct": true,
+      "_id": {
+        "$oid": "676feea0061685113e78d9de"
+      }
+    },
+    {
+      "text": "CO2",
+      "correct": false,
+      "_id": {
+        "$oid": "676feea0061685113e78d9df"
+      }
+    },
+    {
+      "text": "O2",
+      "correct": false,
+      "_id": {
+        "$oid": "676feea0061685113e78d9e0"
+      }
+    },
+    {
+      "text": "NaCl",
+      "correct": false,
+      "_id": {
+        "$oid": "676feea0061685113e78d9e1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676feecf061685113e78d9e3"
+  },
+  "question": "Qui a écrit Les Misérables ?",
+  "answers": [
+    {
+      "text": "Gustave Flaubert",
+      "correct": false,
+      "_id": {
+        "$oid": "676feecf061685113e78d9e4"
+      }
+    },
+    {
+      "text": "Victor Hugo",
+      "correct": true,
+      "_id": {
+        "$oid": "676feecf061685113e78d9e5"
+      }
+    },
+    {
+      "text": "Émile Zola",
+      "correct": false,
+      "_id": {
+        "$oid": "676feecf061685113e78d9e6"
+      }
+    },
+    {
+      "text": "Honoré de Balzac",
+      "correct": false,
+      "_id": {
+        "$oid": "676feecf061685113e78d9e7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "676fef75061685113e78d9e9"
+  },
+  "question": "Dans quel pays se trouve le Taj Mahal ?",
+  "answers": [
+    {
+      "text": "Inde",
+      "correct": true,
+      "_id": {
+        "$oid": "676fef75061685113e78d9ea"
+      }
+    },
+    {
+      "text": "Pakistan",
+      "correct": false,
+      "_id": {
+        "$oid": "676fef75061685113e78d9eb"
+      }
+    },
+    {
+      "text": "Népal",
+      "correct": false,
+      "_id": {
+        "$oid": "676fef75061685113e78d9ec"
+      }
+    },
+    {
+      "text": "Bangladesh",
+      "correct": false,
+      "_id": {
+        "$oid": "676fef75061685113e78d9ed"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677120e2470ff8bcbea5b901"
+  },
+  "question": "Vue du ciel, à quoi compare-t-on souvent la forme très spécifique du territoire italien ?",
+  "answers": [
+    {
+      "text": "Une botte",
+      "correct": true,
+      "_id": {
+        "$oid": "677120e2470ff8bcbea5b902"
+      }
+    },
+    {
+      "text": "Un chariot",
+      "correct": false,
+      "_id": {
+        "$oid": "677120e2470ff8bcbea5b903"
+      }
+    },
+    {
+      "text": "Un hexagone",
+      "correct": false,
+      "_id": {
+        "$oid": "677120e2470ff8bcbea5b904"
+      }
+    },
+    {
+      "text": "Une fleur",
+      "correct": false,
+      "_id": {
+        "$oid": "677120e2470ff8bcbea5b905"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712181470ff8bcbea5b907"
+  },
+  "question": "Dans quelle ville touristique italienne peut-on admirer le palais des Doges ?",
+  "answers": [
+    {
+      "text": "Milan",
+      "correct": false,
+      "_id": {
+        "$oid": "67712181470ff8bcbea5b908"
+      }
+    },
+    {
+      "text": "Rome",
+      "correct": false,
+      "_id": {
+        "$oid": "67712181470ff8bcbea5b909"
+      }
+    },
+    {
+      "text": "Venise",
+      "correct": true,
+      "_id": {
+        "$oid": "67712181470ff8bcbea5b90a"
+      }
+    },
+    {
+      "text": "Florence",
+      "correct": false,
+      "_id": {
+        "$oid": "67712181470ff8bcbea5b90b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677121b0470ff8bcbea5b90d"
+  },
+  "question": "Quelle est la vitesse maximale autorisée sur la totalité des autoroutes en Italie ?",
+  "answers": [
+    {
+      "text": "120 km/h",
+      "correct": false,
+      "_id": {
+        "$oid": "677121b0470ff8bcbea5b90e"
+      }
+    },
+    {
+      "text": "100 km/h",
+      "correct": false,
+      "_id": {
+        "$oid": "677121b0470ff8bcbea5b90f"
+      }
+    },
+    {
+      "text": "130 km/h",
+      "correct": true,
+      "_id": {
+        "$oid": "677121b0470ff8bcbea5b910"
+      }
+    },
+    {
+      "text": "110 km/h",
+      "correct": false,
+      "_id": {
+        "$oid": "677121b0470ff8bcbea5b911"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677121e4470ff8bcbea5b919"
+  },
+  "question": "Quelles pâtes alimentaires italiennes farcies sont façonnées en petites couronnes ?",
+  "answers": [
+    {
+      "text": "Fusilli",
+      "correct": false,
+      "_id": {
+        "$oid": "677121e4470ff8bcbea5b91a"
+      }
+    },
+    {
+      "text": "Tortellini",
+      "correct": true,
+      "_id": {
+        "$oid": "677121e4470ff8bcbea5b91b"
+      }
+    },
+    {
+      "text": "Gnocchi",
+      "correct": false,
+      "_id": {
+        "$oid": "677121e4470ff8bcbea5b91c"
+      }
+    },
+    {
+      "text": "Capellini",
+      "correct": false,
+      "_id": {
+        "$oid": "677121e4470ff8bcbea5b91d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712243470ff8bcbea5b91f"
+  },
+  "question": "Le « grana padano », protégé par une appellation d'origine protégée (AOP), est un...",
+  "answers": [
+    {
+      "text": "Gâteau",
+      "correct": false,
+      "_id": {
+        "$oid": "67712243470ff8bcbea5b920"
+      }
+    },
+    {
+      "text": "Ragoût",
+      "correct": false,
+      "_id": {
+        "$oid": "67712243470ff8bcbea5b921"
+      }
+    },
+    {
+      "text": "Potage",
+      "correct": false,
+      "_id": {
+        "$oid": "67712243470ff8bcbea5b922"
+      }
+    },
+    {
+      "text": "Fromage",
+      "correct": true,
+      "_id": {
+        "$oid": "67712243470ff8bcbea5b923"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712276470ff8bcbea5b925"
+  },
+  "question": "Quelle ville italienne le « T » du  constructeur automobile italien Fiat représente-t-il ?",
+  "answers": [
+    {
+      "text": "Tivoli",
+      "correct": false,
+      "_id": {
+        "$oid": "67712276470ff8bcbea5b926"
+      }
+    },
+    {
+      "text": "Trévise",
+      "correct": false,
+      "_id": {
+        "$oid": "67712276470ff8bcbea5b927"
+      }
+    },
+    {
+      "text": "Turin",
+      "correct": true,
+      "_id": {
+        "$oid": "67712276470ff8bcbea5b928"
+      }
+    },
+    {
+      "text": "Trieste",
+      "correct": false,
+      "_id": {
+        "$oid": "67712276470ff8bcbea5b929"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677122e4470ff8bcbea5b92b"
+  },
+  "question": "Quel champion, cycliste italien professionnel, a remporté cinq fois le Tour de France ?",
+  "answers": [
+    {
+      "text": "Fausto Coppi",
+      "correct": true,
+      "_id": {
+        "$oid": "677122e4470ff8bcbea5b92c"
+      }
+    },
+    {
+      "text": "Giuseppe Azzini",
+      "correct": false,
+      "_id": {
+        "$oid": "677122e4470ff8bcbea5b92d"
+      }
+    },
+    {
+      "text": "Rino Benedetti",
+      "correct": false,
+      "_id": {
+        "$oid": "677122e4470ff8bcbea5b92e"
+      }
+    },
+    {
+      "text": "Nino Defilippis",
+      "correct": false,
+      "_id": {
+        "$oid": "677122e4470ff8bcbea5b92f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712313470ff8bcbea5b931"
+  },
+  "question": "Quelle chaîne de montagnes divise le territoire italien en deux dans le sens de la longueur ?",
+  "answers": [
+    {
+      "text": "Pyrénées",
+      "correct": false,
+      "_id": {
+        "$oid": "67712313470ff8bcbea5b932"
+      }
+    },
+    {
+      "text": "Cordillère",
+      "correct": false,
+      "_id": {
+        "$oid": "67712313470ff8bcbea5b933"
+      }
+    },
+    {
+      "text": "Apennins",
+      "correct": true,
+      "_id": {
+        "$oid": "67712313470ff8bcbea5b934"
+      }
+    },
+    {
+      "text": "Alpes scandinaves",
+      "correct": false,
+      "_id": {
+        "$oid": "67712313470ff8bcbea5b935"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712499470ff8bcbea5b937"
+  },
+  "question": "Quel plat italien est fait à base de semoule de maïs bouillie ?",
+  "answers": [
+    {
+      "text": "Padano",
+      "correct": false,
+      "_id": {
+        "$oid": "67712499470ff8bcbea5b938"
+      }
+    },
+    {
+      "text": "Polenta",
+      "correct": true,
+      "_id": {
+        "$oid": "67712499470ff8bcbea5b939"
+      }
+    },
+    {
+      "text": "Pecorino",
+      "correct": false,
+      "_id": {
+        "$oid": "67712499470ff8bcbea5b93a"
+      }
+    },
+    {
+      "text": "Panzerotti",
+      "correct": false,
+      "_id": {
+        "$oid": "67712499470ff8bcbea5b93b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677124d5470ff8bcbea5b93d"
+  },
+  "question": "Quelle eau-de-vie italienne est distillée à partir de grappes de raisin entières ?",
+  "answers": [
+    {
+      "text": "Le limoncello",
+      "correct": false,
+      "_id": {
+        "$oid": "677124d5470ff8bcbea5b93e"
+      }
+    },
+    {
+      "text": "La sambuca",
+      "correct": true,
+      "_id": {
+        "$oid": "677124d5470ff8bcbea5b93f"
+      }
+    },
+    {
+      "text": "La grappa",
+      "correct": false,
+      "_id": {
+        "$oid": "677124d5470ff8bcbea5b940"
+      }
+    },
+    {
+      "text": "Le chinotto",
+      "correct": false,
+      "_id": {
+        "$oid": "677124d5470ff8bcbea5b941"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677124fa470ff8bcbea5b943"
+  },
+  "question": "Quel est le style architectural de la très célèbre basilique Saint-Marc de Venise ?",
+  "answers": [
+    {
+      "text": "Roman",
+      "correct": false,
+      "_id": {
+        "$oid": "677124fa470ff8bcbea5b944"
+      }
+    },
+    {
+      "text": "Baroque",
+      "correct": false,
+      "_id": {
+        "$oid": "677124fa470ff8bcbea5b945"
+      }
+    },
+    {
+      "text": "Gothique",
+      "correct": false,
+      "_id": {
+        "$oid": "677124fa470ff8bcbea5b946"
+      }
+    },
+    {
+      "text": "Byzantin",
+      "correct": true,
+      "_id": {
+        "$oid": "677124fa470ff8bcbea5b947"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677125b1470ff8bcbea5b949"
+  },
+  "question": "Qui est le héros principal du « Livre de la jungle » de Rudyard Kipling ?",
+  "answers": [
+    {
+      "text": "Buldeo",
+      "correct": false,
+      "_id": {
+        "$oid": "677125b1470ff8bcbea5b94a"
+      }
+    },
+    {
+      "text": "Mowgli",
+      "correct": true,
+      "_id": {
+        "$oid": "677125b1470ff8bcbea5b94b"
+      }
+    },
+    {
+      "text": "Machua",
+      "correct": false,
+      "_id": {
+        "$oid": "677125b1470ff8bcbea5b94c"
+      }
+    },
+    {
+      "text": "Teddy",
+      "correct": false,
+      "_id": {
+        "$oid": "677125b1470ff8bcbea5b94d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677125d6470ff8bcbea5b94f"
+  },
+  "question": "Quel agent secret de l'Intelligence Service est repris dans de nombreux films ?",
+  "answers": [
+    {
+      "text": "James Bond",
+      "correct": true,
+      "_id": {
+        "$oid": "677125d6470ff8bcbea5b950"
+      }
+    },
+    {
+      "text": "Jack Bauer",
+      "correct": false,
+      "_id": {
+        "$oid": "677125d6470ff8bcbea5b951"
+      }
+    },
+    {
+      "text": "Sam Fisher",
+      "correct": false,
+      "_id": {
+        "$oid": "677125d6470ff8bcbea5b952"
+      }
+    },
+    {
+      "text": "John Steed",
+      "correct": false,
+      "_id": {
+        "$oid": "677125d6470ff8bcbea5b953"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677125f6470ff8bcbea5b955"
+  },
+  "question": "Quel marin imaginaire tire sa force des épinards en boîte ?",
+  "answers": [
+    {
+      "text": "Popeye",
+      "correct": true,
+      "_id": {
+        "$oid": "677125f6470ff8bcbea5b956"
+      }
+    },
+    {
+      "text": "Grimmy",
+      "correct": false,
+      "_id": {
+        "$oid": "677125f6470ff8bcbea5b957"
+      }
+    },
+    {
+      "text": "Barnaby",
+      "correct": false,
+      "_id": {
+        "$oid": "677125f6470ff8bcbea5b958"
+      }
+    },
+    {
+      "text": "Sappo",
+      "correct": false,
+      "_id": {
+        "$oid": "677125f6470ff8bcbea5b959"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712615470ff8bcbea5b95b"
+  },
+  "question": "Quel magicien doué de métamorphose côtoie les chevaliers de la Table ronde ?",
+  "answers": [
+    {
+      "text": "Panoramix",
+      "correct": false,
+      "_id": {
+        "$oid": "67712615470ff8bcbea5b95c"
+      }
+    },
+    {
+      "text": "Voldemort",
+      "correct": false,
+      "_id": {
+        "$oid": "67712615470ff8bcbea5b95d"
+      }
+    },
+    {
+      "text": "Zatanna",
+      "correct": false,
+      "_id": {
+        "$oid": "67712615470ff8bcbea5b95e"
+      }
+    },
+    {
+      "text": "Merlin",
+      "correct": true,
+      "_id": {
+        "$oid": "67712615470ff8bcbea5b95f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6771262d470ff8bcbea5b961"
+  },
+  "question": "Quelle marionnette en bois s'est un jour transformée en être humain ?",
+  "answers": [
+    {
+      "text": "Pinocchio",
+      "correct": true,
+      "_id": {
+        "$oid": "6771262d470ff8bcbea5b962"
+      }
+    },
+    {
+      "text": "Arlequin",
+      "correct": false,
+      "_id": {
+        "$oid": "6771262d470ff8bcbea5b963"
+      }
+    },
+    {
+      "text": "Malvira",
+      "correct": false,
+      "_id": {
+        "$oid": "6771262d470ff8bcbea5b964"
+      }
+    },
+    {
+      "text": "Gnafron",
+      "correct": false,
+      "_id": {
+        "$oid": "6771262d470ff8bcbea5b965"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712653470ff8bcbea5b967"
+  },
+  "question": "Quel personnage mythique s'introduit dans les maisons par la cheminée ?",
+  "answers": [
+    {
+      "text": "Guillaume Tell",
+      "correct": false,
+      "_id": {
+        "$oid": "67712653470ff8bcbea5b968"
+      }
+    },
+    {
+      "text": "Ganelon",
+      "correct": false,
+      "_id": {
+        "$oid": "67712653470ff8bcbea5b969"
+      }
+    },
+    {
+      "text": "Belphégor",
+      "correct": false,
+      "_id": {
+        "$oid": "67712653470ff8bcbea5b96a"
+      }
+    },
+    {
+      "text": "Le père Noël",
+      "correct": true,
+      "_id": {
+        "$oid": "67712653470ff8bcbea5b96b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6771266f470ff8bcbea5b96d"
+  },
+  "question": "Quel irréductible gaulois de la BD s'oppose aux armées romaines ?",
+  "answers": [
+    {
+      "text": "Alix",
+      "correct": false,
+      "_id": {
+        "$oid": "6771266f470ff8bcbea5b96e"
+      }
+    },
+    {
+      "text": "Astérix",
+      "correct": true,
+      "_id": {
+        "$oid": "6771266f470ff8bcbea5b96f"
+      }
+    },
+    {
+      "text": "Félix",
+      "correct": false,
+      "_id": {
+        "$oid": "6771266f470ff8bcbea5b970"
+      }
+    },
+    {
+      "text": "Spirou",
+      "correct": false,
+      "_id": {
+        "$oid": "6771266f470ff8bcbea5b971"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6771269a470ff8bcbea5b973"
+  },
+  "question": "Quel ami de Tintin a inventé un sous-marin en forme de requin ?",
+  "answers": [
+    {
+      "text": "Haddock",
+      "correct": false,
+      "_id": {
+        "$oid": "6771269a470ff8bcbea5b974"
+      }
+    },
+    {
+      "text": "Arumbayas",
+      "correct": false,
+      "_id": {
+        "$oid": "6771269a470ff8bcbea5b975"
+      }
+    },
+    {
+      "text": "Professeur Tournesol",
+      "correct": true,
+      "_id": {
+        "$oid": "6771269a470ff8bcbea5b976"
+      }
+    },
+    {
+      "text": "Nestor",
+      "correct": false,
+      "_id": {
+        "$oid": "6771269a470ff8bcbea5b977"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677126f2470ff8bcbea5b979"
+  },
+  "question": "Quel animal se sert de sa queue pour pêcher des piranhas dont il est friand ?",
+  "answers": [
+    {
+      "text": "Le marsupilami",
+      "correct": true,
+      "_id": {
+        "$oid": "677126f2470ff8bcbea5b97a"
+      }
+    },
+    {
+      "text": "Le fantasio",
+      "correct": false,
+      "_id": {
+        "$oid": "677126f2470ff8bcbea5b97b"
+      }
+    },
+    {
+      "text": "Le champignac",
+      "correct": false,
+      "_id": {
+        "$oid": "677126f2470ff8bcbea5b97c"
+      }
+    },
+    {
+      "text": "Le zorglub",
+      "correct": false,
+      "_id": {
+        "$oid": "677126f2470ff8bcbea5b97d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6771271b470ff8bcbea5b97f"
+  },
+  "question": "Quel personnage créé par Walt Disney parle avec une voix nasillarde ?",
+  "answers": [
+    {
+      "text": "Donald Duck",
+      "correct": true,
+      "_id": {
+        "$oid": "6771271b470ff8bcbea5b980"
+      }
+    },
+    {
+      "text": "Pluto",
+      "correct": false,
+      "_id": {
+        "$oid": "6771271b470ff8bcbea5b981"
+      }
+    },
+    {
+      "text": "Dingo",
+      "correct": false,
+      "_id": {
+        "$oid": "6771271b470ff8bcbea5b982"
+      }
+    },
+    {
+      "text": "Figaro",
+      "correct": false,
+      "_id": {
+        "$oid": "6771271b470ff8bcbea5b983"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712739470ff8bcbea5b985"
+  },
+  "question": "Quel bûcheron, un jour parti couper du bois, a pénétré dans la caverne des 40 voleurs ?",
+  "answers": [
+    {
+      "text": "Ali Baba",
+      "correct": true,
+      "_id": {
+        "$oid": "67712739470ff8bcbea5b986"
+      }
+    },
+    {
+      "text": "Aladin",
+      "correct": false,
+      "_id": {
+        "$oid": "67712739470ff8bcbea5b987"
+      }
+    },
+    {
+      "text": "Barbe bleue",
+      "correct": false,
+      "_id": {
+        "$oid": "67712739470ff8bcbea5b988"
+      }
+    },
+    {
+      "text": "Fortunatus",
+      "correct": false,
+      "_id": {
+        "$oid": "67712739470ff8bcbea5b989"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712751470ff8bcbea5b98b"
+  },
+  "question": "Quel célèbre détective se cache souvent sous une apparence malhabile ?",
+  "answers": [
+    {
+      "text": "Bayard",
+      "correct": true,
+      "_id": {
+        "$oid": "67712751470ff8bcbea5b98c"
+      }
+    },
+    {
+      "text": "Japp",
+      "correct": false,
+      "_id": {
+        "$oid": "67712751470ff8bcbea5b98d"
+      }
+    },
+    {
+      "text": "Duflair",
+      "correct": false,
+      "_id": {
+        "$oid": "67712751470ff8bcbea5b98e"
+      }
+    },
+    {
+      "text": "Columbo",
+      "correct": false,
+      "_id": {
+        "$oid": "67712751470ff8bcbea5b98f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712774470ff8bcbea5b991"
+  },
+  "question": "Quel commissaire de fiction, héros de romans policiers, fume souvent la pipe ?",
+  "answers": [
+    {
+      "text": "Sam Spade",
+      "correct": false,
+      "_id": {
+        "$oid": "67712774470ff8bcbea5b992"
+      }
+    },
+    {
+      "text": "Simon Templar",
+      "correct": false,
+      "_id": {
+        "$oid": "67712774470ff8bcbea5b993"
+      }
+    },
+    {
+      "text": "Hercule Poirot",
+      "correct": false,
+      "_id": {
+        "$oid": "67712774470ff8bcbea5b994"
+      }
+    },
+    {
+      "text": "Maigret",
+      "correct": true,
+      "_id": {
+        "$oid": "67712774470ff8bcbea5b995"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712797470ff8bcbea5b997"
+  },
+  "question": "Quel détective habile et orgueilleux a été créé par la romancière Agatha Christie ?",
+  "answers": [
+    {
+      "text": "Adrian Monk",
+      "correct": false,
+      "_id": {
+        "$oid": "67712797470ff8bcbea5b998"
+      }
+    },
+    {
+      "text": "Dick Tracy",
+      "correct": false,
+      "_id": {
+        "$oid": "67712797470ff8bcbea5b999"
+      }
+    },
+    {
+      "text": "Hercule Poirot",
+      "correct": true,
+      "_id": {
+        "$oid": "67712797470ff8bcbea5b99a"
+      }
+    },
+    {
+      "text": "Sam Spade",
+      "correct": false,
+      "_id": {
+        "$oid": "67712797470ff8bcbea5b99b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677127b8470ff8bcbea5b99d"
+  },
+  "question": "Quel archétype du gamin de Paris est un héros du roman « Les Misérables » ?",
+  "answers": [
+    {
+      "text": "Marius",
+      "correct": false,
+      "_id": {
+        "$oid": "677127b8470ff8bcbea5b99e"
+      }
+    },
+    {
+      "text": "Azelma",
+      "correct": false,
+      "_id": {
+        "$oid": "677127b8470ff8bcbea5b99f"
+      }
+    },
+    {
+      "text": "Javert",
+      "correct": false,
+      "_id": {
+        "$oid": "677127b8470ff8bcbea5b9a0"
+      }
+    },
+    {
+      "text": "Gavroche",
+      "correct": true,
+      "_id": {
+        "$oid": "677127b8470ff8bcbea5b9a1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677127d9470ff8bcbea5b9a3"
+  },
+  "question": "Quel héros porte le nom d'une pièce de Corneille représentée le 7 janvier 1637 ?",
+  "answers": [
+    {
+      "text": "Le Lutrin",
+      "correct": false,
+      "_id": {
+        "$oid": "677127d9470ff8bcbea5b9a4"
+      }
+    },
+    {
+      "text": "Hamlet",
+      "correct": false,
+      "_id": {
+        "$oid": "677127d9470ff8bcbea5b9a5"
+      }
+    },
+    {
+      "text": "Le Cid",
+      "correct": true,
+      "_id": {
+        "$oid": "677127d9470ff8bcbea5b9a6"
+      }
+    },
+    {
+      "text": "Macbeth",
+      "correct": false,
+      "_id": {
+        "$oid": "677127d9470ff8bcbea5b9a7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712807470ff8bcbea5b9a9"
+  },
+  "question": "Quelle jeune bonne à tout faire bretonne sert chez Madame de Bel-Air ?",
+  "answers": [
+    {
+      "text": "Bécassine",
+      "correct": true,
+      "_id": {
+        "$oid": "67712807470ff8bcbea5b9aa"
+      }
+    },
+    {
+      "text": "Mascarille",
+      "correct": false,
+      "_id": {
+        "$oid": "67712807470ff8bcbea5b9ab"
+      }
+    },
+    {
+      "text": "Zanni",
+      "correct": false,
+      "_id": {
+        "$oid": "67712807470ff8bcbea5b9ac"
+      }
+    },
+    {
+      "text": "Célestine",
+      "correct": false,
+      "_id": {
+        "$oid": "67712807470ff8bcbea5b9ad"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712827470ff8bcbea5b9af"
+  },
+  "question": "Quel cow-boy solitaire est parfois accompagné d'un chien stupide ?",
+  "answers": [
+    {
+      "text": "Red Ryder",
+      "correct": false,
+      "_id": {
+        "$oid": "67712827470ff8bcbea5b9b0"
+      }
+    },
+    {
+      "text": "Cotton Kid",
+      "correct": false,
+      "_id": {
+        "$oid": "67712827470ff8bcbea5b9b1"
+      }
+    },
+    {
+      "text": "Teddy Ted",
+      "correct": false,
+      "_id": {
+        "$oid": "67712827470ff8bcbea5b9b2"
+      }
+    },
+    {
+      "text": "Lucky Luke",
+      "correct": true,
+      "_id": {
+        "$oid": "67712827470ff8bcbea5b9b3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6771284b470ff8bcbea5b9b5"
+  },
+  "question": "Quel héros de BD empêche toujours par ses bourdes la signature de fructueux contrats ?",
+  "answers": [
+    {
+      "text": "Gaston Lagaffe",
+      "correct": true,
+      "_id": {
+        "$oid": "6771284b470ff8bcbea5b9b6"
+      }
+    },
+    {
+      "text": "Papyrus",
+      "correct": false,
+      "_id": {
+        "$oid": "6771284b470ff8bcbea5b9b7"
+      }
+    },
+    {
+      "text": "Gai-Luron",
+      "correct": false,
+      "_id": {
+        "$oid": "6771284b470ff8bcbea5b9b8"
+      }
+    },
+    {
+      "text": "Cubitus",
+      "correct": false,
+      "_id": {
+        "$oid": "6771284b470ff8bcbea5b9b9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712877470ff8bcbea5b9bb"
+  },
+  "question": "Quel personnage fictif, difforme et sourd, est sonneur de cloches ?",
+  "answers": [
+    {
+      "text": "Qbert",
+      "correct": false,
+      "_id": {
+        "$oid": "67712877470ff8bcbea5b9bc"
+      }
+    },
+    {
+      "text": "Quorra",
+      "correct": false,
+      "_id": {
+        "$oid": "67712877470ff8bcbea5b9bd"
+      }
+    },
+    {
+      "text": "Quasimodo",
+      "correct": true,
+      "_id": {
+        "$oid": "67712877470ff8bcbea5b9be"
+      }
+    },
+    {
+      "text": "Quark",
+      "correct": false,
+      "_id": {
+        "$oid": "67712877470ff8bcbea5b9bf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6771289e470ff8bcbea5b9c1"
+  },
+  "question": "Quel super-héros parcourt le ciel new-yorkais à la poursuite des malfaiteurs ?",
+  "answers": [
+    {
+      "text": "Batman",
+      "correct": false,
+      "_id": {
+        "$oid": "6771289e470ff8bcbea5b9c2"
+      }
+    },
+    {
+      "text": "Flash",
+      "correct": false,
+      "_id": {
+        "$oid": "6771289e470ff8bcbea5b9c3"
+      }
+    },
+    {
+      "text": "Superman",
+      "correct": true,
+      "_id": {
+        "$oid": "6771289e470ff8bcbea5b9c4"
+      }
+    },
+    {
+      "text": "Cyborg",
+      "correct": false,
+      "_id": {
+        "$oid": "6771289e470ff8bcbea5b9c5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677128e2470ff8bcbea5b9c7"
+  },
+  "question": "Quel héros de conte de Saint-Exupéry a pour seul ami une rose ?",
+  "answers": [
+    {
+      "text": "Chabridou",
+      "correct": false,
+      "_id": {
+        "$oid": "677128e2470ff8bcbea5b9c8"
+      }
+    },
+    {
+      "text": "Pinocchio",
+      "correct": false,
+      "_id": {
+        "$oid": "677128e2470ff8bcbea5b9c9"
+      }
+    },
+    {
+      "text": "Harry Potter",
+      "correct": false,
+      "_id": {
+        "$oid": "677128e2470ff8bcbea5b9ca"
+      }
+    },
+    {
+      "text": "Le petit Prince",
+      "correct": true,
+      "_id": {
+        "$oid": "677128e2470ff8bcbea5b9cb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6771290d470ff8bcbea5b9cd"
+  },
+  "question": "Quelle ancienne lavandière a illustré des publicités de marque de machines à laver ?",
+  "answers": [
+    {
+      "text": "La mère Denis",
+      "correct": true,
+      "_id": {
+        "$oid": "6771290d470ff8bcbea5b9ce"
+      }
+    },
+    {
+      "text": "Betty Bossi",
+      "correct": false,
+      "_id": {
+        "$oid": "6771290d470ff8bcbea5b9cf"
+      }
+    },
+    {
+      "text": "Mamie Nova",
+      "correct": false,
+      "_id": {
+        "$oid": "6771290d470ff8bcbea5b9d0"
+      }
+    },
+    {
+      "text": "Madman Muntz",
+      "correct": false,
+      "_id": {
+        "$oid": "6771290d470ff8bcbea5b9d1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712979470ff8bcbea5b9d3"
+  },
+  "question": "Dans la série « Les Envahisseurs », quel architecte a découvert par hasard l'invasion sournoise d'extra-terrestres ?",
+  "answers": [
+    {
+      "text": "Perry Rhodan",
+      "correct": false,
+      "_id": {
+        "$oid": "67712979470ff8bcbea5b9d4"
+      }
+    },
+    {
+      "text": "David Vincent",
+      "correct": true,
+      "_id": {
+        "$oid": "67712979470ff8bcbea5b9d5"
+      }
+    },
+    {
+      "text": "Buck Rogers",
+      "correct": false,
+      "_id": {
+        "$oid": "67712979470ff8bcbea5b9d6"
+      }
+    },
+    {
+      "text": "Peter Bishop",
+      "correct": false,
+      "_id": {
+        "$oid": "67712979470ff8bcbea5b9d7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677129b7470ff8bcbea5b9d9"
+  },
+  "question": "Quel héros de Cervantes est surnommé « le chevalier à la Triste Figure » ?",
+  "answers": [
+    {
+      "text": "Pantagruel",
+      "correct": false,
+      "_id": {
+        "$oid": "677129b7470ff8bcbea5b9da"
+      }
+    },
+    {
+      "text": "Don Quichotte",
+      "correct": true,
+      "_id": {
+        "$oid": "677129b7470ff8bcbea5b9db"
+      }
+    },
+    {
+      "text": "Gargantua",
+      "correct": false,
+      "_id": {
+        "$oid": "677129b7470ff8bcbea5b9dc"
+      }
+    },
+    {
+      "text": "Huckleberry Finn",
+      "correct": false,
+      "_id": {
+        "$oid": "677129b7470ff8bcbea5b9dd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677129da470ff8bcbea5b9df"
+  },
+  "question": "Quel personnage de BD, créé par Greg en 1963, est amoureux de Virgule de Guillemets ?",
+  "answers": [
+    {
+      "text": "Olivier Rameau",
+      "correct": false,
+      "_id": {
+        "$oid": "677129da470ff8bcbea5b9e0"
+      }
+    },
+    {
+      "text": "Achille Talon",
+      "correct": true,
+      "_id": {
+        "$oid": "677129da470ff8bcbea5b9e1"
+      }
+    },
+    {
+      "text": "Colby",
+      "correct": false,
+      "_id": {
+        "$oid": "677129da470ff8bcbea5b9e2"
+      }
+    },
+    {
+      "text": "Bernard Prince",
+      "correct": false,
+      "_id": {
+        "$oid": "677129da470ff8bcbea5b9e3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712b63470ff8bcbea5b9e5"
+  },
+  "question": "Quelle est la couleur du passeport de l'union européenne délivré en Belgique ou en France ?",
+  "answers": [
+    {
+      "text": "Grise",
+      "correct": false,
+      "_id": {
+        "$oid": "67712b63470ff8bcbea5b9e6"
+      }
+    },
+    {
+      "text": "Verte",
+      "correct": false,
+      "_id": {
+        "$oid": "67712b63470ff8bcbea5b9e7"
+      }
+    },
+    {
+      "text": "Bordeaux",
+      "correct": true,
+      "_id": {
+        "$oid": "67712b63470ff8bcbea5b9e8"
+      }
+    },
+    {
+      "text": "Bleue",
+      "correct": false,
+      "_id": {
+        "$oid": "67712b63470ff8bcbea5b9e9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712b82470ff8bcbea5b9eb"
+  },
+  "question": "Comment appelle-t-on le cachet apposé sur un passeport permettant l'entrée dans un pays ?",
+  "answers": [
+    {
+      "text": "Un visa",
+      "correct": true,
+      "_id": {
+        "$oid": "67712b82470ff8bcbea5b9ec"
+      }
+    },
+    {
+      "text": "Un titre",
+      "correct": false,
+      "_id": {
+        "$oid": "67712b82470ff8bcbea5b9ed"
+      }
+    },
+    {
+      "text": "Un code",
+      "correct": false,
+      "_id": {
+        "$oid": "67712b82470ff8bcbea5b9ee"
+      }
+    },
+    {
+      "text": "Un permis",
+      "correct": false,
+      "_id": {
+        "$oid": "67712b82470ff8bcbea5b9ef"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712ba4470ff8bcbea5b9f1"
+  },
+  "question": "De quel pays le drapeau est-il appelé Union Jack ou encore Union Flag par certains ?",
+  "answers": [
+    {
+      "text": "Grèce",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ba4470ff8bcbea5b9f2"
+      }
+    },
+    {
+      "text": "Suisse",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ba4470ff8bcbea5b9f3"
+      }
+    },
+    {
+      "text": "Grande Bretagne",
+      "correct": true,
+      "_id": {
+        "$oid": "67712ba4470ff8bcbea5b9f4"
+      }
+    },
+    {
+      "text": "Finlande",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ba4470ff8bcbea5b9f5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712c1e470ff8bcbea5b9f7"
+  },
+  "question": "Que vous fournira-t-on presque exclusivement pour mettre sur vos frites aux États-Unis ?",
+  "answers": [
+    {
+      "text": "De la mayonnaise",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c1e470ff8bcbea5b9f8"
+      }
+    },
+    {
+      "text": "Du ketchup",
+      "correct": true,
+      "_id": {
+        "$oid": "67712c1e470ff8bcbea5b9f9"
+      }
+    },
+    {
+      "text": "De la tartare",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c1e470ff8bcbea5b9fa"
+      }
+    },
+    {
+      "text": "Du pickles",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c1e470ff8bcbea5b9fb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712c3d470ff8bcbea5b9fd"
+  },
+  "question": "Quel est le seul pays d'Europe où certaines voitures ont encore des phares jaunes ?",
+  "answers": [
+    {
+      "text": "France",
+      "correct": true,
+      "_id": {
+        "$oid": "67712c3d470ff8bcbea5b9fe"
+      }
+    },
+    {
+      "text": "Belgique",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c3d470ff8bcbea5b9ff"
+      }
+    },
+    {
+      "text": "Grèce",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c3d470ff8bcbea5ba00"
+      }
+    },
+    {
+      "text": "Portugal",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c3d470ff8bcbea5ba01"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712c5d470ff8bcbea5ba03"
+  },
+  "question": "Quelle ville est considérée par beaucoup comme étant le centre diamantaire mondial ?",
+  "answers": [
+    {
+      "text": "Bruxelles",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c5d470ff8bcbea5ba04"
+      }
+    },
+    {
+      "text": "Liège",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c5d470ff8bcbea5ba05"
+      }
+    },
+    {
+      "text": "Anvers",
+      "correct": true,
+      "_id": {
+        "$oid": "67712c5d470ff8bcbea5ba06"
+      }
+    },
+    {
+      "text": "Mons",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c5d470ff8bcbea5ba07"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712c84470ff8bcbea5ba09"
+  },
+  "question": "Quel fruit du badianier de Chine parfume des boissons comme l'ouzo ou comme l'arak ?",
+  "answers": [
+    {
+      "text": "Sel noir",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c84470ff8bcbea5ba0a"
+      }
+    },
+    {
+      "text": "Gingembre",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c84470ff8bcbea5ba0b"
+      }
+    },
+    {
+      "text": "Anis étoilé",
+      "correct": true,
+      "_id": {
+        "$oid": "67712c84470ff8bcbea5ba0c"
+      }
+    },
+    {
+      "text": "Carvi",
+      "correct": false,
+      "_id": {
+        "$oid": "67712c84470ff8bcbea5ba0d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712ca8470ff8bcbea5ba0f"
+  },
+  "question": "Quel est le montant du péage de l'autoroute qui relie Amsterdam à Bruxelles ?",
+  "answers": [
+    {
+      "text": "12 euros",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ca8470ff8bcbea5ba10"
+      }
+    },
+    {
+      "text": "Gratuit",
+      "correct": true,
+      "_id": {
+        "$oid": "67712ca8470ff8bcbea5ba11"
+      }
+    },
+    {
+      "text": "27 euros",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ca8470ff8bcbea5ba12"
+      }
+    },
+    {
+      "text": "19 euros",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ca8470ff8bcbea5ba13"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712cca470ff8bcbea5ba15"
+  },
+  "question": "Vers où regarde-t-on en tout premier lieu avant de traverser une route en Irlande ?",
+  "answers": [
+    {
+      "text": "L'avant",
+      "correct": false,
+      "_id": {
+        "$oid": "67712cca470ff8bcbea5ba16"
+      }
+    },
+    {
+      "text": "La droite",
+      "correct": true,
+      "_id": {
+        "$oid": "67712cca470ff8bcbea5ba17"
+      }
+    },
+    {
+      "text": "La gauche",
+      "correct": false,
+      "_id": {
+        "$oid": "67712cca470ff8bcbea5ba18"
+      }
+    },
+    {
+      "text": "\"L'arrière",
+      "correct": false,
+      "_id": {
+        "$oid": "67712cca470ff8bcbea5ba19"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712cef470ff8bcbea5ba1b"
+  },
+  "question": "Qu'est-ce qui est turc, né en Autriche et mangé en France au petit déjeuner ?",
+  "answers": [
+    {
+      "text": "Croissant",
+      "correct": true,
+      "_id": {
+        "$oid": "67712cef470ff8bcbea5ba1c"
+      }
+    },
+    {
+      "text": "Pistolet",
+      "correct": false,
+      "_id": {
+        "$oid": "67712cef470ff8bcbea5ba1d"
+      }
+    },
+    {
+      "text": "Crêpe",
+      "correct": false,
+      "_id": {
+        "$oid": "67712cef470ff8bcbea5ba1e"
+      }
+    },
+    {
+      "text": "Gaufre",
+      "correct": false,
+      "_id": {
+        "$oid": "67712cef470ff8bcbea5ba1f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712d0c470ff8bcbea5ba21"
+  },
+  "question": "De quel pays très fortement peuplé le paon est-il depuis des lustres l'oiseau national ?",
+  "answers": [
+    {
+      "text": "L'Inde",
+      "correct": true,
+      "_id": {
+        "$oid": "67712d0c470ff8bcbea5ba22"
+      }
+    },
+    {
+      "text": "La Chine",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d0c470ff8bcbea5ba23"
+      }
+    },
+    {
+      "text": "La Thaïlande",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d0c470ff8bcbea5ba24"
+      }
+    },
+    {
+      "text": "Le Japon",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d0c470ff8bcbea5ba25"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712d34470ff8bcbea5ba27"
+  },
+  "question": "Qu'est-ce qu'un lama, si ce n'est pas un animal de grande taille de la cordillère des Andes ?",
+  "answers": [
+    {
+      "text": "Un moine tibétain",
+      "correct": true,
+      "_id": {
+        "$oid": "67712d34470ff8bcbea5ba28"
+      }
+    },
+    {
+      "text": "Un arbre turc",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d34470ff8bcbea5ba29"
+      }
+    },
+    {
+      "text": "Un pain grec",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d34470ff8bcbea5ba2a"
+      }
+    },
+    {
+      "text": "Un policier slave",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d34470ff8bcbea5ba2b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712d54470ff8bcbea5ba2d"
+  },
+  "question": "Combien de zéros dans un trillion américain, égal à un million à la puissance trois ?",
+  "answers": [
+    {
+      "text": "9",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d54470ff8bcbea5ba2e"
+      }
+    },
+    {
+      "text": "6",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d54470ff8bcbea5ba2f"
+      }
+    },
+    {
+      "text": "12",
+      "correct": true,
+      "_id": {
+        "$oid": "67712d54470ff8bcbea5ba30"
+      }
+    },
+    {
+      "text": "15",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d54470ff8bcbea5ba31"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712d6e470ff8bcbea5ba33"
+  },
+  "question": "Contre quelle maladie appelée vomi noir vous fait-on une vaccination antiamarile ?",
+  "answers": [
+    {
+      "text": "Choléra",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d6e470ff8bcbea5ba34"
+      }
+    },
+    {
+      "text": "Dysenterie",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d6e470ff8bcbea5ba35"
+      }
+    },
+    {
+      "text": "Fièvre jaune",
+      "correct": true,
+      "_id": {
+        "$oid": "67712d6e470ff8bcbea5ba36"
+      }
+    },
+    {
+      "text": "Typhus",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d6e470ff8bcbea5ba37"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712d8a470ff8bcbea5ba39"
+  },
+  "question": "Quel port, dans lequel entrent 31 000 bateaux par an, est le premier de Hollande ?",
+  "answers": [
+    {
+      "text": "Amsterdam",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d8a470ff8bcbea5ba3a"
+      }
+    },
+    {
+      "text": "Rotterdam",
+      "correct": true,
+      "_id": {
+        "$oid": "67712d8a470ff8bcbea5ba3b"
+      }
+    },
+    {
+      "text": "La Haye",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d8a470ff8bcbea5ba3c"
+      }
+    },
+    {
+      "text": "Utrecht",
+      "correct": false,
+      "_id": {
+        "$oid": "67712d8a470ff8bcbea5ba3d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712da7470ff8bcbea5ba3f"
+  },
+  "question": "Quelle « protection » est-il plutôt judicieux de prévoir en Inde entre juin et octobre ?",
+  "answers": [
+    {
+      "text": "Des gants",
+      "correct": false,
+      "_id": {
+        "$oid": "67712da7470ff8bcbea5ba40"
+      }
+    },
+    {
+      "text": "Un casque",
+      "correct": false,
+      "_id": {
+        "$oid": "67712da7470ff8bcbea5ba41"
+      }
+    },
+    {
+      "text": "Un préservatif",
+      "correct": false,
+      "_id": {
+        "$oid": "67712da7470ff8bcbea5ba42"
+      }
+    },
+    {
+      "text": "Un parapluie",
+      "correct": true,
+      "_id": {
+        "$oid": "67712da7470ff8bcbea5ba43"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712dc1470ff8bcbea5ba45"
+  },
+  "question": "Quel pays composé de provinces et de territoires a choisi le castor comme emblème ?",
+  "answers": [
+    {
+      "text": "Canada",
+      "correct": true,
+      "_id": {
+        "$oid": "67712dc1470ff8bcbea5ba46"
+      }
+    },
+    {
+      "text": "Honduras",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dc1470ff8bcbea5ba47"
+      }
+    },
+    {
+      "text": "Costa Rica",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dc1470ff8bcbea5ba48"
+      }
+    },
+    {
+      "text": "Mexique",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dc1470ff8bcbea5ba49"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712dde470ff8bcbea5ba4b"
+  },
+  "question": "En Australie, quel liquide est mis sur les plages pour neutraliser les piqûres des méduses ?",
+  "answers": [
+    {
+      "text": "Du vinaigre",
+      "correct": true,
+      "_id": {
+        "$oid": "67712dde470ff8bcbea5ba4c"
+      }
+    },
+    {
+      "text": "De la bière",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dde470ff8bcbea5ba4d"
+      }
+    },
+    {
+      "text": "De l'essence",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dde470ff8bcbea5ba4e"
+      }
+    },
+    {
+      "text": "Du dissolvant",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dde470ff8bcbea5ba4f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712dfc470ff8bcbea5ba51"
+  },
+  "question": "Combien coûte une boisson alcoolisée sur un vol international « Air France » première classe ?",
+  "answers": [
+    {
+      "text": "20 euros",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dfc470ff8bcbea5ba52"
+      }
+    },
+    {
+      "text": "30 euros",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dfc470ff8bcbea5ba53"
+      }
+    },
+    {
+      "text": "Rien",
+      "correct": true,
+      "_id": {
+        "$oid": "67712dfc470ff8bcbea5ba54"
+      }
+    },
+    {
+      "text": "10 euros",
+      "correct": false,
+      "_id": {
+        "$oid": "67712dfc470ff8bcbea5ba55"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712e23470ff8bcbea5ba57"
+  },
+  "question": "De quel pays pouviez-vous jadis recevoir une carte postale affranchie avec 60 escudos ?",
+  "answers": [
+    {
+      "text": "Des Pays-Bas",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e23470ff8bcbea5ba58"
+      }
+    },
+    {
+      "text": "Du Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e23470ff8bcbea5ba59"
+      }
+    },
+    {
+      "text": "Du Portugal",
+      "correct": true,
+      "_id": {
+        "$oid": "67712e23470ff8bcbea5ba5a"
+      }
+    },
+    {
+      "text": "De la Grèce",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e23470ff8bcbea5ba5b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712e57470ff8bcbea5ba5d"
+  },
+  "question": "Quelle langue a 63 formes de présent et de nombreux mots pour désigner la neige ?",
+  "answers": [
+    {
+      "text": "Eyak",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e57470ff8bcbea5ba5e"
+      }
+    },
+    {
+      "text": "Eskimo",
+      "correct": true,
+      "_id": {
+        "$oid": "67712e57470ff8bcbea5ba5f"
+      }
+    },
+    {
+      "text": "Tanacross",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e57470ff8bcbea5ba60"
+      }
+    },
+    {
+      "text": "Han",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e57470ff8bcbea5ba61"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712e7d470ff8bcbea5ba63"
+  },
+  "question": "Combien y a-t-il de bandes bleues et blanches sur le drapeau de la Grèce ?",
+  "answers": [
+    {
+      "text": "Sept",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e7d470ff8bcbea5ba64"
+      }
+    },
+    {
+      "text": "Cinq",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e7d470ff8bcbea5ba65"
+      }
+    },
+    {
+      "text": "Trois",
+      "correct": false,
+      "_id": {
+        "$oid": "67712e7d470ff8bcbea5ba66"
+      }
+    },
+    {
+      "text": "Neuf",
+      "correct": true,
+      "_id": {
+        "$oid": "67712e7d470ff8bcbea5ba67"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712ec6470ff8bcbea5ba69"
+  },
+  "question": "Qu'est-ce qui change autour du 180e méridien, dans l'océan Pacifique ?",
+  "answers": [
+    {
+      "text": "La lumière",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ec6470ff8bcbea5ba6a"
+      }
+    },
+    {
+      "text": "La date",
+      "correct": true,
+      "_id": {
+        "$oid": "67712ec6470ff8bcbea5ba6b"
+      }
+    },
+    {
+      "text": "La température",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ec6470ff8bcbea5ba6c"
+      }
+    },
+    {
+      "text": "L'humidité",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ec6470ff8bcbea5ba6d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712ee4470ff8bcbea5ba6f"
+  },
+  "question": "Jusqu'à quelle valeur peut descendre le thermomètre en hiver en Sibérie ?",
+  "answers": [
+    {
+      "text": "- 20°C",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ee4470ff8bcbea5ba70"
+      }
+    },
+    {
+      "text": "- 60°C",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ee4470ff8bcbea5ba71"
+      }
+    },
+    {
+      "text": "- 40°C",
+      "correct": false,
+      "_id": {
+        "$oid": "67712ee4470ff8bcbea5ba72"
+      }
+    },
+    {
+      "text": "- 80°C",
+      "correct": true,
+      "_id": {
+        "$oid": "67712ee4470ff8bcbea5ba73"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712f05470ff8bcbea5ba75"
+  },
+  "question": "À quoi vous servira un charpoi en Inde, que vous le fassiez sur le dos ou sur le ventre ?",
+  "answers": [
+    {
+      "text": "Dormir",
+      "correct": true,
+      "_id": {
+        "$oid": "67712f05470ff8bcbea5ba76"
+      }
+    },
+    {
+      "text": "Chasser",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f05470ff8bcbea5ba77"
+      }
+    },
+    {
+      "text": "Manger",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f05470ff8bcbea5ba78"
+      }
+    },
+    {
+      "text": "Travailler",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f05470ff8bcbea5ba79"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712f24470ff8bcbea5ba7b"
+  },
+  "question": "Quelle heure est-il à Los Angeles quand vous prenez votre petit déjeuner à New York à 8h ?",
+  "answers": [
+    {
+      "text": "3h",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f24470ff8bcbea5ba7c"
+      }
+    },
+    {
+      "text": "10h",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f24470ff8bcbea5ba7d"
+      }
+    },
+    {
+      "text": "5h",
+      "correct": true,
+      "_id": {
+        "$oid": "67712f24470ff8bcbea5ba7e"
+      }
+    },
+    {
+      "text": "2h",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f24470ff8bcbea5ba7f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712f3b470ff8bcbea5ba81"
+  },
+  "question": "Quel État très fortement peuplé est aussi le plus grand des États-Unis, après l'Alaska ?",
+  "answers": [
+    {
+      "text": "Texas",
+      "correct": true,
+      "_id": {
+        "$oid": "67712f3b470ff8bcbea5ba82"
+      }
+    },
+    {
+      "text": "Michigan",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f3b470ff8bcbea5ba83"
+      }
+    },
+    {
+      "text": "Wyoming",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f3b470ff8bcbea5ba84"
+      }
+    },
+    {
+      "text": "Virginie",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f3b470ff8bcbea5ba85"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712f5a470ff8bcbea5ba87"
+  },
+  "question": "À côté de quel animal mythique se dresse fièrement le lion du passeport britannique ?",
+  "answers": [
+    {
+      "text": "Une licorne",
+      "correct": true,
+      "_id": {
+        "$oid": "67712f5a470ff8bcbea5ba88"
+      }
+    },
+    {
+      "text": "Un mouton",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f5a470ff8bcbea5ba89"
+      }
+    },
+    {
+      "text": "Un ours",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f5a470ff8bcbea5ba8a"
+      }
+    },
+    {
+      "text": "Un panda",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f5a470ff8bcbea5ba8b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67712f80470ff8bcbea5ba8d"
+  },
+  "question": "Qui repose dans les trois petites pyramides de Gizeh, placées à côté des trois grandes ?",
+  "answers": [
+    {
+      "text": "Les mages",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f80470ff8bcbea5ba8e"
+      }
+    },
+    {
+      "text": "Les prêtres",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f80470ff8bcbea5ba8f"
+      }
+    },
+    {
+      "text": "Les reines",
+      "correct": true,
+      "_id": {
+        "$oid": "67712f80470ff8bcbea5ba90"
+      }
+    },
+    {
+      "text": "Les esclaves",
+      "correct": false,
+      "_id": {
+        "$oid": "67712f80470ff8bcbea5ba91"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf47a65529dee970480be"
+  },
+  "question": "Aux JO de 1992, dans quel sport une équipe fut-elle surnommée « Dream Team » ?",
+  "answers": [
+    {
+      "text": "Escrime",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf47a65529dee970480bf"
+      }
+    },
+    {
+      "text": "Athlétisme",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf47a65529dee970480c0"
+      }
+    },
+    {
+      "text": "Tennis",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf47a65529dee970480c1"
+      }
+    },
+    {
+      "text": "Basket-ball",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf47a65529dee970480c2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf4aa65529dee970480c4"
+  },
+  "question": "Lequel de ces ingrédients vous permettra de réussir une mayonnaise traditionnelle ?",
+  "answers": [
+    {
+      "text": "Vin blan",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf4aa65529dee970480c5"
+      }
+    },
+    {
+      "text": "Oeuf",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf4aa65529dee970480c6"
+      }
+    },
+    {
+      "text": "Farine",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf4aa65529dee970480c7"
+      }
+    },
+    {
+      "text": "Lait",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf4aa65529dee970480c8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf4c865529dee970480ca"
+  },
+  "question": "En informatique, quel petit symbole signale un fichier joint attaché à un e-mail ?",
+  "answers": [
+    {
+      "text": "Trousse",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf4c865529dee970480cb"
+      }
+    },
+    {
+      "text": "Trombone",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf4c865529dee970480cc"
+      }
+    },
+    {
+      "text": "Élastique",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf4c865529dee970480cd"
+      }
+    },
+    {
+      "text": "Gomme",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf4c865529dee970480ce"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf50b65529dee970480d0"
+  },
+  "question": "De quel pays est originaire la recette du cappuccino et de sa coiffe de lait ?",
+  "answers": [
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf50b65529dee970480d1"
+      }
+    },
+    {
+      "text": "Brésil",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf50b65529dee970480d2"
+      }
+    },
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf50b65529dee970480d3"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf50b65529dee970480d4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf53865529dee970480d6"
+  },
+  "question": "Quelle profession un maître queux exerce-t-il dans une grande maison ?",
+  "answers": [
+    {
+      "text": "Cuisinier",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf53865529dee970480d7"
+      }
+    },
+    {
+      "text": "Pianiste",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf53865529dee970480d8"
+      }
+    },
+    {
+      "text": "Amuseur",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf53865529dee970480d9"
+      }
+    },
+    {
+      "text": "Coiffeur",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf53865529dee970480da"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf56c65529dee970480dc"
+  },
+  "question": "Lequel de ces objets ne fait pas partie des armes du jeu de société Cluedo ?",
+  "answers": [
+    {
+      "text": "Clé anglaise",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf56c65529dee970480dd"
+      }
+    },
+    {
+      "text": "Chandelier",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf56c65529dee970480de"
+      }
+    },
+    {
+      "text": "Pied de biche",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf56c65529dee970480df"
+      }
+    },
+    {
+      "text": "Revolver",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf56c65529dee970480e0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf5ae65529dee970480e2"
+  },
+  "question": "Quelles pâtes en forme de cylindres farcit-on avant de les cuire au four ?",
+  "answers": [
+    {
+      "text": "Tortellinis",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5ae65529dee970480e3"
+      }
+    },
+    {
+      "text": "Lasagnes",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5ae65529dee970480e4"
+      }
+    },
+    {
+      "text": "Cannellonis",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf5ae65529dee970480e5"
+      }
+    },
+    {
+      "text": "Raviolis",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5ae65529dee970480e6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf5d565529dee970480e8"
+  },
+  "question": "Lequel de ces aliments le comte Dracula craint-il avec effroi ?",
+  "answers": [
+    {
+      "text": "Concombre",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5d565529dee970480e9"
+      }
+    },
+    {
+      "text": "Ciboulette",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5d565529dee970480ea"
+      }
+    },
+    {
+      "text": "Tomate",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5d565529dee970480eb"
+      }
+    },
+    {
+      "text": "Ail",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf5d565529dee970480ec"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf5ff65529dee970480ee"
+  },
+  "question": "Sur la musique de quel groupe Valérie Lemercier a-t-elle présenté les Césars 2007 ?",
+  "answers": [
+    {
+      "text": "Philippe Lavil",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5ff65529dee970480ef"
+      }
+    },
+    {
+      "text": "Kassav",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5ff65529dee970480f0"
+      }
+    },
+    {
+      "text": "Franky Vincent",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf5ff65529dee970480f1"
+      }
+    },
+    {
+      "text": "Zouk Machine",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf5ff65529dee970480f2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf62165529dee970480f4"
+  },
+  "question": "Lequel de ces pays est le seul à posséder un drapeau bicolore ?",
+  "answers": [
+    {
+      "text": "Seychelles",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf62165529dee970480f5"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf62165529dee970480f6"
+      }
+    },
+    {
+      "text": "Gabon",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf62165529dee970480f7"
+      }
+    },
+    {
+      "text": "Japon",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf62165529dee970480f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf64b65529dee970480fa"
+  },
+  "question": "À quel jeu de cartes souvent coloré doit-on distribuer et jouer de droite à gauche ?",
+  "answers": [
+    {
+      "text": "Poker fermé",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf64b65529dee970480fb"
+      }
+    },
+    {
+      "text": "Tarot",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf64b65529dee970480fc"
+      }
+    },
+    {
+      "text": "Bridge",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf64b65529dee970480fd"
+      }
+    },
+    {
+      "text": "Rami",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf64b65529dee970480fe"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf66c65529dee97048100"
+  },
+  "question": "Selon la commission de terminologie, David Guetta serait un...",
+  "answers": [
+    {
+      "text": "Platiniste",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf66c65529dee97048101"
+      }
+    },
+    {
+      "text": "Vinyliste",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf66c65529dee97048102"
+      }
+    },
+    {
+      "text": "Passeur de disques",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf66c65529dee97048103"
+      }
+    },
+    {
+      "text": "Mixeur",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf66c65529dee97048104"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf6a165529dee97048106"
+  },
+  "question": "Fin 2012, lequel de ces hommes de télévision avait moins de 70 ans ?",
+  "answers": [
+    {
+      "text": "Ph. Gildas",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf6a165529dee97048107"
+      }
+    },
+    {
+      "text": "J-P Foucault",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf6a165529dee97048108"
+      }
+    },
+    {
+      "text": "J-P Elkabbach",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf6a165529dee97048109"
+      }
+    },
+    {
+      "text": "M. Drucker",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf6a165529dee9704810a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf74c65529dee9704810c"
+  },
+  "question": "Laquelle de ces personnalités du cinéma est née le plus tard ?",
+  "answers": [
+    {
+      "text": "Bill Murray",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf74c65529dee9704810d"
+      }
+    },
+    {
+      "text": "Robin Williams",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf74c65529dee9704810e"
+      }
+    },
+    {
+      "text": "Anthony Hopkins",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf74c65529dee9704810f"
+      }
+    },
+    {
+      "text": "Al Pacino",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf74c65529dee97048110"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cf76f65529dee97048112"
+  },
+  "question": "Quelle série télé a débuté par l'épisode « Surtout pas de neige à Hawaii » ?",
+  "answers": [
+    {
+      "text": "Kojak",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf76f65529dee97048113"
+      }
+    },
+    {
+      "text": "Dynastie",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf76f65529dee97048114"
+      }
+    },
+    {
+      "text": "Magnum",
+      "correct": true,
+      "_id": {
+        "$oid": "677cf76f65529dee97048115"
+      }
+    },
+    {
+      "text": "Dallas",
+      "correct": false,
+      "_id": {
+        "$oid": "677cf76f65529dee97048116"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfac965529dee97048118"
+  },
+  "question": "Assis à une table dressée à la française, votre verre à vin rouge est posé à droite du...",
+  "answers": [
+    {
+      "text": "Pain de table",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfac965529dee97048119"
+      }
+    },
+    {
+      "text": "Coquetier",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfac965529dee9704811a"
+      }
+    },
+    {
+      "text": "Verre à vin blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfac965529dee9704811b"
+      }
+    },
+    {
+      "text": "Verre à eau",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfac965529dee9704811c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfb0565529dee9704811e"
+  },
+  "question": "Laquelle de ces villes est située la plus au nord ?",
+  "answers": [
+    {
+      "text": "Copenhague",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfb0565529dee9704811f"
+      }
+    },
+    {
+      "text": "Stockholm",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfb0565529dee97048120"
+      }
+    },
+    {
+      "text": "Reykjavik",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfb0565529dee97048121"
+      }
+    },
+    {
+      "text": "Saint Petersbourg",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfb0565529dee97048122"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfd4865529dee97048124"
+  },
+  "question": "Selon le code de la route français, que signale un « H » majuscule noir ?",
+  "answers": [
+    {
+      "text": "Une clinique",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfd4865529dee97048125"
+      }
+    },
+    {
+      "text": "Une halte routière",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd4865529dee97048126"
+      }
+    },
+    {
+      "text": "Un motel",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd4865529dee97048127"
+      }
+    },
+    {
+      "text": "Un héliport",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd4865529dee97048128"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfd6d65529dee9704812a"
+  },
+  "question": "Dans quelle recette un oeuf dur est-il farci de mayonnaise et de jaune écrasé ?",
+  "answers": [
+    {
+      "text": "Hortensia",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd6d65529dee9704812b"
+      }
+    },
+    {
+      "text": "Bégonia",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd6d65529dee9704812c"
+      }
+    },
+    {
+      "text": "Mimosa",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfd6d65529dee9704812d"
+      }
+    },
+    {
+      "text": "Camélia",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd6d65529dee9704812e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfd9765529dee97048130"
+  },
+  "question": "Laquelle de ces célébrités fort convoitées ne fut jamais mariée ?",
+  "answers": [
+    {
+      "text": "George Sand",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd9765529dee97048131"
+      }
+    },
+    {
+      "text": "Paul Verlaine",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd9765529dee97048132"
+      }
+    },
+    {
+      "text": "Luis Mariano",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfd9765529dee97048133"
+      }
+    },
+    {
+      "text": "Jean Gabin",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfd9765529dee97048134"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfdba65529dee97048136"
+  },
+  "question": "En épousant le prince Charles, Camilla Parker Bowles est devenue duchesse de...",
+  "answers": [
+    {
+      "text": "Cornouailles",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfdba65529dee97048137"
+      }
+    },
+    {
+      "text": "Londres",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfdba65529dee97048138"
+      }
+    },
+    {
+      "text": "Cambridge",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfdba65529dee97048139"
+      }
+    },
+    {
+      "text": "Kent",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfdba65529dee9704813a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfdda65529dee9704813c"
+  },
+  "question": "Laquelle de ces épices ne pousse pas en état naturel ?",
+  "answers": [
+    {
+      "text": "Paprika",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfdda65529dee9704813d"
+      }
+    },
+    {
+      "text": "Curry",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfdda65529dee9704813e"
+      }
+    },
+    {
+      "text": "Muscade",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfdda65529dee9704813f"
+      }
+    },
+    {
+      "text": "Cardamone",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfdda65529dee97048140"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfe0565529dee97048142"
+  },
+  "question": "Quel insecte possède des espèces dites « champignonnistes » ?",
+  "answers": [
+    {
+      "text": "Cloporte",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe0565529dee97048143"
+      }
+    },
+    {
+      "text": "Mouche",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe0565529dee97048144"
+      }
+    },
+    {
+      "text": "Fourmi",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfe0565529dee97048145"
+      }
+    },
+    {
+      "text": "Puceron",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe0565529dee97048146"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfe3d65529dee97048148"
+  },
+  "question": "Lequel de ces objets Florent Pagny ne chante-t-il pas dans « Ma liberté de penser » ?",
+  "answers": [
+    {
+      "text": "Micro-ondes",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe3d65529dee97048149"
+      }
+    },
+    {
+      "text": "Cuillères",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe3d65529dee9704814a"
+      }
+    },
+    {
+      "text": "Télé",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe3d65529dee9704814b"
+      }
+    },
+    {
+      "text": "Lave vaisselle",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfe3d65529dee9704814c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfe5b65529dee9704814e"
+  },
+  "question": "Quel légume du bassin méditerranéen prépare-t-on « à la fontenelle » ?",
+  "answers": [
+    {
+      "text": "Maïs",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe5b65529dee9704814f"
+      }
+    },
+    {
+      "text": "Haricot verts",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe5b65529dee97048150"
+      }
+    },
+    {
+      "text": "Tomates",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe5b65529dee97048151"
+      }
+    },
+    {
+      "text": "Asperges",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfe5b65529dee97048152"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfe9865529dee97048154"
+  },
+  "question": "Avec quel poisson prépare-t-on la spécialité provençale appelée brandade ?",
+  "answers": [
+    {
+      "text": "Thon",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe9865529dee97048155"
+      }
+    },
+    {
+      "text": "Sardine",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe9865529dee97048156"
+      }
+    },
+    {
+      "text": "Espadon",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfe9865529dee97048157"
+      }
+    },
+    {
+      "text": "Morue",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfe9865529dee97048158"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfecf65529dee9704815a"
+  },
+  "question": "Laquelle de ces propositions désigne une race française de mouton ?",
+  "answers": [
+    {
+      "text": "Bleu du Maine",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfecf65529dee9704815b"
+      }
+    },
+    {
+      "text": "Cou clair du Bery",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfecf65529dee9704815c"
+      }
+    },
+    {
+      "text": "Cul noir limousin",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfecf65529dee9704815d"
+      }
+    },
+    {
+      "text": "Setter rouge",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfecf65529dee9704815e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cfefb65529dee97048160"
+  },
+  "question": "Dans quel film la première James Bond girl française a-t-elle joué ?",
+  "answers": [
+    {
+      "text": "Opération Tonnerre",
+      "correct": true,
+      "_id": {
+        "$oid": "677cfefb65529dee97048161"
+      }
+    },
+    {
+      "text": "Casino Royale",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfefb65529dee97048162"
+      }
+    },
+    {
+      "text": "Thunderball",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfefb65529dee97048163"
+      }
+    },
+    {
+      "text": "Goldfinger",
+      "correct": false,
+      "_id": {
+        "$oid": "677cfefb65529dee97048164"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "677cff2965529dee97048166"
+  },
+  "question": "Lequel de ces chanteurs a participé à la première tournée des Enfoirés en 1989 ?",
+  "answers": [
+    {
+      "text": "Patrick Fiori",
+      "correct": false,
+      "_id": {
+        "$oid": "677cff2965529dee97048167"
+      }
+    },
+    {
+      "text": "Bénabar",
+      "correct": false,
+      "_id": {
+        "$oid": "677cff2965529dee97048168"
+      }
+    },
+    {
+      "text": "Michel Sardou",
+      "correct": true,
+      "_id": {
+        "$oid": "677cff2965529dee97048169"
+      }
+    },
+    {
+      "text": "MC Solaar",
+      "correct": false,
+      "_id": {
+        "$oid": "677cff2965529dee9704816a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df00"
+  },
+  "question": "Quelle est la capitale de l'Afghanistan?",
+  "answers": [
+    {
+      "text": "Kaboul",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df01"
+      }
+    },
+    {
+      "text": "Kandahar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df02"
+      }
+    },
+    {
+      "text": "Herat",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df03"
+      }
+    },
+    {
+      "text": "Mazar-i-Sharif",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df04"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df05"
+  },
+  "question": "Quel est le plus haut sommet d'Europe?",
+  "answers": [
+    {
+      "text": "Mont Elbrouz",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df06"
+      }
+    },
+    {
+      "text": "Mont Blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df07"
+      }
+    },
+    {
+      "text": "Mont Rose",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df08"
+      }
+    },
+    {
+      "text": "Mont Cervin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df09"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df14"
+  },
+  "question": "Quelle est la capitale de l'Arabie Saoudite?",
+  "answers": [
+    {
+      "text": "Riyad",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df15"
+      }
+    },
+    {
+      "text": "Jeddah",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df16"
+      }
+    },
+    {
+      "text": "La Mecque",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df17"
+      }
+    },
+    {
+      "text": "Médine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df18"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df1e"
+  },
+  "question": "Quelle est la capitale du Chili?",
+  "answers": [
+    {
+      "text": "Santiago",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df1f"
+      }
+    },
+    {
+      "text": "Valparaiso",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df20"
+      }
+    },
+    {
+      "text": "Concepción",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df21"
+      }
+    },
+    {
+      "text": "La Serena",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df22"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df23"
+  },
+  "question": "Quel est le plus grand pays d'Afrique par superficie?",
+  "answers": [
+    {
+      "text": "Algérie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df24"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df25"
+      }
+    },
+    {
+      "text": "Libye",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df26"
+      }
+    },
+    {
+      "text": "Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df27"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df3c"
+  },
+  "question": "Quelle est la capitale du Mexique?",
+  "answers": [
+    {
+      "text": "Mexico",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df3d"
+      }
+    },
+    {
+      "text": "Guadalajara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df3e"
+      }
+    },
+    {
+      "text": "Monterrey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df3f"
+      }
+    },
+    {
+      "text": "Puebla",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df40"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df0a"
+  },
+  "question": "Quelle est la capitale de la Malaisie?",
+  "answers": [
+    {
+      "text": "Kuala Lumpur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df0b"
+      }
+    },
+    {
+      "text": "George Town",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df0c"
+      }
+    },
+    {
+      "text": "Johor Bahru",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df0d"
+      }
+    },
+    {
+      "text": "Kuching",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df0e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df0f"
+  },
+  "question": "Quel est le fleuve le plus long d'Europe?",
+  "answers": [
+    {
+      "text": "Volga",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df10"
+      }
+    },
+    {
+      "text": "Danube",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df11"
+      }
+    },
+    {
+      "text": "Dniepr",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df12"
+      }
+    },
+    {
+      "text": "Oural",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df13"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df19"
+  },
+  "question": "Quelle est la plus grande île du Japon?",
+  "answers": [
+    {
+      "text": "Honshu",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df1a"
+      }
+    },
+    {
+      "text": "Hokkaido",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df1b"
+      }
+    },
+    {
+      "text": "Kyushu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df1c"
+      }
+    },
+    {
+      "text": "Shikoku",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df1d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df32"
+  },
+  "question": "Quelle est la capitale du Vietnam?",
+  "answers": [
+    {
+      "text": "Hanoï",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df33"
+      }
+    },
+    {
+      "text": "Ho Chi Minh Ville",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df34"
+      }
+    },
+    {
+      "text": "Da Nang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df35"
+      }
+    },
+    {
+      "text": "Hai Phong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df36"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df4b"
+  },
+  "question": "Quel est le pays le plus peuplé de l'Union européenne?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df4c"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df4d"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df4e"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df4f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4def1"
+  },
+  "question": "Quelle est la capitale de l'Allemagne?",
+  "answers": [
+    {
+      "text": "Berlin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4def2"
+      }
+    },
+    {
+      "text": "Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4def3"
+      }
+    },
+    {
+      "text": "Francfort",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4def4"
+      }
+    },
+    {
+      "text": "Hambourg",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4def5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4def6"
+  },
+  "question": "Quel est le plus grand lac d'Afrique?",
+  "answers": [
+    {
+      "text": "Lac Victoria",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4def7"
+      }
+    },
+    {
+      "text": "Lac Tanganyika",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4def8"
+      }
+    },
+    {
+      "text": "Lac Malawi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4def9"
+      }
+    },
+    {
+      "text": "Lac Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4defa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df28"
+  },
+  "question": "Quelle est la capitale de la Thaïlande?",
+  "answers": [
+    {
+      "text": "Bangkok",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df29"
+      }
+    },
+    {
+      "text": "Chiang Mai",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df2a"
+      }
+    },
+    {
+      "text": "Pattaya",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df2b"
+      }
+    },
+    {
+      "text": "Phuket",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df2c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df2d"
+  },
+  "question": "Quelle est la plus grande île de la Méditerranée?",
+  "answers": [
+    {
+      "text": "Sicile",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df2e"
+      }
+    },
+    {
+      "text": "Crète",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df2f"
+      }
+    },
+    {
+      "text": "Chypre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df30"
+      }
+    },
+    {
+      "text": "Sardaigne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df31"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df37"
+  },
+  "question": "Quel est le plus grand lac en Amérique du Nord?",
+  "answers": [
+    {
+      "text": "Lac Supérieur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df38"
+      }
+    },
+    {
+      "text": "Lac Michigan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df39"
+      }
+    },
+    {
+      "text": "Lac Huron",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df3a"
+      }
+    },
+    {
+      "text": "Lac Érié",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df3b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df41"
+  },
+  "question": "Quel est le plus grand désert en Asie?",
+  "answers": [
+    {
+      "text": "Désert de Gobi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df42"
+      }
+    },
+    {
+      "text": "Désert d'Arabie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df43"
+      }
+    },
+    {
+      "text": "Désert de Karakoum",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df44"
+      }
+    },
+    {
+      "text": "Désert de Thar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df45"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df5a"
+  },
+  "question": "Quel est le plus grand pays d'Amérique du Sud par superficie?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df5b"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df5c"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df5d"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df5e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4defb"
+  },
+  "question": "Quel est le plus grand désert d'Afrique?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4defc"
+      }
+    },
+    {
+      "text": "Désert du Namib",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4defd"
+      }
+    },
+    {
+      "text": "Désert du Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4defe"
+      }
+    },
+    {
+      "text": "Désert du Karoo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4deff"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df46"
+  },
+  "question": "Quelle est la capitale de la Nouvelle-Zélande?",
+  "answers": [
+    {
+      "text": "Wellington",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df47"
+      }
+    },
+    {
+      "text": "Auckland",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df48"
+      }
+    },
+    {
+      "text": "Christchurch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df49"
+      }
+    },
+    {
+      "text": "Hamilton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df4a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cc4e373b56235ce4df50"
+  },
+  "question": "Quelle est la plus grande ville du Brésil?",
+  "answers": [
+    {
+      "text": "São Paulo",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df51"
+      }
+    },
+    {
+      "text": "Rio de Janeiro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df52"
+      }
+    },
+    {
+      "text": "Brasília",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df53"
+      }
+    },
+    {
+      "text": "Salvador",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cc4e373b56235ce4df54"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc5ea"
+  },
+  "question": "Quel est le plus grand désert d'Afrique?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5eb"
+      }
+    },
+    {
+      "text": "Désert du Namib",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5ec"
+      }
+    },
+    {
+      "text": "Désert du Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5ed"
+      }
+    },
+    {
+      "text": "Désert du Karoo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5ee"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc5f9"
+  },
+  "question": "Quelle est la capitale de la Malaisie?",
+  "answers": [
+    {
+      "text": "Kuala Lumpur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5fa"
+      }
+    },
+    {
+      "text": "George Town",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5fb"
+      }
+    },
+    {
+      "text": "Johor Bahru",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5fc"
+      }
+    },
+    {
+      "text": "Kuching",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5fd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc5fe"
+  },
+  "question": "Quel est le fleuve le plus long d'Europe?",
+  "answers": [
+    {
+      "text": "Volga",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5ff"
+      }
+    },
+    {
+      "text": "Danube",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc600"
+      }
+    },
+    {
+      "text": "Dniepr",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc601"
+      }
+    },
+    {
+      "text": "Oural",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc602"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc603"
+  },
+  "question": "Quelle est la capitale de l'Arabie Saoudite?",
+  "answers": [
+    {
+      "text": "Riyad",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc604"
+      }
+    },
+    {
+      "text": "Jeddah",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc605"
+      }
+    },
+    {
+      "text": "La Mecque",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc606"
+      }
+    },
+    {
+      "text": "Médine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc607"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc608"
+  },
+  "question": "Quelle est la plus grande île du Japon?",
+  "answers": [
+    {
+      "text": "Honshu",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc609"
+      }
+    },
+    {
+      "text": "Hokkaido",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc60a"
+      }
+    },
+    {
+      "text": "Kyushu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc60b"
+      }
+    },
+    {
+      "text": "Shikoku",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc60c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc60d"
+  },
+  "question": "Quelle est la capitale du Chili?",
+  "answers": [
+    {
+      "text": "Santiago",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc60e"
+      }
+    },
+    {
+      "text": "Valparaiso",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc60f"
+      }
+    },
+    {
+      "text": "Concepción",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc610"
+      }
+    },
+    {
+      "text": "La Serena",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc611"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc612"
+  },
+  "question": "Quel est le plus grand pays d'Afrique par superficie?",
+  "answers": [
+    {
+      "text": "Algérie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc613"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc614"
+      }
+    },
+    {
+      "text": "Libye",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc615"
+      }
+    },
+    {
+      "text": "Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc616"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc61c"
+  },
+  "question": "Quelle est la plus grande île de la Méditerranée?",
+  "answers": [
+    {
+      "text": "Sicile",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc61d"
+      }
+    },
+    {
+      "text": "Crète",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc61e"
+      }
+    },
+    {
+      "text": "Chypre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc61f"
+      }
+    },
+    {
+      "text": "Sardaigne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc620"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc630"
+  },
+  "question": "Quel est le plus grand désert en Asie?",
+  "answers": [
+    {
+      "text": "Désert de Gobi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc631"
+      }
+    },
+    {
+      "text": "Désert d'Arabie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc632"
+      }
+    },
+    {
+      "text": "Désert de Karakoum",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc633"
+      }
+    },
+    {
+      "text": "Désert de Thar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc634"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc63a"
+  },
+  "question": "Quel est le pays le plus peuplé de l'Union européenne?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc63b"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc63c"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc63d"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc63e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc649"
+  },
+  "question": "Quel est le plus grand pays d'Amérique du Sud par superficie?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc64a"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc64b"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc64c"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc64d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc621"
+  },
+  "question": "Quelle est la capitale du Vietnam?",
+  "answers": [
+    {
+      "text": "Hanoï",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc622"
+      }
+    },
+    {
+      "text": "Ho Chi Minh Ville",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc623"
+      }
+    },
+    {
+      "text": "Da Nang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc624"
+      }
+    },
+    {
+      "text": "Hai Phong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc625"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc635"
+  },
+  "question": "Quelle est la capitale de la Nouvelle-Zélande?",
+  "answers": [
+    {
+      "text": "Wellington",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc636"
+      }
+    },
+    {
+      "text": "Auckland",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc637"
+      }
+    },
+    {
+      "text": "Christchurch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc638"
+      }
+    },
+    {
+      "text": "Hamilton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc639"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc5e0"
+  },
+  "question": "Quelle est la capitale de l'Allemagne?",
+  "answers": [
+    {
+      "text": "Berlin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5e1"
+      }
+    },
+    {
+      "text": "Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5e2"
+      }
+    },
+    {
+      "text": "Francfort",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5e3"
+      }
+    },
+    {
+      "text": "Hambourg",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5e4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc617"
+  },
+  "question": "Quelle est la capitale de la Thaïlande?",
+  "answers": [
+    {
+      "text": "Bangkok",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc618"
+      }
+    },
+    {
+      "text": "Chiang Mai",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc619"
+      }
+    },
+    {
+      "text": "Pattaya",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc61a"
+      }
+    },
+    {
+      "text": "Phuket",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc61b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc62b"
+  },
+  "question": "Quelle est la capitale du Mexique?",
+  "answers": [
+    {
+      "text": "Mexico",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc62c"
+      }
+    },
+    {
+      "text": "Guadalajara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc62d"
+      }
+    },
+    {
+      "text": "Monterrey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc62e"
+      }
+    },
+    {
+      "text": "Puebla",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc62f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc5ef"
+  },
+  "question": "Quelle est la capitale de l'Afghanistan?",
+  "answers": [
+    {
+      "text": "Kaboul",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5f0"
+      }
+    },
+    {
+      "text": "Kandahar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5f1"
+      }
+    },
+    {
+      "text": "Herat",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5f2"
+      }
+    },
+    {
+      "text": "Mazar-i-Sharif",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5f3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cd7235d5fbb74eedc5f4"
+  },
+  "question": "Quel est le plus haut sommet d'Europe?",
+  "answers": [
+    {
+      "text": "Mont Elbrouz",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5f5"
+      }
+    },
+    {
+      "text": "Mont Blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5f6"
+      }
+    },
+    {
+      "text": "Mont Rose",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5f7"
+      }
+    },
+    {
+      "text": "Mont Cervin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cd7235d5fbb74eedc5f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8f79"
+  },
+  "question": "Quelle est la capitale de l'Allemagne?",
+  "answers": [
+    {
+      "text": "Berlin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f7a"
+      }
+    },
+    {
+      "text": "Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f7b"
+      }
+    },
+    {
+      "text": "Francfort",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f7c"
+      }
+    },
+    {
+      "text": "Hambourg",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f7d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8f83"
+  },
+  "question": "Quel est le plus grand désert d'Afrique?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f84"
+      }
+    },
+    {
+      "text": "Désert du Namib",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f85"
+      }
+    },
+    {
+      "text": "Désert du Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f86"
+      }
+    },
+    {
+      "text": "Désert du Karoo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f87"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8f88"
+  },
+  "question": "Quelle est la capitale de l'Afghanistan?",
+  "answers": [
+    {
+      "text": "Kaboul",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f89"
+      }
+    },
+    {
+      "text": "Kandahar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f8a"
+      }
+    },
+    {
+      "text": "Herat",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f8b"
+      }
+    },
+    {
+      "text": "Mazar-i-Sharif",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f8c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8f8d"
+  },
+  "question": "Quel est le plus haut sommet d'Europe?",
+  "answers": [
+    {
+      "text": "Mont Elbrouz",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f8e"
+      }
+    },
+    {
+      "text": "Mont Blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f8f"
+      }
+    },
+    {
+      "text": "Mont Rose",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f90"
+      }
+    },
+    {
+      "text": "Mont Cervin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f91"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8f97"
+  },
+  "question": "Quel est le fleuve le plus long d'Europe?",
+  "answers": [
+    {
+      "text": "Volga",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f98"
+      }
+    },
+    {
+      "text": "Danube",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f99"
+      }
+    },
+    {
+      "text": "Dniepr",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f9a"
+      }
+    },
+    {
+      "text": "Oural",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f9b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fa1"
+  },
+  "question": "Quelle est la plus grande île du Japon?",
+  "answers": [
+    {
+      "text": "Honshu",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fa2"
+      }
+    },
+    {
+      "text": "Hokkaido",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fa3"
+      }
+    },
+    {
+      "text": "Kyushu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fa4"
+      }
+    },
+    {
+      "text": "Shikoku",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fa5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fa6"
+  },
+  "question": "Quelle est la capitale du Chili?",
+  "answers": [
+    {
+      "text": "Santiago",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fa7"
+      }
+    },
+    {
+      "text": "Valparaiso",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fa8"
+      }
+    },
+    {
+      "text": "Concepción",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fa9"
+      }
+    },
+    {
+      "text": "La Serena",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8faa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fab"
+  },
+  "question": "Quel est le plus grand pays d'Afrique par superficie?",
+  "answers": [
+    {
+      "text": "Algérie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fac"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fad"
+      }
+    },
+    {
+      "text": "Libye",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fae"
+      }
+    },
+    {
+      "text": "Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8faf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fb0"
+  },
+  "question": "Quelle est la capitale de la Thaïlande?",
+  "answers": [
+    {
+      "text": "Bangkok",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fb1"
+      }
+    },
+    {
+      "text": "Chiang Mai",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fb2"
+      }
+    },
+    {
+      "text": "Pattaya",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fb3"
+      }
+    },
+    {
+      "text": "Phuket",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fb4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fce"
+  },
+  "question": "Quelle est la capitale de la Nouvelle-Zélande?",
+  "answers": [
+    {
+      "text": "Wellington",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fcf"
+      }
+    },
+    {
+      "text": "Auckland",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fd0"
+      }
+    },
+    {
+      "text": "Christchurch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fd1"
+      }
+    },
+    {
+      "text": "Hamilton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fd2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fd3"
+  },
+  "question": "Quel est le pays le plus peuplé de l'Union européenne?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fd4"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fd5"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fd6"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fd7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8f9c"
+  },
+  "question": "Quelle est la capitale de l'Arabie Saoudite?",
+  "answers": [
+    {
+      "text": "Riyad",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f9d"
+      }
+    },
+    {
+      "text": "Jeddah",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f9e"
+      }
+    },
+    {
+      "text": "La Mecque",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f9f"
+      }
+    },
+    {
+      "text": "Médine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fa0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fba"
+  },
+  "question": "Quelle est la capitale du Vietnam?",
+  "answers": [
+    {
+      "text": "Hanoï",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fbb"
+      }
+    },
+    {
+      "text": "Ho Chi Minh Ville",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fbc"
+      }
+    },
+    {
+      "text": "Da Nang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fbd"
+      }
+    },
+    {
+      "text": "Hai Phong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fbe"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fc9"
+  },
+  "question": "Quel est le plus grand désert en Asie?",
+  "answers": [
+    {
+      "text": "Désert de Gobi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fca"
+      }
+    },
+    {
+      "text": "Désert d'Arabie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fcb"
+      }
+    },
+    {
+      "text": "Désert de Karakoum",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fcc"
+      }
+    },
+    {
+      "text": "Désert de Thar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fcd"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fe2"
+  },
+  "question": "Quel est le plus grand pays d'Amérique du Sud par superficie?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fe3"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fe4"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fe5"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fe6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fb5"
+  },
+  "question": "Quelle est la plus grande île de la Méditerranée?",
+  "answers": [
+    {
+      "text": "Sicile",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fb6"
+      }
+    },
+    {
+      "text": "Crète",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fb7"
+      }
+    },
+    {
+      "text": "Chypre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fb8"
+      }
+    },
+    {
+      "text": "Sardaigne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fb9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8fc4"
+  },
+  "question": "Quelle est la capitale du Mexique?",
+  "answers": [
+    {
+      "text": "Mexico",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fc5"
+      }
+    },
+    {
+      "text": "Guadalajara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fc6"
+      }
+    },
+    {
+      "text": "Monterrey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fc7"
+      }
+    },
+    {
+      "text": "Puebla",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8fc8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3cfc10afdf39dca1d8f92"
+  },
+  "question": "Quelle est la capitale de la Malaisie?",
+  "answers": [
+    {
+      "text": "Kuala Lumpur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f93"
+      }
+    },
+    {
+      "text": "George Town",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f94"
+      }
+    },
+    {
+      "text": "Johor Bahru",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f95"
+      }
+    },
+    {
+      "text": "Kuching",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3cfc10afdf39dca1d8f96"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb76"
+  },
+  "question": "Quel est le plus haut sommet d'Europe?",
+  "answers": [
+    {
+      "text": "Mont Elbrouz",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb77"
+      }
+    },
+    {
+      "text": "Mont Blanc",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb78"
+      }
+    },
+    {
+      "text": "Mont Rose",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb79"
+      }
+    },
+    {
+      "text": "Mont Cervin",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb7a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb80"
+  },
+  "question": "Quel est le fleuve le plus long d'Europe?",
+  "answers": [
+    {
+      "text": "Volga",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb81"
+      }
+    },
+    {
+      "text": "Danube",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb82"
+      }
+    },
+    {
+      "text": "Dniepr",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb83"
+      }
+    },
+    {
+      "text": "Oural",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb84"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb85"
+  },
+  "question": "Quelle est la capitale de l'Arabie Saoudite?",
+  "answers": [
+    {
+      "text": "Riyad",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb86"
+      }
+    },
+    {
+      "text": "Jeddah",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb87"
+      }
+    },
+    {
+      "text": "La Mecque",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb88"
+      }
+    },
+    {
+      "text": "Médine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb89"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb8a"
+  },
+  "question": "Quelle est la plus grande île du Japon?",
+  "answers": [
+    {
+      "text": "Honshu",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb8b"
+      }
+    },
+    {
+      "text": "Hokkaido",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb8c"
+      }
+    },
+    {
+      "text": "Kyushu",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb8d"
+      }
+    },
+    {
+      "text": "Shikoku",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb8e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb94"
+  },
+  "question": "Quel est le plus grand pays d'Afrique par superficie?",
+  "answers": [
+    {
+      "text": "Algérie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb95"
+      }
+    },
+    {
+      "text": "Soudan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb96"
+      }
+    },
+    {
+      "text": "Libye",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb97"
+      }
+    },
+    {
+      "text": "Tchad",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb98"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb9e"
+  },
+  "question": "Quelle est la plus grande île de la Méditerranée?",
+  "answers": [
+    {
+      "text": "Sicile",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb9f"
+      }
+    },
+    {
+      "text": "Crète",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeba0"
+      }
+    },
+    {
+      "text": "Chypre",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeba1"
+      }
+    },
+    {
+      "text": "Sardaigne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeba2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb99"
+  },
+  "question": "Quelle est la capitale de la Thaïlande?",
+  "answers": [
+    {
+      "text": "Bangkok",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb9a"
+      }
+    },
+    {
+      "text": "Chiang Mai",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb9b"
+      }
+    },
+    {
+      "text": "Pattaya",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb9c"
+      }
+    },
+    {
+      "text": "Phuket",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb9d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbebbc"
+  },
+  "question": "Quel est le pays le plus peuplé de l'Union européenne?",
+  "answers": [
+    {
+      "text": "Allemagne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebbd"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebbe"
+      }
+    },
+    {
+      "text": "Royaume-Uni",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebbf"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebc0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb6c"
+  },
+  "question": "Quel est le plus grand désert d'Afrique?",
+  "answers": [
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb6d"
+      }
+    },
+    {
+      "text": "Désert du Namib",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb6e"
+      }
+    },
+    {
+      "text": "Désert du Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb6f"
+      }
+    },
+    {
+      "text": "Désert du Karoo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb70"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb7b"
+  },
+  "question": "Quelle est la capitale de la Malaisie?",
+  "answers": [
+    {
+      "text": "Kuala Lumpur",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb7c"
+      }
+    },
+    {
+      "text": "George Town",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb7d"
+      }
+    },
+    {
+      "text": "Johor Bahru",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb7e"
+      }
+    },
+    {
+      "text": "Kuching",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb7f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbebb2"
+  },
+  "question": "Quel est le plus grand désert en Asie?",
+  "answers": [
+    {
+      "text": "Désert de Gobi",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebb3"
+      }
+    },
+    {
+      "text": "Désert d'Arabie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebb4"
+      }
+    },
+    {
+      "text": "Désert de Karakoum",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebb5"
+      }
+    },
+    {
+      "text": "Désert de Thar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebb6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbebb7"
+  },
+  "question": "Quelle est la capitale de la Nouvelle-Zélande?",
+  "answers": [
+    {
+      "text": "Wellington",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebb8"
+      }
+    },
+    {
+      "text": "Auckland",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebb9"
+      }
+    },
+    {
+      "text": "Christchurch",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebba"
+      }
+    },
+    {
+      "text": "Hamilton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebbb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb62"
+  },
+  "question": "Quelle est la capitale de l'Allemagne?",
+  "answers": [
+    {
+      "text": "Berlin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb63"
+      }
+    },
+    {
+      "text": "Munich",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb64"
+      }
+    },
+    {
+      "text": "Francfort",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb65"
+      }
+    },
+    {
+      "text": "Hambourg",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb66"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb71"
+  },
+  "question": "Quelle est la capitale de l'Afghanistan?",
+  "answers": [
+    {
+      "text": "Kaboul",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb72"
+      }
+    },
+    {
+      "text": "Kandahar",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb73"
+      }
+    },
+    {
+      "text": "Herat",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb74"
+      }
+    },
+    {
+      "text": "Mazar-i-Sharif",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb75"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeb8f"
+  },
+  "question": "Quelle est la capitale du Chili?",
+  "answers": [
+    {
+      "text": "Santiago",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb90"
+      }
+    },
+    {
+      "text": "Valparaiso",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb91"
+      }
+    },
+    {
+      "text": "Concepción",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb92"
+      }
+    },
+    {
+      "text": "La Serena",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeb93"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbeba3"
+  },
+  "question": "Quelle est la capitale du Vietnam?",
+  "answers": [
+    {
+      "text": "Hanoï",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeba4"
+      }
+    },
+    {
+      "text": "Ho Chi Minh Ville",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeba5"
+      }
+    },
+    {
+      "text": "Da Nang",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeba6"
+      }
+    },
+    {
+      "text": "Hai Phong",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbeba7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbebad"
+  },
+  "question": "Quelle est la capitale du Mexique?",
+  "answers": [
+    {
+      "text": "Mexico",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebae"
+      }
+    },
+    {
+      "text": "Guadalajara",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebaf"
+      }
+    },
+    {
+      "text": "Monterrey",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebb0"
+      }
+    },
+    {
+      "text": "Puebla",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebb1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d022d7a5a2ce85cbebcb"
+  },
+  "question": "Quel est le plus grand pays d'Amérique du Sud par superficie?",
+  "answers": [
+    {
+      "text": "Brésil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebcc"
+      }
+    },
+    {
+      "text": "Argentine",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebcd"
+      }
+    },
+    {
+      "text": "Pérou",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebce"
+      }
+    },
+    {
+      "text": "Colombie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d022d7a5a2ce85cbebcf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e07e"
+  },
+  "question": "Quel est l’élément chimique dont le symbole est 'Na' ?",
+  "answers": [
+    {
+      "text": "Magnésium",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e07f"
+      }
+    },
+    {
+      "text": "Sodium",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e080"
+      }
+    },
+    {
+      "text": "Nickel",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e081"
+      }
+    },
+    {
+      "text": "Neon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e082"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e042"
+  },
+  "question": "Quel est le nom du plus grand satellite naturel de Jupiter ?",
+  "answers": [
+    {
+      "text": "Io",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e043"
+      }
+    },
+    {
+      "text": "Ganymède",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e044"
+      }
+    },
+    {
+      "text": "Europe",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e045"
+      }
+    },
+    {
+      "text": "Callisto",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e046"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e047"
+  },
+  "question": "Dans quel pays trouve-t-on la Tour de Pise ?",
+  "answers": [
+    {
+      "text": "Espagne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e048"
+      }
+    },
+    {
+      "text": "Italie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e049"
+      }
+    },
+    {
+      "text": "France",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e04a"
+      }
+    },
+    {
+      "text": "Grèce",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e04b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e04c"
+  },
+  "question": "Quelle est la monnaie officielle de la Suisse ?",
+  "answers": [
+    {
+      "text": "Euro",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e04d"
+      }
+    },
+    {
+      "text": "Franc suisse",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e04e"
+      }
+    },
+    {
+      "text": "Livre sterling",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e04f"
+      }
+    },
+    {
+      "text": "Couronne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e050"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e051"
+  },
+  "question": "Quel est le plus grand désert chaud du monde ?",
+  "answers": [
+    {
+      "text": "Gobi",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e052"
+      }
+    },
+    {
+      "text": "Sahara",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e053"
+      }
+    },
+    {
+      "text": "Kalahari",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e054"
+      }
+    },
+    {
+      "text": "Atacama",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e055"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e056"
+  },
+  "question": "Quel est le nom du fleuve qui traverse l'Égypte ?",
+  "answers": [
+    {
+      "text": "Congo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e057"
+      }
+    },
+    {
+      "text": "Nil",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e058"
+      }
+    },
+    {
+      "text": "Zambèze",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e059"
+      }
+    },
+    {
+      "text": "Niger",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e05a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e06a"
+  },
+  "question": "Quel est le plus long fleuve d'Amérique du Sud ?",
+  "answers": [
+    {
+      "text": "Paraná",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e06b"
+      }
+    },
+    {
+      "text": "Amazonie",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e06c"
+      }
+    },
+    {
+      "text": "Orénoque",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e06d"
+      }
+    },
+    {
+      "text": "São Francisco",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e06e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e06f"
+  },
+  "question": "Quel est le nom du dieu principal de la mythologie nordique ?",
+  "answers": [
+    {
+      "text": "Thor",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e070"
+      }
+    },
+    {
+      "text": "Odin",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e071"
+      }
+    },
+    {
+      "text": "Loki",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e072"
+      }
+    },
+    {
+      "text": "Freyja",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e073"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e083"
+  },
+  "question": "Quelle est la langue officielle du Brésil ?",
+  "answers": [
+    {
+      "text": "Espagnol",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e084"
+      }
+    },
+    {
+      "text": "Portugais",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e085"
+      }
+    },
+    {
+      "text": "Français",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e086"
+      }
+    },
+    {
+      "text": "Anglais",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e087"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e088"
+  },
+  "question": "Quel est l'océan le plus profond du monde ?",
+  "answers": [
+    {
+      "text": "Atlantique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e089"
+      }
+    },
+    {
+      "text": "Pacifique",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e08a"
+      }
+    },
+    {
+      "text": "Indien",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e08b"
+      }
+    },
+    {
+      "text": "Arctique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e08c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e092"
+  },
+  "question": "Qui a écrit 'Les Trois Mousquetaires' ?",
+  "answers": [
+    {
+      "text": "Victor Hugo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e093"
+      }
+    },
+    {
+      "text": "Alexandre Dumas",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e094"
+      }
+    },
+    {
+      "text": "Jules Verne",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e095"
+      }
+    },
+    {
+      "text": "Émile Zola",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e096"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e060"
+  },
+  "question": "Dans quel océan se trouve l’île de Madagascar ?",
+  "answers": [
+    {
+      "text": "Pacifique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e061"
+      }
+    },
+    {
+      "text": "Indien",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e062"
+      }
+    },
+    {
+      "text": "Atlantique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e063"
+      }
+    },
+    {
+      "text": "Arctique",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e064"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e074"
+  },
+  "question": "Qui a découvert l'Amérique en 1492 ?",
+  "answers": [
+    {
+      "text": "Marco Polo",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e075"
+      }
+    },
+    {
+      "text": "Christophe Colomb",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e076"
+      }
+    },
+    {
+      "text": "James Cook",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e077"
+      }
+    },
+    {
+      "text": "Ferdinand Magellan",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e078"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e08d"
+  },
+  "question": "Dans quel pays se trouve la Grande Muraille ?",
+  "answers": [
+    {
+      "text": "Japon",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e08e"
+      }
+    },
+    {
+      "text": "Chine",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e08f"
+      }
+    },
+    {
+      "text": "Mongolie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e090"
+      }
+    },
+    {
+      "text": "Inde",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e091"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e097"
+  },
+  "question": "Quel est le nom du célèbre physicien qui a élaboré la théorie de la relativité ?",
+  "answers": [
+    {
+      "text": "Isaac Newton",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e098"
+      }
+    },
+    {
+      "text": "Albert Einstein",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e099"
+      }
+    },
+    {
+      "text": "Galilée",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e09a"
+      }
+    },
+    {
+      "text": "Niels Bohr",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e09b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e0a1"
+  },
+  "question": "Quel pays a pour capitale Bangkok ?",
+  "answers": [
+    {
+      "text": "Vietnam",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e0a2"
+      }
+    },
+    {
+      "text": "Thaïlande",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e0a3"
+      }
+    },
+    {
+      "text": "Indonésie",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e0a4"
+      }
+    },
+    {
+      "text": "Cambodge",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e0a5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e05b"
+  },
+  "question": "Quel est le nom du volcan qui a détruit Pompéi en l’an 79 ?",
+  "answers": [
+    {
+      "text": "Etna",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e05c"
+      }
+    },
+    {
+      "text": "Vésuve",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e05d"
+      }
+    },
+    {
+      "text": "Krakatoa",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e05e"
+      }
+    },
+    {
+      "text": "Fujiyama",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e05f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "67a3d08513c5a47e1c06e079"
+  },
+  "question": "Quelle est la capitale du Portugal ?",
+  "answers": [
+    {
+      "text": "Madrid",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e07a"
+      }
+    },
+    {
+      "text": "Lisbonne",
+      "correct": true,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e07b"
+      }
+    },
+    {
+      "text": "Barcelone",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e07c"
+      }
+    },
+    {
+      "text": "Porto",
+      "correct": false,
+      "_id": {
+        "$oid": "67a3d08513c5a47e1c06e07d"
+      }
+    }
+  ],
+  "__v": 0
+}]
