@@ -15,7 +15,7 @@ export default function HomePage() {
             Le meilleur jeu de quiz en ligne pour des soirées entre amis, 
             en famille ou entre collègues.
           </p>
-          <form action="/categories">
+          <form action="/jouer">
             <button 
               type="submit"
               className="bg-green-500 hover:bg-green-600 text-white text-xl font-bold py-4 px-8 rounded-full transform hover:scale-105 transition-all duration-300 shadow-lg"
@@ -85,6 +85,7 @@ export default function HomePage() {
             >
               <ol className="list-decimal pl-5 space-y-2">
                 <li>Cliquez sur "JOUER"</li>
+                <li>Choisissez le jeu classique ou le mode par équipes</li>
                 <li>Choisissez une catégorie</li>
                 <li>Partagez le code de la partie avec vos amis ou votre famille</li>
                 <li>Commencez à jouer ensemble !</li>
