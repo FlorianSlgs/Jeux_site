@@ -49,7 +49,7 @@ function ScreenAudioPlayer({ question, soundReady, onEnable }) {
   };
 
   useEffect(() => {
-    if (!soundReady || youtubeId) return undefined;
+    if (youtubeId) return undefined;
     if (question?.audioUrl) {
       const audio = new Audio(question.audioUrl);
       audioRef.current = audio;
@@ -62,6 +62,14 @@ function ScreenAudioPlayer({ question, soundReady, onEnable }) {
     }
     return undefined;
   }, [question?.id, question?.audioUrl, question?.melody, youtubeId, soundReady]);
+
+  const prevSoundReady = useRef(soundReady);
+  useEffect(() => {
+    if (soundReady && !prevSoundReady.current && youtubeId) {
+      setYoutubeKey((key) => key + 1);
+    }
+    prevSoundReady.current = soundReady;
+  }, [soundReady, youtubeId]);
 
   if (!hasMedia) return null;
 
@@ -84,7 +92,7 @@ function ScreenAudioPlayer({ question, soundReady, onEnable }) {
           🔊 Activer le son et écouter
         </button>
       )}
-      {soundReady && youtubeId && (
+      {youtubeId && (
         <iframe
           key={`${question.id}-${youtubeKey}`}
           src={`https://www.youtube.com/embed/${youtubeId}?autoplay=1&controls=0&modestbranding=1&rel=0&playsinline=1`}
@@ -113,6 +121,19 @@ export default function MatchScreenPage() {
     const onFullscreenChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
     document.addEventListener('fullscreenchange', onFullscreenChange);
     return () => document.removeEventListener('fullscreenchange', onFullscreenChange);
+  }, []);
+
+  useEffect(() => {
+    const unlock = () => {
+      unlockAudio();
+      setSoundReady(true);
+    };
+    window.addEventListener('pointerdown', unlock, { once: true });
+    window.addEventListener('keydown', unlock, { once: true });
+    return () => {
+      window.removeEventListener('pointerdown', unlock);
+      window.removeEventListener('keydown', unlock);
+    };
   }, []);
 
   const toggleFullscreen = async () => {
