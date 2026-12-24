@@ -1,14 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://quiz-multijoueur.fr</loc><lastmod>2026-12-24T20:52:22.156Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/blog</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/blog/activites-entre-amis</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/blog/benefices-quiz</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/blog/importance-culture-generale</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/categories</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/faq</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/jouer</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/match</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/match/ecran</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
-<url><loc>https://quiz-multijoueur.fr/quiz</loc><lastmod>2026-12-24T20:52:22.157Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/blog</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/blog/activites-entre-amis</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/blog/benefices-quiz</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/blog/importance-culture-generale</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/categories</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/faq</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/jouer</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/match</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
+<url><loc>https://quiz-multijoueur.fr/quiz</loc><lastmod>2026-12-24T21:17:58.746Z</lastmod><changefreq>daily</changefreq><priority>0.7</priority></url>
 </urlset>

@@ -1,23 +1,17 @@
 import ClientAccordion from '../../components/ClientAccordion'
 import FeatureCard from '../../components/FeatureCard'
-import Head from 'next/head'
+import { pageMetadata } from '../../../lib/seo';
+
+export const metadata = pageMetadata({
+  title: 'Pourquoi les activités entre amis sont essentielles ? | Jeux Quiz En Ligne',
+  description: "Découvrez l'importance des moments partagés entre amis pour maintenir une vie sociale épanouie et enrichissante. Conseils et activités pour renforcer vos liens d'amitié.",
+  keywords: 'activités entre amis, vie sociale, amitié, liens sociaux, bien-être social, jeux entre amis, quiz entre amis',
+  path: '/blog/activites-entre-amis',
+});
 
 export default function ArticleActivitesAmis() {
   return (
     <div className="min-h-screen bg-gray-200">
-      {/* SEO Metadata */}
-      <Head>
-        <title>Pourquoi les activités entre amis sont essentielles ? | Jeux Quiz En Ligne</title>
-        <meta 
-          name="description" 
-          content="Découvrez l'importance des moments partagés entre amis pour maintenir une vie sociale épanouie et enrichissante. Conseils et activités pour renforcer vos liens d'amitié." 
-        />
-        <meta 
-          name="keywords" 
-          content="activités entre amis, vie sociale, amitié, liens sociaux, bien-être social, jeux entre amis, quiz entre amis" 
-        />
-      </Head>
-
       {/* Hero Section */}
       <div className="bg-gradient-to-b from-indigo-600 to-indigo-800 text-white py-20">
         <div className="container mx-auto px-4 text-center">

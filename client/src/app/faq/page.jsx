@@ -1,16 +1,12 @@
-import { Metadata } from 'next'
 import ClientAccordion from '../components/ClientAccordion'
+import { pageMetadata } from '../../lib/seo';
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'FAQ - Quiz Multijoueur en Ligne | Questions sur notre Jeu de Quiz Interactif',
   description: 'Découvrez toutes les réponses à vos questions sur notre quiz multijoueur en ligne. Le meilleur jeu de quiz interactif pour vos soirées entre amis, en famille ou entre collègues.',
   keywords: 'quiz, multijoueur, en ligne, jeu de quiz, soirées entre amis, famille, collègues, interactif, temps réel, à plusieurs, meilleur quiz',
-  openGraph: {
-    title: 'FAQ - Quiz Multijoueur en Ligne | Questions sur notre Jeu de Quiz Interactif',
-    description: 'Toutes les réponses sur notre quiz multijoueur en ligne pour vos soirées entre amis, en famille ou entre collègues.',
-    type: 'website',
-  },
-}
+  path: '/faq',
+});
 
 export default function FAQPage() {
   return (

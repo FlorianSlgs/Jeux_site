@@ -1,9 +1,13 @@
+import { pageMetadata, SITE_URL } from '../lib/seo';
+
 export const metadata = {
-  title: 'Quiz multijoueur en ligne à plusieurs',
-  description: 'Quiz multijoueur en ligne : défie tes amis dans des quiz interactifs en temps réel. Idéal pour des soirées entre amis, en famille ou entre collègues.',
-  keywords:
-  "quiz, multijoueur, en ligne, jeu de quiz, soirées entre amis, famille, collègues, interactif, temps réel, à plusieurs, meilleur quiz",
-  robots: "index, follow",
+  metadataBase: new URL(SITE_URL),
+  ...pageMetadata({
+    title: 'Quiz multijoueur en ligne à plusieurs',
+    description: 'Quiz multijoueur en ligne : défie tes amis dans des quiz interactifs en temps réel. Idéal pour des soirées entre amis, en famille ou entre collègues.',
+    keywords: 'quiz, multijoueur, en ligne, jeu de quiz, soirées entre amis, famille, collègues, interactif, temps réel, à plusieurs, meilleur quiz',
+    path: '/',
+  }),
 };
 
 export const viewport = {

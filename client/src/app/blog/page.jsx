@@ -1,12 +1,14 @@
 import Link from 'next/link'
 import FeatureCard from '../components/FeatureCard'
+import { pageMetadata } from '../../lib/seo';
 
 // Métadonnées pour le SEO
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Articles sur le Quiz Multijoueur en Ligne | Le Meilleur Quiz Interactif',
   description: 'Découvrez nos articles sur le jeu de quiz multijoueur en temps réel. Des conseils pour vos soirées entre amis, en famille ou entre collègues. Le quiz à plusieurs le plus interactif !',
   keywords: 'quiz, multijoueur, en ligne, jeu de quiz, soirées entre amis, famille, collègues, interactif, temps réel, à plusieurs, meilleur quiz',
-}
+  path: '/blog',
+});
 
 const articles = [
   {

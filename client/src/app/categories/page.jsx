@@ -1,9 +1,11 @@
 import { redirect } from 'next/navigation';
+import { pageMetadata } from '../../lib/seo';
 
-export const metadata = {
+export const metadata = pageMetadata({
   title: 'Choisissez le thème de votre quiz multijoueur',
   description: 'Choisissez le thème du quiz multijoueur : géographie, divertissement, histoire, sport, science et culture générale.',
-}
+  path: '/categories',
+});
 
 // Liste des catégories avec leurs icônes et couleurs
 const categories = [

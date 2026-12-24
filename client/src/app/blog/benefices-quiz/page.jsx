@@ -1,12 +1,14 @@
 import ClientAccordion from '../../components/ClientAccordion'
 import FeatureCard from '../../components/FeatureCard'
+import { pageMetadata } from '../../../lib/seo';
 
 // Add metadata for SEO
-export const metadata = {
+export const metadata = pageMetadata({
   title: "Les quiz : un outil efficace pour progresser en s'amusant | Quiz en Ligne",
   description: "Découvrez comment les quiz peuvent améliorer votre mémoire, vos connaissances et votre apprentissage tout en vous divertissant. Guide complet sur les bénéfices des jeux de quiz.",
   keywords: "quiz en ligne, apprentissage ludique, mémoire, connaissances, jeux éducatifs, quiz multijoueur",
-}
+  path: '/blog/benefices-quiz',
+});
 
 export default function QuizBenefitsArticle() {
   return (

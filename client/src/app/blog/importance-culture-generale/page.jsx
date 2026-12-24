@@ -1,11 +1,13 @@
 import ClientAccordion from '../../components/ClientAccordion'
 import FeatureCard from '../../components/FeatureCard'
+import { pageMetadata } from '../../../lib/seo';
 
-export const metadata = {
-    title: 'La culture générale : un atout majeur dans notre société | Quiz en ligne',
-    description: 'Découvrez pourquoi la culture générale est essentielle pour votre développement personnel et professionnel. Conseils et méthodes pour améliorer vos connaissances.',
-    keywords: 'culture générale, développement personnel, quiz culturel, apprentissage, connaissances, éducation',
-  }
+export const metadata = pageMetadata({
+  title: 'La culture générale : un atout majeur dans notre société | Quiz en ligne',
+  description: 'Découvrez pourquoi la culture générale est essentielle pour votre développement personnel et professionnel. Conseils et méthodes pour améliorer vos connaissances.',
+  keywords: 'culture générale, développement personnel, quiz culturel, apprentissage, connaissances, éducation',
+  path: '/blog/importance-culture-generale',
+});
 
 export default function CultureGeneraleArticle() {
   return (
