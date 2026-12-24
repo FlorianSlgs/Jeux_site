@@ -106,7 +106,26 @@ export default function MatchScreenPage() {
   const [connectionLost, setConnectionLost] = useState(false);
   const [closed, setClosed] = useState(false);
   const [soundReady, setSoundReady] = useState(false);
+  const [isFullscreen, setIsFullscreen] = useState(false);
   const lastCodeRef = useRef(null);
+
+  useEffect(() => {
+    const onFullscreenChange = () => setIsFullscreen(Boolean(document.fullscreenElement));
+    document.addEventListener('fullscreenchange', onFullscreenChange);
+    return () => document.removeEventListener('fullscreenchange', onFullscreenChange);
+  }, []);
+
+  const toggleFullscreen = async () => {
+    try {
+      if (document.fullscreenElement) {
+        await document.exitFullscreen();
+      } else {
+        await document.documentElement.requestFullscreen();
+      }
+    } catch {
+      // Le navigateur peut refuser le plein écran.
+    }
+  };
 
   useEffect(() => {
     const socket = getSocket();
@@ -409,19 +428,28 @@ export default function MatchScreenPage() {
         <span className="text-lg text-slate-400">
           Session <span className="font-bold text-white">{state.room}</span>
         </span>
-        {!soundReady ? (
+        <div className="flex items-center gap-2">
+          {!soundReady ? (
+            <button
+              type="button"
+              onClick={enableSound}
+              className="px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 hover:bg-slate-700 font-semibold"
+            >
+              🔊 Activer le son
+            </button>
+          ) : (
+            <span className="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-400">
+              🔊 Son activé
+            </span>
+          )}
           <button
             type="button"
-            onClick={enableSound}
+            onClick={toggleFullscreen}
             className="px-4 py-2 rounded-xl bg-slate-800 border border-slate-700 hover:bg-slate-700 font-semibold"
           >
-            🔊 Activer le son
+            {isFullscreen ? '✕ Quitter le plein écran' : '⛶ Plein écran'}
           </button>
-        ) : (
-          <span className="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-400">
-            🔊 Son activé
-          </span>
-        )}
+        </div>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
