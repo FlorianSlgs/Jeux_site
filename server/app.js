@@ -74,6 +74,13 @@ const categoryModels = Object.fromEntries(
   ])
 );
 
+const intrusSchema = new mongoose.Schema({
+  prompt: String,
+  options: [String],
+  answerIndex: Number,
+});
+const intrusModel = mongoose.model('Intru', intrusSchema, 'team_intru');
+
 const rooms = new Map();
 
 function generateAvailableRoomId() {
@@ -99,6 +106,10 @@ function shuffle(items) {
 
 async function loadQuestions(category, limit) {
   const docs = await categoryModels[category].find().lean();
+  if (category === 'Culture Générale') {
+    const intrusDocs = await intrusModel.find().lean();
+    docs.push(...intrusDocs.map(engine.intrusDocToClassicQuestion).filter(Boolean));
+  }
   const questions = shuffle(docs).map(engine.normalizeQuestion);
   return limit ? questions.slice(0, limit) : questions;
 }
@@ -194,6 +205,14 @@ async function loadTeamQuestionBank() {
       classicDocs.map((doc, index) => classicDocToTeamQuestion(doc, index, 'qcm')).filter(Boolean)
     );
     if (qcm.length) bank.qcm = qcm;
+
+    const intrusDocs = await intrusModel.find().lean();
+    const intrusQcm = intrusDocs
+      .map(engine.intrusDocToClassicQuestion)
+      .filter(Boolean)
+      .map((doc, index) => classicDocToTeamQuestion(doc, index, 'qcm'))
+      .filter(Boolean);
+    if (intrusQcm.length) bank.qcm = shuffle([...(bank.qcm ?? []), ...intrusQcm]);
 
     // Autres modes : une collection dédiée par type.
     await Promise.all(

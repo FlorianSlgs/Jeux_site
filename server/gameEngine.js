@@ -45,6 +45,19 @@ function normalizeQuestion(raw) {
   };
 }
 
+function intrusDocToClassicQuestion(raw) {
+  if (typeof raw?.prompt !== 'string' || !raw.prompt.trim()) return null;
+  if (!Array.isArray(raw?.options) || raw.options.length < 2) return null;
+  const options = raw.options.map(option => String(option ?? '').trim());
+  const answerIndex = raw?.answerIndex;
+  if (options.some(option => !option) || !Number.isInteger(answerIndex) || answerIndex < 0 || answerIndex >= options.length) return null;
+  return {
+    _id: raw?._id,
+    question: raw.prompt.trim(),
+    answers: options.map((text, index) => ({ text, correct: index === answerIndex })),
+  };
+}
+
 function publicQuestion(question) {
   if (!question) return null;
   const result = {
@@ -622,6 +635,7 @@ module.exports = {
   TEAM_WINNING_SCORE,
   normalizeTeamConfig,
   normalizeQuestion,
+  intrusDocToClassicQuestion,
   createRoom,
   addPlayer,
   disconnectPlayer,

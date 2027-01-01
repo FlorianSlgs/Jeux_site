@@ -56,6 +56,28 @@ test('normalizeQuestion calcule la bonne réponse', () => {
   assert.equal(question.answers[1].correct, true);
 });
 
+test('intrusDocToClassicQuestion convert et valide les documents intrus', () => {
+  const doc = engine.intrusDocToClassicQuestion({
+    _id: 'intrus-1',
+    prompt: 'Quel élément est l’intrus ?',
+    options: ['pomme', 'poire', 'carotte'],
+    answerIndex: 2,
+  });
+  assert.equal(doc._id, 'intrus-1');
+  assert.equal(doc.question, 'Quel élément est l’intrus ?');
+  assert.deepEqual(doc.answers, [
+    { text: 'pomme', correct: false },
+    { text: 'poire', correct: false },
+    { text: 'carotte', correct: true },
+  ]);
+  assert.equal(engine.normalizeQuestion(doc).correctAnswer, 2);
+
+  assert.equal(engine.intrusDocToClassicQuestion({ prompt: 'Q', options: ['A'], answerIndex: 0 }), null);
+  assert.equal(engine.intrusDocToClassicQuestion({ prompt: 'Q', options: ['A', 'B'], answerIndex: 2 }), null);
+  assert.equal(engine.intrusDocToClassicQuestion({ prompt: 'Q', options: ['A', ''], answerIndex: 0 }), null);
+  assert.equal(engine.intrusDocToClassicQuestion({ prompt: '', options: ['A', 'B'], answerIndex: 0 }), null);
+});
+
 test('partie solo : scoring, révélation progressive, victoire à 5 points', () => {
   const hostToken = 'host-token-123';
   const guestToken = 'guest-token-123';
